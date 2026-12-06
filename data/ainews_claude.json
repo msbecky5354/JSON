@@ -1,10 +1,10 @@
 {
   "schema_version": "ainews.frontend.four_region_congress.v1",
-  "exported_at": "2026-12-03T06:58:50.420Z",
+  "exported_at": "2026-12-06T11:41:41.360Z",
   "report_type": "four_region_congress",
   "scope": {
     "from": "2026-12-01",
-    "to": "2026-12-03",
+    "to": "2026-12-06",
     "regions": [
       "hongkong",
       "china",
@@ -14,10 +14,10 @@
   },
   "generation": {
     "ai_model": "Claude",
-    "record_scope_key": "snapshot.all.2026-12-01.2026-12-03.claude",
+    "record_scope_key": "snapshot.all.2026-12-01.2026-12-06.claude",
     "record_type": "snapshot",
-    "recorded_at": "2026-12-03T06:58:50.693743+00:00",
-    "source_count": 419,
+    "recorded_at": "2026-12-06T11:41:39.441324+00:00",
+    "source_count": 528,
     "source_item_ids": [
       "17392",
       "17420",
@@ -89,9 +89,31 @@
       "17441",
       "17442",
       "17443",
+      "17793",
+      "17794",
+      "17795",
+      "17796",
+      "17797",
+      "17798",
+      "17799",
+      "17800",
+      "17801",
+      "17802",
+      "17803",
+      "17804",
+      "17805",
+      "17806",
+      "17807",
+      "17813",
+      "17808",
+      "17809",
+      "17810",
+      "17811",
+      "17812",
       "17489",
       "17507",
       "17508",
+      "17814",
       "17459",
       "17445",
       "17444",
@@ -173,6 +195,29 @@
       "17525",
       "17526",
       "17527",
+      "17815",
+      "17816",
+      "17817",
+      "17818",
+      "17819",
+      "17820",
+      "17821",
+      "17822",
+      "17823",
+      "17824",
+      "17825",
+      "17826",
+      "17827",
+      "17828",
+      "17829",
+      "17830",
+      "17831",
+      "17832",
+      "17833",
+      "17834",
+      "17835",
+      "17836",
+      "17837",
       "17532",
       "17566",
       "17528",
@@ -219,9 +264,33 @@
       "17571",
       "17572",
       "17573",
+      "17838",
+      "17839",
+      "17840",
+      "17841",
+      "17842",
+      "17843",
+      "17844",
+      "17845",
+      "17846",
+      "17847",
+      "17848",
+      "17849",
+      "17850",
+      "17851",
+      "17852",
+      "17853",
+      "17854",
+      "17855",
       "17718",
       "17757",
       "17764",
+      "17898",
+      "17856",
+      "17857",
+      "17858",
+      "17899",
+      "17900",
       "17743",
       "17574",
       "17575",
@@ -437,52 +506,94 @@
       "17789",
       "17790",
       "17791",
-      "17792"
+      "17792",
+      "17859",
+      "17860",
+      "17861",
+      "17862",
+      "17863",
+      "17864",
+      "17865",
+      "17866",
+      "17867",
+      "17868",
+      "17869",
+      "17870",
+      "17871",
+      "17872",
+      "17873",
+      "17874",
+      "17875",
+      "17876",
+      "17877",
+      "17878",
+      "17879",
+      "17880",
+      "17881",
+      "17882",
+      "17883",
+      "17884",
+      "17885",
+      "17886",
+      "17901",
+      "17887",
+      "17888",
+      "17889",
+      "17890",
+      "17891",
+      "17897",
+      "17892",
+      "17893",
+      "17894",
+      "17895",
+      "17896"
     ],
     "publication_status": "publishable",
     "provenance": {
       "status": "complete",
-      "captured_at": "2026-12-03T06:58:49.248Z",
+      "captured_at": "2026-12-06T11:41:39.246Z",
       "missing_fields": [],
       "summary_omitted": [
-        "香港 ITEM_ID 17390（按相似度規則只保留 Title）"
+        "香港 ITEM_ID 17397（按相似度規則只保留 Title）",
+        "香港 ITEM_ID 17810（按相似度規則只保留 Title）",
+        "香港 ITEM_ID 17409（按相似度規則只保留 Title）"
       ],
       "missing_evidence": []
     }
   },
   "reader_report": {
-    "picture_title": "香港 · 四區總會 · 2026-12-01 至 2026-12-03",
-    "objective": "從香港、中國、台灣、全球四份 Picture，找出香港讀者要優先知道嘅跨區共通訊號，同埋同一主題喺四區之間嘅實質差異。",
+    "picture_title": "四區總會 · 2026-12-01 至 2026-12-06",
+    "objective": "整合香港、中國、台灣、全球四份 Picture，找出香港讀者本週要優先知道的跨區共通訊號，同埋同一主題喺四個地區嘅實質差異。",
     "common_signals": [
       {
         "l1": "safety_trust",
-        "signal": "AI 加持嘅網絡攻擊已經由預測變成實戰：香港有機構被黑客全天候用 AI 攻擊，中國有 Perplexity 公開復盤一次持續 AI 攻擊並取得完整攻擊劇本，台灣方面亦有報導指 AI 代理令攻擊門檻降低，而且趨勢科技預測 2027 年企業 AI 代理同雲端設施會成為主要攻擊目標。",
-        "why_now": "三個地區喺同一個星期出現互相印證嘅訊號，說明 AI 攻擊已經規模化。如果防禦規則仲係針對傳統攻擊，被突破嘅機會會明顯上升。",
+        "signal": "AI 令網絡攻擊更自動化、門檻更低：香港政府推免費 AI 掃描，中國有企業披露實戰攻擊，台灣指出 AI 代理降低攻擊門檻，全球則有執法機構公開警告。",
+        "why_now": "四個地區同一週都有硬證據，AI 加持攻擊已經由概念變成實戰。香港政府剛推出中小企免費掃描，係少有可以即時用嘅低成本防線。",
         "evidence": [
           {
             "l1": "safety_trust",
-            "l2": "safety_trust",
-            "ref": "20",
-            "title": "難敵黑客利用AI全天候攻擊港機構網安瀕失守- 香港 - 大公文匯網",
+            "l2": "gov",
+            "ref": "26",
+            "title": "政府推18項措施強化網絡安全 中小企免費AI 掃描 - Finance730",
             "region": "hongkong",
-            "source": "大公文匯網",
-            "item_id": "17390",
+            "source": "Finance730",
+            "item_id": "17397",
             "summary": "",
-            "fact_used": "難敵黑客利用AI全天候攻擊港機構網安瀕失守",
-            "item_date": "2026-12-03",
+            "fact_used": "政府推18項措施強化網絡安全 中小企免費AI 掃描",
+            "item_date": "2026-12-02",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lenh2cVFVdjA4X2RJYkl2T2VjT3JWVGVNX3JIVTI5RXpzQmZaZWRGM0RDdnZCNDdDT3hJWEpMeHNXNzBkMUZUdUUzNmpmUWc3LU1vZEl1SVluUVpTX1VRVUZsT0NkZjRMQVJ2VjNJRFc?oc=5"
+            "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLWdxR2tJd1QyeEptaW44ZVJKSjEtZ095amZiN3BWWFhVdURzamVKWUhNUFZ1NHFYUDh1cXluTnJIVDlZSGp4SFNWOFBxZ3BoeDEybGlNLVQ2cy14THhqcW02cEpWQ0YwakFXQnR6bnFIQVN1b2dXQlRGaXVvTTRqZDlFSlNoMWVacG9uYVRaNk5vY0FvVGJxQVhIRGRsXzlHS2ZEMENGSEZlTzhoeUxKeGE3RjZObnQwTmdqS29uTDFuSDdpZ2phcWhJel9uN1BkcmdwQ1VOVDNZSDV4ZjM5UF9oOWplM2dSRWNOSmNObGVkYzg?oc=5"
           },
           {
             "l1": "safety_trust",
             "l2": "tools_access",
-            "ref": "10",
+            "ref": "11",
             "title": "攻击服务器裸奔公网：Perplexity 挡下 AI 加持网络攻击，还顺手看清对手全套打法",
             "region": "china",
             "source": "AI新闻资讯",
             "item_id": "17448",
             "summary": "一次被挡下的攻击，反而让防守方拿到了攻击者的完整剧本。当地时间周三，Perplexity 发布事件复盘报告：11 月 第一 周，公司遭遇一场持续不断的 AI 加持网络攻击，事后不仅成功化解，还顺藤摸瓜摸清了整套运作细节。 破案的关键有些讽刺——指挥这场攻击的控制服务器被直接暴露在公网中，Perplexity 得以完整看清攻击全貌。攻击者用的是一款名为 Cairn 的开源攻击框架，性质与近几周引发大量安全事故的 Artex 框架相近。 套路不新，火力够猛 攻击路径本身并不陌生：攻击者先花数日悄悄收集账号凭证，随后向 Perplexity 服务器密集发送权限提升尝试请求，目标是拿到足够权限、接管该",
-            "fact_used": "Perplexity 發布事件復盤報告：11 月第一週公司遭遇持續 AI 加持網絡攻擊，成功化解並取得完整攻擊劇本",
+            "fact_used": "Perplexity 發布報告稱在 11 月第一週遭遇持續的 AI 加持網絡攻擊，成功化解並取得完整攻擊劇本",
             "item_date": "2026-12-03",
             "raw_found": true,
             "source_url": "https://www.aibase.com/zh/news/32677"
@@ -490,7 +601,7 @@
           {
             "l1": "safety_trust",
             "l2": "general",
-            "ref": "8",
+            "ref": "9",
             "title": "卡巴斯基揭2027年AI資安趨勢，AI代理降低網路攻擊技術門檻，vibe coding衍生企業內部供應鏈風險",
             "region": "tw",
             "source": "iThome 新聞",
@@ -503,40 +614,41 @@
           },
           {
             "l1": "safety_trust",
-            "l2": "must_read",
-            "ref": "46",
-            "title": "AI加速網路攻擊，趨勢科技預測2027年企業AI代理與雲端基礎設施也成攻擊目標 - iThome",
-            "region": "tw",
-            "source": "iThome",
-            "item_id": "17573",
-            "summary": "AI加速網路攻擊，趨勢科技預測2027年企業AI代理與雲端基礎設施也成攻擊目標",
-            "fact_used": "AI加速網路攻擊，趨勢科技預測2027年企業AI代理與雲端基礎設施也成攻擊目標",
-            "item_date": "2026-12-02",
+            "l2": "general",
+            "ref": "243",
+            "title": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets - Bloomberg",
+            "region": "global",
+            "source": "Bloomberg",
+            "item_id": "17876",
+            "summary": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+            "fact_used": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
+            "item_date": "2026-12-05",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUQWtTaGowbExXZVBNMXdHVlU0WHQxZGFQSU1FWXA0aHoteTJ3c3JuVmVYVDFBeUx2QmkyUENpYmt0Z2FZaWNjVWZSZEJ6UQ?oc=5"
+            "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjk5NVgyMEtnWkJnSVhvOUJOYjVfV3ViMDZ2bnZYR1NVQmpjdThhVmtSX3BRb2xPRkM5N1FseGZzeTBzYVFjSWRtRTFwUFVoOVRBMm5SVXhsd25HdGg0VUZFUXllS2ZTVE1nbVdtOF9GXzlPNUdqUmFiRFg5a3BScE9VVjE5SExnNWowdUV6UUxzTFR5Y2M4SWZ0Rmd3MWxxQm9xOGN2VENDMndIckdaTjJfcw?oc=5"
           }
         ],
         "audiences": [
-          "機構資訊安全人員",
-          "中小企 IT 管理者"
+          "中小企 IT 管理員",
+          "資安負責人"
         ],
-        "action_guide": "先檢視現有防火牆同入侵偵測規則，確認可以辨識 AI 生成流量嘅異常；將 AI 攻擊情境加入滲透測試；為員工同安全團隊安排 AI 安全培訓；向供應商確認 AI 安全更新進度。",
-        "audience_focus": "負責機構及企業資訊安全嘅 IT 人員",
+        "action_guide": "先申請香港政府嘅免費 AI 安全掃描；再檢視入侵偵測有冇涵蓋 AI 攻擊行為，並為員工加強釣魚及社交工程培訓。同時盤點員工自行用 AI 開發、未經審查就上線嘅工具，避免形成影子 IT。",
+        "audience_focus": "香港中小企資安與 IT 負責人",
         "regions_supported": [
           "hongkong",
           "china",
-          "tw"
+          "tw",
+          "global"
         ]
       },
       {
         "l1": "safety_trust",
-        "signal": "針對 AI 開發生態嘅供應鏈攻擊同時出現：中國有木馬 TrojanPony 偽裝成 AI 智能體技能與插件，超過 480 個開源倉庫受影響；台灣有 Docker 沙箱漏洞可被惡意 AI 代理套件利用來偷 API 憑證，另外有研究示範只需重新註冊失效網域就可以劫持 Hugging Face 上嘅模型帳號。",
-        "why_now": "三宗個案都唔係攻擊 AI 模型本身，而係攻擊開發者信任嘅插件、套件同模型來源，成本低、容易複製，而且已有實際案例。",
+        "signal": "AI 代理、插件同模型平台正成為供應鏈攻擊入口：中國出現偽裝成 AI 技能嘅木馬，台灣披露 Docker 沙箱漏洞同模型平台帳號被劫持手法，全球亦有平台因代理生成代碼導致漏洞增加而推出分層掃描。",
+        "why_now": "三個地區嘅事件指向同一個風險：問題唔係模型本身，而係插件、套件、沙箱同平台帳號呢啲周邊環節。",
         "evidence": [
           {
             "l1": "tech_background",
             "l2": "tools_access",
-            "ref": "45",
+            "ref": "46",
             "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
             "region": "china",
             "source": "AI新闻资讯",
@@ -550,7 +662,7 @@
           {
             "l1": "safety_trust",
             "l2": "general",
-            "ref": "3",
+            "ref": "4",
             "title": "Docker沙箱存在漏洞，攻擊者可利用惡意AI代理套件更新竊取開發者API憑證",
             "region": "tw",
             "source": "iThome 新聞",
@@ -564,7 +676,7 @@
           {
             "l1": "safety_trust",
             "l2": "general",
-            "ref": "35",
+            "ref": "36",
             "title": "研究人員示範劫持Kokoro模型Hugging Face帳號手法，僅需重新註冊網域",
             "region": "tw",
             "source": "iThome 新聞",
@@ -574,57 +686,131 @@
             "item_date": "2026-12-02",
             "raw_found": true,
             "source_url": "https://www.ithome.com.tw/news/180969"
+          },
+          {
+            "l1": "safety_trust",
+            "l2": "agent_workflow",
+            "ref": "21",
+            "title": "GitHub rolls out layered AI security scans as agent-generated code drives vulnerability surge - news.lavx.hu",
+            "region": "global",
+            "source": "news.lavx.hu",
+            "item_id": "17583",
+            "summary": "GitHub rolls out layered AI security scans as agent-generated code drives vulnerability surge",
+            "fact_used": "GitHub rolls out layered AI security scans as agent-generated code drives vulnerability surge",
+            "item_date": "2026-12-03",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzJLemdjWG9rWjVtNFEteHZsNTg0QUdzcWJEYjdCNXRvb1VQS0NmeXZGb3FqUlpZand5c3N0WGQ2YlEyYXBxMkZnZkJRb29EQmhzYXptejB1WjFfVUtGRUMtUmlmd2dvUUpvcUlSY1RlczJUenNoamoxbnpPRGVvMnJ4SGQ5WEwxa1cxWl80bUxhcXMtUGFtNWdMZzJ5YzdWaHRpTklHTjZ3OEZHYlh1UXFMX2FzaGNnZG92dlJrdw?oc=5"
           }
         ],
         "audiences": [
-          "AI 插件使用者",
-          "開源模型開發者",
-          "中小企開發團隊"
+          "軟件開發者",
+          "AI 代理使用者",
+          "開源社群"
         ],
-        "action_guide": "只從官方渠道安裝 AI 插件同套件；升級 Docker 到已修補版本，並重新產生 API 憑證；啟用雙因素驗證；定期核對模型權重雜湊值，發現異常即時回滾到可信版本。",
-        "audience_focus": "使用 AI 插件、技能包或開源模型嘅開發者與中小企",
+        "action_guide": "只從可信來源安裝 AI 技能同插件；更新 Docker 沙箱並重新產生 API 憑證；為模型平台帳號啟用雙因素驗證；喺 CI/CD 加入安全掃描同代碼審查。",
+        "audience_focus": "使用 AI 插件或代理工具嘅開發者",
         "regions_supported": [
           "china",
+          "tw",
+          "global"
+        ]
+      },
+      {
+        "l1": "safety_trust",
+        "signal": "AI 工具被用於大規模盜取個人及信用卡資料：香港有資料外洩事件，私隱修例亦有進展；台灣則報道近 74 萬筆信用卡資料被竊。",
+        "why_now": "香港同台灣都有實際外洩個案，資料一旦流出，短期內被盜用嘅風險最高。",
+        "evidence": [
+          {
+            "l1": "safety_trust",
+            "l2": "regulation",
+            "ref": "89",
+            "title": "資料外洩｜AI黑客狂攻數百萬人遭殃 私隱修例終有進展 - 香港01",
+            "region": "hongkong",
+            "source": "香港01",
+            "item_id": "17810",
+            "summary": "",
+            "fact_used": "資料外洩｜AI黑客狂攻數百萬人遭殃 私隱修例終有進展",
+            "item_date": "2026-12-05",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNS0NCazBWN21tS2U0RFBzRzdxbjdJaEV5OG9qcXBHWWNmc1RGTHptSGswaTZVTUk3MVZZVjlGdmVTbzVSaURHejdKWHd6U0syck4tdVFMcFNxWVM0Vl8yTTNIamV0US1kQWhxblJFemllaHF4T05WT2k0VDVPeldma3piWFAtOFI3MWU1VjFzMmdzQzdEVDh6b21VeXJzWV9rT1p3SEdXT2VwUzkwaWg1Sm5IY2drZHNBVVllZlA1Wm1hMHM3WGJibjJHRTJQRFN5bUxxY3R6VnVxZmYxNzBBTTNrU0h4cC1UZzJQbHZVY3R5bVpHMklWRlJ4dWVoOTJTVmtMTVZDMHZQdTgzVnVKeEhobTVlNzQxSXJOVEo2X0NyLWQweXJlRERiRXN0aXppT240STdqd1dyOGxrVURxVk1aNkJnTS1JWjloWHJoVWFvWExkOEc2ZEkwQWwxazE3SWNjMFhWd2w2WFU?oc=5"
+          },
+          {
+            "l1": "safety_trust",
+            "l2": "general",
+            "ref": "6",
+            "title": "駭客疑利用AI代理人工具，竊取近74萬筆信用卡資料",
+            "region": "tw",
+            "source": "iThome 新聞",
+            "item_id": "17530",
+            "summary": "資安業者發現有駭客疑似利用AI代理人攻擊框架（agentic offensive framework，AOF）發動攻擊，並成功竊取近74萬筆信用卡資料，總外洩資料筆數超過400萬。\n資安廠商SOCRadar威脅研究小組在一臺意外曝光的伺服器上發現一個完整的信用卡竊取行動目錄，內含737,793筆信用卡資訊。",
+            "fact_used": "駭客疑利用 AI 代理人工具，竊取近 74 萬筆信用卡資料",
+            "item_date": "2026-12-03",
+            "raw_found": true,
+            "source_url": "https://www.ithome.com.tw/news/180991"
+          }
+        ],
+        "audiences": [
+          "個人資料持有人",
+          "信用卡用戶"
+        ],
+        "action_guide": "更換重要帳戶密碼並啟用雙因素驗證；留意銀行同信用卡有冇異常交易；有懷疑時向銀行或個人資料私隱專員公署查詢。",
+        "audience_focus": "香港市民及持卡消費者",
+        "regions_supported": [
+          "hongkong",
           "tw"
         ]
       },
       {
         "l1": "regulation_public",
-        "signal": "AI 生成內容嘅標註要求由平台政策走到法律層面：Instagram 對未披露嘅寫實 AI 內容限制分發（中國同全球兩份 Picture 都有報導），歐盟嘅 AI 生成內容強制打標新規亦已於 12 月 2 日生效，違規最高罰款 1500 萬歐元。",
-        "why_now": "平台限流同歐盟罰款同時生效，未標註內容既會失去曝光，向歐盟客戶交付時亦有合規風險。",
+        "signal": "AI 生成內容嘅標示同真實性要求愈來愈嚴：歐盟強制標記新規生效，抖音禁止用 AI 虛構店舖熱度，YouTube 唔再讓 AI 音樂參與 Premium 收入分成，Instagram 亦打擊未標示嘅逼真 AI 內容。",
+        "why_now": "中國同全球多個平台同一週收緊規則，違規會直接影響曝光、收入或面對罰款，唔係遠期風險。",
         "evidence": [
           {
             "l1": "regulation_public",
             "l2": "tools_access",
-            "ref": "15",
-            "title": "Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐",
-            "region": "china",
-            "source": "AI新闻资讯",
-            "item_id": "17452",
-            "summary": "12月2日，Meta旗下社交平台Instagram宣布更新AI生成内容管理规则，针对易与真实影像混淆的逼真AI内容收紧披露要求，并对未合规标注的内容实施分发限制。 随着生成式AI视觉技术的快速迭代，合成影像与真实摄影的边界日益模糊。根据新规，凡是可能被误认为真实拍摄的AI生成内容均须添加AI披露标签，而卡通、数字艺术等明显风格化作品，以及仅经过轻微AI修饰的内容则不受此限。 Instagram强调，主动添加的AI标签仅作信息提示，不会影响内容正常分发;但未按要求标注的逼真AI内容将被剥夺向新受众推荐的资格，反复违规的账号更将被移出平台推荐池。创作者在内容受限时会收到通知，可通过补加标签或申请误",
-            "fact_used": "Instagram 宣布更新 AI 生成內容管理規則，對未披露的逼真 AI 內容實施分發限制",
-            "item_date": "2026-12-03",
-            "raw_found": true,
-            "source_url": "https://www.aibase.com/zh/news/32672"
-          },
-          {
-            "l1": "regulation_public",
-            "l2": "tools_access",
-            "ref": "43",
+            "ref": "44",
             "title": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
             "region": "china",
             "source": "AI新闻资讯",
             "item_id": "17481",
             "summary": "当地时间12月2日零时，欧盟《人工智能法案》两项关键节点正式生效。针对今年8月2日前已投放市场的AI系统，其生成的文本、图片、音频及视频四类合成内容，自此必须带有机器可读、可识别为人工生成或操纵的标记;同时，利用AI生成或篡改非自愿亲密影像与儿童性虐待材料正式纳入禁止行为清单。 根据法案第50条，AI系统输出须采用有效、可互操作且稳健可靠的机器可读格式标记，仅起辅助编辑且未实质性改变输入数据的系统，以及经法律授权用于侦查预防犯罪的系统可获豁免。 处罚方面采取分档执行，违反标记义务依据第99条 最高 可处1500万欧元或全球年营业额3%的罚款（取其高者）;违背同日生效的新禁令则 最高 面临350",
-            "fact_used": "歐盟 AI 生成內容“強制打標”新規今起正式執行，違規最高罰款 1500 萬歐元",
+            "fact_used": "欧盟 AI 生成内容“强制打标”新规今起正式执行，违规最高罚款1500万欧元",
             "item_date": "2026-12-02",
             "raw_found": true,
             "source_url": "https://www.aibase.com/zh/news/32664"
           },
           {
+            "l1": "regulation_public",
+            "l2": "tools_access",
+            "ref": "100",
+            "title": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象 - IT之家",
+            "region": "china",
+            "source": "IT之家",
+            "item_id": "17829",
+            "summary": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+            "fact_used": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+            "item_date": "2026-12-05",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiRlF6ek1sMmNKTHh0NGd6QzlfRDRxaDdrNWp1eTFST1l0bWRWOFNrdDFDZHlQQ21oX1RCREN5bXVlRlBzc3UyVEJ5bWM?oc=5"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "tools_access",
+            "ref": "106",
+            "title": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成 - IT之家",
+            "region": "china",
+            "source": "IT之家",
+            "item_id": "17835",
+            "summary": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
+            "fact_used": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
+            "item_date": "2026-12-05",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83X0xPekg5akZGaVBfMzBfeHIxVUZzS1lCS0VuckNCSDRxd3R0cS1NRkFEcXo3RDNLcDVld2pTYnRyNEpKSVBwbDNMTnc?oc=5"
+          },
+          {
             "l1": "safety_trust",
             "l2": "general",
-            "ref": "109",
+            "ref": "115",
             "title": "Instagram cracks down on undisclosed realistic AI-generated content - TechCrunch",
             "region": "global",
             "source": "TechCrunch｜AI | The Verge",
@@ -637,12 +823,12 @@
           }
         ],
         "audiences": [
-          "社交媒體內容創作者",
-          "有歐盟客戶嘅中小企",
-          "社交媒體用戶"
+          "市場推廣人員",
+          "內容創作者",
+          "商戶"
         ],
-        "action_guide": "發佈前加上明顯嘅 AI 標註；向歐盟客戶交付內容前，先審核現有 AI 生成內容有冇機器可讀標記，並更新合約條款；留意貼文流量有冇因標註缺失而下降；分享他人內容前先核實來源。",
-        "audience_focus": "發佈或交付寫實 AI 生成內容嘅人",
+        "action_guide": "為所有 AI 生成嘅圖片、影片、音頻加上清晰標示；保留生成紀錄；移除 AI 虛構嘅假熱度內容；影片配樂改用授權或自家創作；投放歐盟市場前先核對合規要求。",
+        "audience_focus": "香港市場推廣及內容製作人員",
         "regions_supported": [
           "china",
           "global"
@@ -650,87 +836,27 @@
       },
       {
         "l1": "regulation_public",
-        "signal": "AI 代理正由自由使用轉向受管控：香港手機銀行禁止 AI 代理操作帳戶，AWS 推出 Greenlight 協助企業治理 AI 代理，OpenAI 亦為生物同網安相關請求加入額外安全審核。",
-        "why_now": "銀行、雲端供應商同模型供應商同一星期各自收緊或加入管控，AI 代理嘅可用範圍同合規成本都會即時改變。",
-        "evidence": [
-          {
-            "l1": "regulation_public",
-            "l2": "product",
-            "ref": "22",
-            "title": "港手機銀行禁AI Agent操作 - 香港文匯報",
-            "region": "hongkong",
-            "source": "香港文匯報",
-            "item_id": "17393",
-            "summary": "... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.",
-            "fact_used": "港手機銀行禁AI Agent操作",
-            "item_date": "2026-12-02",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95Z05TSHctV3dnbUxOX2lfYm5FbXpSekN2VHpEZjhtTHQ0UGFIMUZzRWZNNzR6bXhVZERXUlV0YjNuRDZCYldLN1pmNUhOMUR3ZlhNTFpCaGJndG4tV1VuV01DRmxSYjYtaWczLXM4U1pqbjFhNTdJ?oc=5"
-          },
-          {
-            "l1": "safety_trust",
-            "l2": "work_sme",
-            "ref": "139",
-            "title": "AWS Greenlight launched to help enterprises govern AI agents - YourStory.com",
-            "region": "global",
-            "source": "YourStory.com",
-            "item_id": "17717",
-            "summary": "AWS Greenlight launched to help enterprises govern AI agents",
-            "fact_used": "AWS Greenlight launched to help enterprises govern AI agents",
-            "item_date": "2026-12-02",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CNEkwTjNmdkFNbHo0a3dMeF9CQjJMRWFrVXlmTlh1NDl5OXFRR2VySjZXdEcwQWYycDlCeWxaQkZfa193UVE3V2hfSm5ablZ3MjhtNjRTckhBNVpnRGFuRlE0WF9tS2NHb3ZPbUNRQVNYanlIc2dDT0pWZWxES3c?oc=5"
-          },
-          {
-            "l1": "safety_trust",
-            "l2": "tools_access",
-            "ref": "36",
-            "title": "Additional safety checks for biological and cybersecurity requests in ChatGPT, Codex, and the API - OpenAI Help Center",
-            "region": "global",
-            "source": "OpenAI Help Center",
-            "item_id": "17602",
-            "summary": "Additional safety checks for biological and cybersecurity requests in ChatGPT, Codex, and the API",
-            "fact_used": "Additional safety checks for biological and cybersecurity requests in ChatGPT, Codex, and the API",
-            "item_date": "2026-12-03",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSHhVTmdkaGFreWxVeTNEeUFXWFpXQjQ3dEQ2YTQ2ZVhFcE14emVDUFBFZVFzcnpzMWNJLWdJNlhCeEdjcTYzNUEtUWpmTklncEt3UlpGeF93TUpHcTRUbjRxdlpWQW5PZFRtSVExSmFsOTRGQWtuVVp2YzVLM1V1NzlKNmFMX3RxWFAtR3kwV2lOVGYzbnNKR2dYTVJwb0g4Wm5KY2ZhRldjLTJUOGxtWTk2ckZrYmx4MjM0UlR1Z25IdmppSnBCOEU3R3B2VmROODV0U0dmTQ?oc=5"
-          }
-        ],
-        "audiences": [
-          "AI 代理使用企業",
-          "ChatGPT API 開發者",
-          "手機銀行用戶"
-        ],
-        "action_guide": "盤點現有 AI 代理同 API 用途，檢查有冇涉及受限主題或敏感操作；唔好用第三方 AI 代理登入手機銀行；企業可以評估是否需要加入 AI 治理層，並更新服務條款同用戶說明。",
-        "audience_focus": "使用 AI 代理或 AI API 嘅企業及用戶",
-        "regions_supported": [
-          "hongkong",
-          "global"
-        ]
-      },
-      {
-        "l1": "regulation_public",
-        "signal": "學校引入 AI 嘅風險喺香港同全球同時浮現：香港有「智啟學教」撥款計劃，被質疑令供應商為符合申請條件而急於加入 AI 功能；全球方面，有家長就學校強制使用 AI 起訴 Google。",
-        "why_now": "香港撥款申請期限臨近，供應商加功能嘅速度快過驗證速度；全球訴訟亦顯示學校強制使用 AI 會帶來私隱同法律爭議。",
+        "signal": "AI 進入校園引發規管同信任爭議：香港立法會討論規管學童使用社交媒體及 AI，全球亦有家長就學校強制使用 AI 提出訴訟。",
+        "why_now": "香港嘅規管討論同海外嘅訴訟同時出現，學校 AI 使用規則可能會改變，家長宜及早了解。",
         "evidence": [
           {
             "l1": "regulation_public",
             "l2": "gov",
-            "ref": "62",
-            "title": "教育局「智啟學教」撥款計劃引發質疑，供應商急於增加人工智能功能以符合申請條件 - Techritual",
+            "ref": "3",
+            "title": "立法會六題：規管學童使用社交媒體及人工智能 - 香港政府資訊中心",
             "region": "hongkong",
-            "source": "Techritual",
-            "item_id": "17435",
-            "summary": "教育局「智啟學教」撥款計劃引發質疑，供應商急於增加人工智能功能以符合申請條件",
-            "fact_used": "教育局「智啟學教」撥款計劃引發質疑，供應商急於增加人工智能功能以符合申請條件",
+            "source": "香港政府資訊中心",
+            "item_id": "17409",
+            "summary": "",
+            "fact_used": "立法會六題：規管學童使用社交媒體及人工智能",
             "item_date": "2026-12-02",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qQ28xN1FESl85S2c1MUJHV24xelhMR0l6aTV4RjNCRElpVGZ4VWhsMGd2UncwRHhyQ0h4NTExOUhqcnNlZEVPRHlEVEI4ZFRoMnplYWhvZ2E?oc=5"
+            "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LOWxGNWhIMkpiMi1WTS1PV3FSWUVzM25GYTZhYWl2NHNsRzQ1TW1MejFmbmJXWjVRNVdrUjdEVWcxay1LLXB4ZGFhVjB4WjdqQUF0ZVk5dXNOaG5BSWtzN3llQ1dvLUFoTFBpYjBpS0tIUQ?oc=5"
           },
           {
             "l1": "safety_trust",
             "l2": "learning_family",
-            "ref": "90",
+            "ref": "96",
             "title": "Parents Sue Google Over Forced AI Use in Schools - Gizmodo",
             "region": "global",
             "source": "Gizmodo",
@@ -743,12 +869,11 @@
           }
         ],
         "audiences": [
-          "中小學校管理層",
-          "學校教師",
-          "香港家長"
+          "學童家長",
+          "關注 AI 教育嘅家長"
         ],
-        "action_guide": "學校採購前要求供應商提供 AI 功能測試報告同資料保護說明，冇充分證據就暫緩；家長可主動向學校查詢 AI 使用範圍同數據處理方式，有需要時向教育局查詢權益。",
-        "audience_focus": "決定學校 AI 採購及使用嘅校方與家長",
+        "action_guide": "向學校查詢 AI 使用指引同資料保護安排；留意立法會同教育局嘅最新進展，有需要時提交意見。",
+        "audience_focus": "香港家長",
         "regions_supported": [
           "hongkong",
           "global"
@@ -758,7 +883,7 @@
     "regional_differences": [
       {
         "l1": "tools_access",
-        "topic": "AI 代理處理付款",
+        "topic": "AI 代理處理支付",
         "evidence": [
           {
             "l1": "regulation_public",
@@ -777,7 +902,7 @@
           {
             "l1": "real_use",
             "l2": "tools_access",
-            "ref": "22",
+            "ref": "23",
             "title": "OPPO 与阿里巴巴深化 AI 战略合作，小布助手已支持调用支付宝 200 项服务 - IT之家",
             "region": "china",
             "source": "IT之家",
@@ -791,13 +916,13 @@
           {
             "l1": "tools_access",
             "l2": "tools_access",
-            "ref": "207",
+            "ref": "213",
             "title": "Making purchases with ChatGPT Wallet | OpenAI Help Center - OpenAI Help Center",
             "region": "global",
             "source": "OpenAI Help Center",
             "item_id": "17780",
             "summary": "Making purchases with ChatGPT Wallet |",
-            "fact_used": "Making purchases with ChatGPT Wallet",
+            "fact_used": "Making purchases with ChatGPT Wallet | OpenAI Help Center",
             "item_date": "2026-12-02",
             "raw_found": true,
             "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQelJhRTJ5YjExZkJKUllxcWI5TVZnUEp4MGpTSDdXMGQzbGt1dHJ5dkFkM1dqaHpkRkNjcFR0LXJ2SS1FTTJJbE5EU1dKZGFLTXF6eGlnMEQyVkROb3piVEwzUk94NnZnZWtWMzN6dlJQTnVUQUVHYl9aNkJSc3dqQkdZXzdOeE9J?oc=5"
@@ -805,67 +930,109 @@
         ],
         "audiences": [
           "手機銀行用戶",
-          "手機支付用戶",
-          "網購消費者"
+          "支付寶用戶",
+          "網上購物用戶"
         ],
-        "difference": "全球同中國都喺推進 AI 直接完成付款：全球方面 OpenAI 推出 ChatGPT Wallet，容許用戶喺對話中直接付款；中國方面 OPPO 小布助手已支援調用支付寶 200 項服務。香港則相反，本地手機銀行宣布禁止 AI 代理操作帳戶。",
-        "audience_focus": "使用手機支付及手機銀行嘅香港用戶",
-        "hongkong_reader_meaning": "香港用戶暫時用唔到第三方 AI 代理做銀行操作，而外地嘅 AI 付款功能亦未必適用於本地支付環境。使用前要先確認服務條款同本地支付規範，並開啟雙重驗證，同時留意帳單有冇異常。"
+        "difference": "同一個「AI 代理幫你付款」嘅方向，四個地區取態唔同。香港有銀行明確禁止 AI Agent 操作手機銀行；中國有手機 AI 助手可以調用支付寶 200 項服務；全球則有 AI 助手推出內建錢包購物功能。香港係收緊，中國同全球係擴張。",
+        "audience_focus": "香港手機銀行及電子支付用戶",
+        "hongkong_reader_meaning": "香港用戶喺手機銀行唔好倚賴 AI 代理，否則交易可能失敗。使用跨境 AI 支付功能前，要先睇清楚授權範圍同條款，因為香港銀行嘅規定同中國、全球嘅做法並唔一致。"
       },
       {
-        "l1": "real_use",
-        "topic": "中小企 AI 採用：產品落地 vs 回報檢驗",
+        "l1": "learning_family",
+        "topic": "AI 學習嘅成本",
         "evidence": [
           {
-            "l1": "real_use",
-            "l2": "tools_access",
-            "ref": "6",
-            "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
-            "region": "china",
-            "source": "AI新闻资讯",
-            "item_id": "17444",
-            "summary": "豆包工作正式推出“AI 同事”，将此前发布的团队智能体“豆包工作伙伴”全面升级并更名。该功能现已向所有企业客户开放，企业管理员只需在管理后台开启创建权限即可接入使用。 “AI 同事”最早可追溯至9月15日推出的豆包工作伙伴，曾是国内首个拥有独立员工身份的团队智能体。此次升级标志着字节跳动在企业级智能体协作上的进一步落地。 审批入组与主动推进任务 “AI 同事”需要经过企业审批才能正式加入组织，并支持按需配置相应权限。在团队协作中，它能够理解工作上下文，并主动推进任务执行。 完成相关工作后，“AI 同事”还能将处理结果带回团队，融入日常协作流程。这一机制让智能体从被动问答逐步转向持续跟进团队事务",
-            "fact_used": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
-            "item_date": "2026-12-03",
-            "raw_found": true,
-            "source_url": "https://www.aibase.com/zh/news/32682"
-          },
-          {
-            "l1": "real_use",
-            "l2": "work_sme",
-            "ref": "12",
-            "title": "The AI productivity paradox: SMEs are saving time but not making more money - CFOtech Australia",
-            "region": "global",
-            "source": "CFOtech Australia",
-            "item_id": "17581",
-            "summary": "The AI productivity paradox: SMEs are saving time but not making more money",
-            "fact_used": "SMEs are saving time but not making more money",
-            "item_date": "2026-12-03",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcVBsaGt6a3hPYndiclFMN3hNNVR6R1B4STE2NjlHa0FUZDRKaE9yTFdqZGdDQ0N5NFlYWllpUjNLd3RVNkZ3eWNZSVVHNDN2d1hlanpES3JIWHdfWFU5dWtKZ1RwYmhmQ19vT0ZZd1VZaUNhME1pZkdVeGpVRDdEb3BfaEdib0VxT3RkNzJuTUhibFdxd1R4Z3I4UjM4UFBnSzFQS0x3?oc=5"
-          },
-          {
-            "l1": "real_use",
-            "l2": "must_read",
-            "ref": "62",
-            "title": "OpenAI finds business use of large reasoning models grew 3.5× per active user - Superpower Daily",
-            "region": "global",
-            "source": "Superpower Daily",
-            "item_id": "17629",
-            "summary": "OpenAI finds business use of large reasoning models grew 3.5× per active user",
-            "fact_used": "OpenAI finds business use of large reasoning models grew 3.5× per active user",
+            "l1": "learning_family",
+            "l2": "research",
+            "ref": "65",
+            "title": "港大長者學苑最新AI課程！55歲或以上免費報讀 輕鬆掌握人工智能 - 星島頭條",
+            "region": "hongkong",
+            "source": "星島頭條",
+            "item_id": "17438",
+            "summary": "港大長者學苑最新AI課程！55歲或以上免費報讀 輕鬆掌握人工智能",
+            "fact_used": "港大長者學苑最新AI課程！55歲或以上免費報讀 輕鬆掌握人工智能",
             "item_date": "2026-12-02",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMWRhRThHMl9mdm5tbU04RF9QVDNXU3NyV2RiX1dvOHQ3bXVzenY3UFBNYzZDR1BzdUJGT2RJbnBEWnFLZlMyalJra3F0ekxQUXdLVUJMQ3R0MERYSkJKejdfMnlBWG9mV3VJckZ6Q0FGYThoVDBab2Y3TS1FLU5BUm9MZDBuOHpFa1R3STRub29MZUxMSFJzajY4MVBtdHFrT21Ubzc4Z3ZRZXNSZ3k4?oc=5"
+            "source_url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQYkg4ellVZ2xqUkpxYnVJNEE0NXlmeW12clMzOXV3cWpoTW1EU3lJUVpZWlhYeWVMSTRENWdBN3B4NGRqNHkyazNyTjlOWXd3dHlhX3ZUWWtvUEE4MGlPbjNXbWtoYUxlZFlxd0VId095TXlrdXd3YzVPRGc5NGN3LVFhN3N6UDgtV1ZneDNNWEdDaUQ3U3BCeUhlRmZuLWE3S1M4Q2hmZnprdXlHRjJtZGl2VUdLTk9lZGhFX25obHZHNDRDM2F3QXg4c2hDMlAtSm1wY1gyTWV4SXpQb3BCUnlrU256WUNsSS13UDJOMnktU3lmeFZMY2tXMnNSc1hWbXJPYmdJenVVY3ZHSWpLazFydF93c1EwNENGdkdoMml0SlpGYThYcHpYVUVJV3R3WENwWE9jX0hzM2hMTVN5N016ZkpmRVd3OFpUN2l2d3NGOTJ2bExDOGQ3OWdkN1BaRWdpSDV6R19BaHhfVnVGNEtrUm9jcmp4VWF1LWlPMFZWdGszZEdUbm9rSThfbm9sejROTEFB?oc=5"
+          },
+          {
+            "l1": "price_free",
+            "l2": "price_free",
+            "ref": "63",
+            "title": "2026年底AI學生優惠大縮水！ChatGPT、Claude個人優惠落空 實測五大工具「這兩款免費最強」省破萬元 - 台灣新聞雲",
+            "region": "tw",
+            "source": "台灣新聞雲",
+            "item_id": "17853",
+            "summary": "2026年底AI學生優惠大縮水！ChatGPT、Claude個人優惠落空 實測五大工具「這兩款免費最強」省破萬元",
+            "fact_used": "2026年底AI學生優惠大縮水！ChatGPT、Claude個人優惠落空 實測五大工具「這兩款免費最強」省破萬元",
+            "item_date": "2026-12-05",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKV21NQkUxa3kzQ251TWVfaEpyXzZtajY5S0FaU0lzSXFpdXdHcmFzTXNaVjlIalY3dFc4MzFTQWJQUUNsOVN3?oc=5"
           }
         ],
         "audiences": [
-          "中小企管理者",
-          "中小企老闆"
+          "55 歲或以上長者",
+          "學生",
+          "自學者"
         ],
-        "difference": "中國嘅訊號係產品落地：豆包工作將「AI 同事」正式開放俾所有企業客戶，企業可即時試用。全球嘅訊號則係回報檢驗：有報告指中小企用 AI 慳到時間但未賺到更多錢，而 OpenAI 亦指商業用戶使用大型推理模型嘅用量大幅增長。",
-        "audience_focus": "正在用 AI 提升營運效率嘅中小企管理者",
-        "hongkong_reader_meaning": "香港中小企唔好只睇新工具有幾多，應該先揀一個非關鍵部門試點，並設定可量化嘅收入或成本指標，確認 AI 真係帶來回報先擴大使用。"
+        "difference": "香港有大學為 55 歲或以上長者提供免費 AI 課程，等於降低學習門檻；台灣報道 ChatGPT、Claude 等 AI 工具嘅學生個人優惠縮水，學生反而要自行尋找免費替代方案。",
+        "audience_focus": "香港有意學 AI 嘅長者及學生",
+        "hongkong_reader_meaning": "香港長者可以直接利用免費課程入門。學生同年輕用家唔好預設仍然有學生優惠，要先確認所用工具嘅現行收費，再考慮改用免費方案。"
+      },
+      {
+        "l1": "tech_background",
+        "topic": "AI 晶片供應與運算預算",
+        "evidence": [
+          {
+            "l1": "real_use",
+            "l2": "tech_background",
+            "ref": "49",
+            "title": "輝達AI伺服器傳「2台廠」暫停出貨華碩、仁寶重訊澄清營運正常| 鏡新聞 - LINE TODAY",
+            "region": "tw",
+            "source": "LINE TODAY｜鉅亨網｜民報",
+            "item_id": "17839",
+            "summary": "輝達AI伺服器傳「2台廠」暫停出貨華碩、仁寶重訊澄清營運正常| 鏡新聞",
+            "fact_used": "AI伺服器傳「2台廠」暫停出貨華碩、仁寶重訊澄清營運正常",
+            "item_date": "2026-12-06",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pQjI1NXhRNDlQZUEzdS1rY3JjTW1BQU1xMFVjRFZiUkFPOUdaeFp5Uk44ZVNndURPdkZxaklmYTNUSGFERXhteFNQQXhoMjhDNlAydTlfZFNyQlpSSG9vYk5iSTBMQ3R2b28tMjhuWDdEcVpV?oc=5 | https://news.google.com/rss/articles/CBMiT0FVX3lxTE82bkc4RkV0bmhsUmhfeTkwcmRwazNPRm5aanVVQ1VXZC1UTnE4VFYtZW12UmlGNTFIeDZUOHgxM2ZxSWJGSmp5YXhwRzB6Rmc?oc=5 | https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RTDMzeWtrMDJsNTlzempPaXZJbC04aGxCSjhSeDdGVGs3VXFWZ1BaLWN3V2x5YmxBVGxNNkd4MDlZYkYxLTUwV09Ia0ZzaE5MSG9vZ21IU3VtXzNiNTJ2LTZucTc?oc=5"
+          },
+          {
+            "l1": "tech_background",
+            "l2": "regulation_public",
+            "ref": "52",
+            "title": "IBM 最新調查：企業預計 2027 年 AI 運算支出激增近五成 - ENN台灣電報",
+            "region": "tw",
+            "source": "ENN台灣電報",
+            "item_id": "17842",
+            "summary": "IBM 最新調查：企業預計 2027 年 AI 運算支出激增近五成",
+            "fact_used": "IBM 最新調查：企業預計 2027 年 AI 運算支出激增近五成",
+            "item_date": "2026-12-06",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5URHRFcEg4Nl9SNjByak9FME9QYXc2c3g0eUNXdW5uVU5qYnZRRXY5clNXZG5KbmFTRnc?oc=5"
+          },
+          {
+            "l1": "tech_background",
+            "l2": "tech_background",
+            "ref": "26",
+            "title": "Japan's Rapidus Delays Mass Production of AI-Grade 2-Nanometer Chips to Fiscal 2028 or Later; Standard Products Keep Fiscal 2027 Plan - BigGo Finance",
+            "region": "global",
+            "source": "BigGo Finance",
+            "item_id": "17588",
+            "summary": "Japan's Rapidus Delays Mass Production of AI-Grade 2-Nanometer Chips to Fiscal 2028 or Later; Standard Products Keep Fiscal 2027 Plan",
+            "fact_used": "Japan's Rapidus Delays Mass Production of AI-Grade 2-Nanometer Chips to Fiscal 2028 or Later",
+            "item_date": "2026-12-03",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzekY2aTZ0QTNScndIVEdyb3QtWjJmQ0k1OTRIRjM5R2tfeXBzcVFOUEV5UnZBRVBCSExvaTg4dGZTX1lKdl9LY3RzOVJianNxZ3FHQjRGMDY4Nm1TMXZlUkx4TnU0UlJxaEdsODFISnhITzJYamc?oc=5"
+          }
+        ],
+        "audiences": [
+          "AI 硬件初創",
+          "中小企採購負責人"
+        ],
+        "difference": "台灣方面，有傳聞指 AI 伺服器出貨暫停，相關廠商澄清營運正常，同時有調查預期企業 2027 年 AI 運算支出大增；全球方面，日本 2 奈米 AI 晶片量產延後到 2028 財年或更遲。台灣訊號偏向需求同供應波動，全球訊號偏向先進製程供應延遲。",
+        "audience_focus": "香港 AI 硬件初創及需要 AI 晶片嘅中小企",
+        "hongkong_reader_meaning": "香港企業規劃 AI 硬件或運算預算時，應預留交付延遲同成本上升嘅緩衝，並準備替代供應商或較成熟製程嘅方案。台灣嘅出貨傳聞暫時仍有公司澄清，宜留意後續公告，唔好當作已確認嘅斷供。"
       }
     ]
   }
