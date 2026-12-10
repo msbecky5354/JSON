@@ -1,4 +1,4 @@
 const TOOLS = {
-  "test": true,
-  "message": "connectivity test from Manus"
+  "id": "JJJ-data-id",
+  "title": "KKK-data-title"
 };
