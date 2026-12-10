@@ -1,4 +1,7 @@
-const TOOLS = {
-  "id": "JJJ-data-id",
-  "title": "KKK-data-title"
-};
+const TOOLS = [
+  {
+    "id": "32832",
+    "title": "test",
+    "content": "x"
+  }
+];
