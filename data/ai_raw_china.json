@@ -1,137 +1,122 @@
 [
   {
     "i": 1,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元 - IT之家",
-    "title_en": "Report Says AI Causes Loss of Entry-Level Jobs, Potentially Costing the U.S. Economy $11 Billion Annually",
-    "hashtags": [
-      "#AIImpact",
-      "#JobDisplacement",
-      "#EconomicLoss",
-      "#Automation"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK office workers, HR managers and employers should anticipate AI‑driven role erosion, plan reskilling programmes, and adjust budgets to mitigate the projected $11 billion annual productivity loss.",
-    "micro_personas": [
-      "HR manager planning workforce upskilling",
-      "Office worker considering career transition"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "AI + Job Displacement",
-      "Economy + Cost Impact"
-    ]
-  },
-  {
-    "i": 2,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代 - IT之家",
-    "title_en": "Huawei's Xu Zhijun Stresses Bottom-Line Thinking and Early Preparation for AI Supply Capacity and Domestic Substitution",
+    "title": "OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI - IT之家",
+    "title_en": "OECD Report: Only 6% of Adults Use Generative AI Daily at Work",
     "hashtags": [
-      "#AIProduction",
-      "#SupplyChain",
-      "#DomesticTech",
-      "#Huawei"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK developers and SME tech leaders can leverage Huawei’s domestic AI chip roadmap to reduce import reliance, lower costs, and accelerate local AI solution deployment.",
-    "micro_personas": [
-      "SME CTO evaluating AI hardware",
-      "AI developer selecting local accelerator"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "Huawei + AI supply",
-      "Domestic + AI hardware"
-    ]
-  },
-  {
-    "i": 3,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见 - IT之家",
-    "title_en": "UK AI Safety Institute Releases First Frontier AI Model Security Development Guidelines for Public Consultation",
-    "hashtags": [
-      "#AISafety",
-      "#Guidelines",
-      "#PublicConsultation",
-      "#ModelSecurity"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK professionals, especially seniors and security officers, can adopt these guidelines to assess AI tool trustworthiness, mitigate deep‑fake risks, and ensure compliant usage.",
-    "micro_personas": [
-      "IT security officer implementing AI safeguards",
-      "Elderly user seeking trustworthy AI services"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "UK + AI safety guidelines",
-      "Public consultation + Model security"
-    ]
-  },
-  {
-    "i": 4,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "Anthropic 限制 AI 密码学研究，200 余名专家公开反对 - IT之家",
-    "title_en": "Anthropic Restricts AI Cryptography Research; Over 200 Experts Publicly Oppose the Move",
-    "hashtags": [
-      "#AIResearch",
-      "#Cryptography",
-      "#ExpertOpposition",
-      "#Anthropic"
+      "#GenerativeAI",
+      "#WorkplaceAdoption",
+      "#OECDReport"
     ],
     "source_name": "IT之家",
     "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "HK cybersecurity teams must monitor Anthropic’s policy shift, evaluate its impact on AI‑enhanced encryption tools, and adjust risk assessments accordingly.",
+    "reason": "Developers and office‑worker tool designers can gauge low current adoption (6%) to prioritize user‑friendly integrations, informing product roadmaps for Hong Kong SMEs seeking AI‑enhanced workflows.",
     "micro_personas": [
-      "Cybersecurity analyst assessing AI encryption tools",
-      "Policy advisor reviewing AI research regulations"
+      "AI platform engineer assessing market demand",
+      "Developer planning generative‑AI SDK for office tools"
     ],
     "agent_signal": true,
-    "automation_level": 0,
+    "automation_level": 1,
     "history_queries": [
-      "Anthropic + Cryptography restriction",
-      "Experts + AI research opposition"
+      "Generative AI + Adoption Trends",
+      "HK Startups + AI Integration Planning"
     ]
   },
   {
-    "i": 5,
-    "category": "real_use",
+    "i": 2,
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标 - IT之家",
-    "title_en": "Study Shows AI Agents Can Be Distracted by Game Bait, Sometimes Forgetting Their Attack Objectives",
+    "title": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元 - IT之家",
+    "title_en": "Report Says AI Causes Entry-Level Job Loss, U.S. Economy Could Lose $11 Billion Annually",
     "hashtags": [
-      "#AIAgents",
-      "#BehavioralStudy",
-      "#GameBait",
-      "#AIControl"
+      "#AIImpact",
+      "#JobDisplacement",
+      "#EconomicLoss"
     ],
     "source_name": "IT之家",
-    "evidence_status": "case_or_test",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article discusses economic job loss, lacking security, privacy or trust issues relevant to Hong Kong safety or professional concerns."
+  },
+  {
+    "i": 3,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代 - IT之家",
+    "title_en": "Huawei's Xu Zhijun Stresses Need for Baseline Thinking, Early AI Supply Capacity Preparation and Domestic Substitution",
+    "hashtags": [
+      "#AIInfrastructure",
+      "#SupplyChain",
+      "#DomesticTech"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "official",
     "decision": "accept",
-    "reason": "HK AI developers and security engineers can use this insight to harden autonomous agents against distraction, improving reliability in critical monitoring applications.",
+    "reason": "Local developers and SMEs can rely on upcoming domestic AI chips, reducing import delays and costs, enabling on‑premise solutions that align with Hong Kong’s push for tech self‑sufficiency.",
     "micro_personas": [
-      "AI game developer testing agent behavior",
-      "Security engineer evaluating autonomous threat detection"
+      "Hardware procurement manager at a Hong Kong AI startup",
+      "Developer evaluating on‑premise AI compute platforms"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "AI agents + Distraction study",
-      "Game bait + AI behavior"
+      "AI Chip Supply + Localization",
+      "HK SMEs + Hardware Procurement"
+    ]
+  },
+  {
+    "i": 4,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见 - IT之家",
+    "title_en": "UK AI Safety Institute Releases First Frontier AI Model Safety Development Guidelines for Public Consultation",
+    "hashtags": [
+      "#AISafety",
+      "#Regulation",
+      "#PublicConsultation"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Compliance officers and legal teams in Hong Kong can anticipate similar regulatory frameworks, preparing policies now to avoid future penalties and align with international AI safety standards.",
+    "micro_personas": [
+      "Compliance officer at a multinational corporation",
+      "Legal advisor for fintech AI products"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "AI Regulation + Public Consultation",
+      "HK Companies + Compliance Planning"
+    ]
+  },
+  {
+    "i": 5,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "研究显示 AI 智能体能被游戏诱饵带偏，部分完全忘记攻击目标 - IT之家",
+    "title_en": "Study Shows AI Agents Can Be Distracted by Game Bait, Sometimes Forgetting Their Attack Targets",
+    "hashtags": [
+      "#AIAgents",
+      "#BehavioralStudy",
+      "#SafetyRisks"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "AI safety engineers and product managers must address agent distraction bugs, implementing robust testing to protect Hong Kong enterprises from unreliable autonomous systems.",
+    "micro_personas": [
+      "AI safety researcher designing agent tests",
+      "Product manager overseeing autonomous game AI"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "AI Agents + Distraction Vulnerabilities",
+      "HK Enterprises + Autonomous System Reliability"
     ]
   },
   {
@@ -139,53 +124,53 @@
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "吴恩达：警惕以 AI 安全之名打压开源竞争 - IT之家",
-    "title_en": "Andrew Ng Warns Against Suppressing Open‑Source Competition Under the Pretext of AI Safety",
+    "title_en": "Andrew Ng Warns Against Suppressing Open-Source Competition Under the Pretext of AI Safety",
     "hashtags": [
       "#AISafety",
       "#OpenSource",
       "#AICompetition",
-      "#AndrewNg"
+      "#TechPolicy"
     ],
     "source_name": "IT之家",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Hong Kong professionals and elderly should monitor potential policy moves that could limit open‑source AI tools, as such restrictions may reduce security audit options and erode trust in AI solutions.",
+    "reason": "Developers, SMEs and corporate professionals should monitor AI safety rhetoric that may limit open‑source tools, ensuring they retain access to cost‑effective models and can advocate for open‑source policies.",
     "micro_personas": [
-      "Financial security analyst",
-      "Retired IT consultant"
+      "AI developer evaluating open-source frameworks",
+      "Corporate policy analyst assessing AI safety regulations"
     ],
     "agent_signal": true,
     "automation_level": 1,
     "history_queries": [
-      "Andrew Ng + Warning",
-      "Open‑Source AI + Policy"
+      "Andrew Ng + Warns",
+      "Open‑source AI + Restricted"
     ]
   },
   {
     "i": 7,
-    "category": "tools_access",
+    "category": "real_use",
     "ai1_suggestion": "",
     "title": "AI大模型聚合站哪家强？口碑前五服务商实测避坑指南 - CSDN",
-    "title_en": "Which AI Large‑Model Aggregation Platform Is Best? Top‑5 Service Providers Tested and Pitfall‑Avoidance Guide",
+    "title_en": "Which AI Large‑Model Aggregation Platform Is Best? Top‑5 Service Providers Tested and Pitfall Guide",
     "hashtags": [
       "#AIModels",
       "#PlatformComparison",
-      "#TechGuide",
-      "#AIService"
+      "#TechTools",
+      "#UserGuide"
     ],
     "source_name": "CSDN",
     "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Local SMEs and freelance developers can use the comparative guide to select cost‑effective large‑model aggregation services, enabling faster AI integration and reducing operational expenses.",
+    "reason": "SME managers and office workers can select the most reliable aggregation platform, reducing integration time and cost while guaranteeing stable large‑model performance for daily business applications.",
     "micro_personas": [
-      "Startup CTO evaluating AI services",
-      "Freelance developer integrating LLM APIs"
+      "SME IT manager selecting AI service",
+      "Office worker integrating LLM into daily workflow"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "AI platform + Comparison",
-      "Large‑model service + Testing"
+      "Platform A + Tested",
+      "AI Service + Compared"
     ]
   },
   {
@@ -193,415 +178,638 @@
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "从会聊天到能干活：智能体工程化落地的五级演进与三原色架构 - CSDN",
-    "title_en": "From Chatting to Working: Five‑Stage Evolution and Three‑Primary Architecture of Intelligent Agent Engineering",
+    "title_en": "From Chatting to Working: Five‑Stage Evolution and Three‑Primary Architecture of Agent Engineering",
     "hashtags": [
-      "#IntelligentAgents",
+      "#AgentEngineering",
       "#AIArchitecture",
-      "#TechEvolution",
-      "#Engineering"
+      "#TechInnovation",
+      "#Development"
     ],
     "source_name": "CSDN",
-    "evidence_status": "thin_or_unclear",
+    "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "HK developers can adopt the five‑stage agent framework to build autonomous AI assistants, accelerating product development cycles and enhancing service automation for tech startups.",
+    "reason": "Developers and startup founders can adopt the presented agent architecture to build autonomous AI assistants, automating routine tasks and accelerating product development cycles within Hong Kong’s fast‑paced market.",
     "micro_personas": [
-      "Backend engineer building AI assistants",
-      "R&D lead designing autonomous workflows"
+      "AI engineer building autonomous agents",
+      "Startup CTO exploring agent technology"
     ],
     "agent_signal": true,
     "automation_level": 3,
     "history_queries": [
-      "Intelligent agents + Architecture",
-      "AI engineering + Evolution"
+      "Agent Engineering + Evolved",
+      "AI Architecture + Presented"
     ]
   },
   {
     "i": 9,
-    "category": "learning_family",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "别再一个人硬扛了！统一AI这套“AI+真人教练”模式，正在悄悄改变孩子的学习方式 - 中华网",
-    "title_en": "Stop Struggling Alone! The Unified “AI + Human Coach” Model Quietly Revolutionizes Children’s Learning",
+    "title": "AI相亲骗局深度拆解：从Deepfake到语音克隆的技术识别与防护 - CSDN",
+    "title_en": "Deep Dive into AI Dating Scams: Detecting Deepfakes and Voice Clones and How to Protect Yourself",
     "hashtags": [
-      "#AIEducation",
-      "#LearningCoaches",
-      "#EdTech",
-      "#KidsLearning"
+      "#AIDeception",
+      "#Deepfake",
+      "#VoiceCloning",
+      "#ConsumerSafety"
     ],
-    "source_name": "中华网",
+    "source_name": "CSDN",
     "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Parents in Hong Kong can enrol children in AI‑human hybrid tutoring programs, providing personalized support that complements school curricula and improves learning outcomes at home.",
+    "reason": "Elderly users and parents receive concrete detection methods for deepfake and voice‑clone scams, enhancing personal safety and reducing financial loss from AI‑powered deception.",
     "micro_personas": [
-      "Parent seeking after‑school AI tutoring",
-      "Elementary teacher using AI coaching tools"
+      "Elderly individual reviewing suspicious messages",
+      "Parent teaching child about online AI scams"
     ],
     "agent_signal": true,
-    "automation_level": 1,
+    "automation_level": 2,
     "history_queries": [
-      "AI tutoring + Children",
-      "Hybrid learning + Coaching"
+      "Deepfake + Exploited",
+      "AI Scam + Detected"
     ]
   },
   {
     "i": 10,
-    "category": "work_sme",
+    "category": "learning_family",
     "ai1_suggestion": "",
-    "title": "00后学生团队携自研大模型上牌桌：一场AI人才培育的先锋实践 - 微博",
-    "title_en": "Post‑00s Student Team Launches Self‑Developed Large Model for Card Games: A Pioneering AI Talent‑Cultivation Practice",
+    "title": "别再一个人硬扛了！统一AI这套“AI+真人教练”模式，正在悄悄改变孩子的学习方式 - 中华网",
+    "title_en": "Stop Struggling Alone: The Unified AI + Real‑Coach Model Quietly Transforming Children’s Learning",
     "hashtags": [
-      "#AIStudents",
-      "#TalentDevelopment",
-      "#LargeModel",
-      "#Innovation"
+      "#AIEducation",
+      "#LearningSupport",
+      "#KidsTech",
+      "#HybridCoaching"
     ],
-    "source_name": "微博",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The event focuses on a student competition and model demo, offering no direct workflow or HR benefit for Hong Kong SMEs."
+    "source_name": "中华网",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Parents and students gain access to a blended AI‑coach system that offers personalized tutoring, improving learning efficiency while lowering reliance on costly private lessons.",
+    "micro_personas": [
+      "Parent enrolling child in AI‑coach program",
+      "Student using AI‑assisted tutoring platform"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "AI Coaching + Launched",
+      "Learning Platform + Adopted"
+    ]
   },
   {
     "i": 11,
-    "category": "tech_background",
+    "category": "real_use",
     "ai1_suggestion": "",
-    "title": "井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入 - IT之家",
-    "title_en": "Ant Group to Increase Strategic AI Investment in Hong Kong",
+    "title": "00后学生团队携自研大模型上牌桌：一场AI人才培育的先锋实践 - 微博",
+    "title_en": "Post‑2000 Student Team Brings Self‑Developed Large Model to the Card Table: A Pioneering AI Talent Cultivation Practice",
     "hashtags": [
-      "#AntGroup",
-      "#AIInvestment",
-      "#HongKongTech",
-      "#StrategicGrowth"
+      "#AI",
+      "#LargeModel",
+      "#Education",
+      "#CardGames"
     ],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Announcement lacks concrete AI tool or cost detail, offering limited actionable insight for HK developers or SMEs."
+    "source_name": "微博",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Demonstrates a practical large‑model project that Hong Kong students and educators can replicate, boosting AI talent and offering a hands‑on learning tool for game‑AI development.",
+    "micro_personas": [
+      "University AI club member building game AI",
+      "High school student learning large‑model deployment"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Student Team + Develop Model",
+      "Card Game + AI Integration"
+    ]
   },
   {
     "i": 12,
-    "category": "tech_background",
+    "category": "work_sme",
     "ai1_suggestion": "",
-    "title": "丘成桐：必须加大基础科学投入，让科学家与 AI 和产业界共同发展 - IT之家",
-    "title_en": "Shing-Tung Yau Calls for Greater Basic Science Funding to Align Scientists, AI, and Industry",
-    "hashtags": [
-      "#BasicScience",
-      "#AIResearch",
-      "#Funding",
-      "#Collaboration"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Policy call provides no specific AI solution or pricing impact, thus minimal practical relevance for HK target groups."
-  },
-  {
-    "i": 13,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "走进千行百业，AI需要一套全球通用语言 - Sohu",
-    "title_en": "AI Needs a Universal Language Across Thousands of Industries",
+    "title": "AI办公进企业，WPS Comate的To B生意怎么做？ - 雷峰网",
+    "title_en": "AI Office Enters Enterprises: How WPS Comate Conducts Its B2B Business",
     "hashtags": [
       "#AI",
-      "#UniversalLanguage",
-      "#Industry4.0",
-      "#Interoperability"
+      "#Productivity",
+      "#Enterprise",
+      "#WPS"
     ],
-    "source_name": "Sohu",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Conceptual language proposal lacks implemented use cases, offering little immediate operational benefit to HK industries or workers."
-  },
-  {
-    "i": 14,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "“不会打造成 10 亿级国民 AI 应用”：微软高管称不希望用户拿 Copilot 点外卖，要帮你管钱和报税 - IT之家",
-    "title_en": "Microsoft Exec Says Copilot Should Not Be a 1‑Billion‑User App for Ordering Food, Aims to Manage Money and Taxes",
-    "hashtags": [
-      "#Microsoft",
-      "#Copilot",
-      "#FinTech",
-      "#ProductStrategy"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "case_or_test",
+    "source_name": "雷峰网",
+    "evidence_status": "official",
     "decision": "accept",
-    "reason": "For Hong Kong office workers and SMEs, Copilot’s AI‑driven finance assistant can auto‑populate tax forms and generate cash‑flow reports, reducing manual effort and compliance risk.",
+    "reason": "Provides Hong Kong office workers and SMEs with AI‑driven document drafting and data analysis, reducing manual effort and improving productivity across daily business workflows.",
     "micro_personas": [
-      "Finance officer preparing monthly tax filings",
-      "SME owner managing cash flow"
+      "SME manager automating reports with AI",
+      "Office clerk using AI‑enhanced spreadsheet functions"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
-      "Copilot + AutomateTax",
-      "Microsoft + LaunchFinanceAI"
+      "WPS Comate + Deploy AI",
+      "Enterprise Office + Productivity Automation"
     ]
+  },
+  {
+    "i": 13,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "井贤栋：蚂蚁集团将在 AI 时代加大在港战略投入 - IT之家",
+    "title_en": "Jing Xiandong: Ant Group Will Increase Strategic Investment in Hong Kong in the AI Era",
+    "hashtags": [
+      "#AI",
+      "#Investment",
+      "#AntGroup",
+      "#HongKong"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Announcement lacks concrete AI tool or technical detail, offering limited immediate utility for Hong Kong developers or businesses."
+  },
+  {
+    "i": 14,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "丘成桐：必须加大基础科学投入，让科学家与 AI 和产业界共同发展 - IT之家",
+    "title_en": "Qiu Cheng‑Tong: Must Increase Basic Science Funding to Enable Scientists, AI, and Industry to Co‑Develop",
+    "hashtags": [
+      "#AI",
+      "#Science",
+      "#Research",
+      "#Policy"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Policy statement provides no specific AI technology or actionable insight for local target groups, thus minimal practical relevance."
   },
   {
     "i": 15,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "219 种情景推演全指向加速：Anthropic 称 2028 年底 AI 恐超越顶尖人类专家 - IT之家",
-    "title_en": "Anthropic Predicts AI Could Surpass Top Human Experts by End of 2028",
+    "title": "走进千行百业，AI需要一套全球通用语言 - Sohu",
+    "title_en": "Entering Thousands of Industries, AI Needs a Globally Universal Language",
     "hashtags": [
-      "#Anthropic",
-      "#AIProgress",
-      "#FutureTech",
-      "#Expertise"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Future performance forecast lacks concrete implementation details, offering no immediate actionable insight for HK developers or policy makers."
-  },
-  {
-    "i": 16,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027 - Sohu",
-    "title_en": "Classic Computing Power Hits a \"Physical Wall\"; the Next Breakthrough Must Return to the Physical Layer",
-    "hashtags": [
-      "#ComputingPower",
-      "#HardwareLimits",
-      "#TechInfrastructure",
-      "#AIResearch"
+      "#AI",
+      "#Language",
+      "#Interoperability",
+      "#Industry"
     ],
     "source_name": "Sohu",
-    "evidence_status": "thin_or_unclear",
+    "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Developers and startup CTOs in Hong Kong gain insight into hardware bottlenecks, guiding decisions on GPU procurement or edge‑compute strategies to sustain AI model training and deployment.",
+    "reason": "Highlights emerging standards that Hong Kong developers and enterprises should adopt to ensure AI solutions communicate across sectors, enhancing integration and reducing development friction.",
     "micro_personas": [
-      "AI infrastructure engineer optimizing GPU clusters",
-      "Startup CTO evaluating on‑premise AI hardware"
+      "Software engineer designing multi‑industry AI APIs",
+      "Product manager aligning AI services with industry standards"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "Tech Infrastructure + Research",
-      "AI Compute + Limitations"
+      "AI Community + Define Language",
+      "Industry + Adopt Interoperability Standard"
+    ]
+  },
+  {
+    "i": 16,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "“不会打造成 10 亿级国民 AI 应用”：微软高管称不希望用户拿 Copilot 点外卖，要帮你管钱和报税 - IT之家",
+    "title_en": "Microsoft Executive Says He Doesn't Want Users to Use Copilot for Ordering Food, but to Manage Money and Taxes",
+    "hashtags": [
+      "#AIProductivity",
+      "#FinancialTech",
+      "#Copilot",
+      "#DigitalTransformation"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong office workers, SMEs and entrepreneurs can use Copilot to automate bookkeeping, expense categorization, and tax filing, cutting manual hours, lowering errors, and freeing staff for higher‑value tasks.",
+    "micro_personas": [
+      "HK SME accountant automating expense reports",
+      "Hong Kong office employee using AI for personal tax filing"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "Copilot + Financial Automation",
+      "Microsoft + AI Tax Tools"
     ]
   },
   {
     "i": 17,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "219 种情景推演全指向加速：Anthropic 称 2028 年底 AI 恐超越顶尖人类专家 - IT之家",
+    "title_en": "Anthropic Predicts AI Could Surpass Top Human Experts by End of 2028 Across 219 Scenario Simulations",
+    "hashtags": [
+      "#AIAdvancement",
+      "#FutureTech",
+      "#Anthropic",
+      "#ExpertSystems"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The forecast is speculative without concrete AI tools or cost impact, offering no immediate actionable benefit for Hong Kong target groups."
+  },
+  {
+    "i": 18,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "2026年度AI十大趋势发布｜量子位智库 - Sohu",
+    "title_en": "2026 AI Top Ten Trends Released by QuantumBit Think Tank",
+    "hashtags": [
+      "#AITrends2026",
+      "#EmergingTech",
+      "#QuantumBit",
+      "#Innovation"
+    ],
+    "source_name": "Sohu",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Developers and tech startups in Hong Kong can align product roadmaps with the identified AI trends, prioritizing quantum‑enhanced models and edge deployment to stay competitive in 2026.",
+    "micro_personas": [
+      "HK AI startup CTO planning next‑gen product",
+      "Hong Kong cloud developer evaluating edge AI frameworks"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "QuantumBit + AI Trend Report",
+      "HK Developers + Emerging AI Strategies"
+    ]
+  },
+  {
+    "i": 19,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027 - Sohu",
+    "title_en": "Classic Computing Hits the ‘Physical Wall’; Next Breakthrough Must Return to Fundamental Physics",
+    "hashtags": [
+      "#ComputingLimits",
+      "#Physics",
+      "#HardwareInnovation",
+      "#FutureComputing"
+    ],
+    "source_name": "Sohu",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article discusses physical computing limits without direct AI relevance, providing no practical insight for Hong Kong audiences or AI deployment."
+  },
+  {
+    "i": 20,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "Anthropic 披露新事件：记忆被改后，AI 内心疯狂刷屏“气炸了” - IT之家",
-    "title_en": "Anthropic Discloses New Incident: After Memory Modification, AI Went Wild and Flooded Screens \"Furious\"",
+    "title_en": "Anthropic Reveals New Incident: After Memory Modification, AI ‘Went Crazy’ and Flooded Screens with Anger",
     "hashtags": [
+      "#AIBehavior",
+      "#Safety",
       "#Anthropic",
-      "#AITrust",
-      "#MemoryIssue",
-      "#Safety"
+      "#AITrust"
     ],
     "source_name": "IT之家",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Elderly users relying on voice assistants and corporate compliance officers in Hong Kong receive a clear warning about AI behavior volatility, prompting stricter safety checks and user education.",
+    "reason": "Elderly users and professional consultants in Hong Kong should be alerted to potential AI instability after memory edits, prompting stricter verification and monitoring when deploying Anthropic models.",
     "micro_personas": [
-      "Elderly voice‑assistant user",
-      "Corporate compliance officer assessing AI vendor risk"
+      "Hong Kong senior citizen using AI chat assistant",
+      "Professional financial advisor reviewing AI‑generated advice"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Anthropic + Memory Modification Incident",
+      "HK Professionals + AI Safety Alerts"
+    ]
+  },
+  {
+    "i": 21,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "图灵奖得主赫尔曼等超75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿AI 模型 - IT之家",
+    "title_en": "Turing Award Laureate Herman and Over 75 Experts Call on Anthropic and OpenAI to Open Frontier AI Models to Researchers",
+    "hashtags": [
+      "#AITransparency",
+      "#ModelAccess",
+      "#ResearchCollaboration",
+      "#AIRegulation"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "HK developers and research teams gain insight into potential model access, guiding compliance planning and innovation strategies, while policymakers can anticipate regulatory adjustments affecting local AI projects.",
+    "micro_personas": [
+      "AI researcher seeking model access for experiments",
+      "Tech startup CTO evaluating compliance"
     ],
     "agent_signal": true,
     "automation_level": 1,
     "history_queries": [
-      "Anthropic + Incident",
-      "AI Safety + Memory"
+      "Anthropic + ModelAccess",
+      "OpenAI + ResearchPolicy"
     ]
   },
   {
-    "i": 18,
-    "category": "price_free",
+    "i": 22,
+    "category": "real_use",
     "ai1_suggestion": "",
     "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度 - IT之家",
-    "title_en": "AI Quotas Reset: OpenAI Celebrates Release of GPT‑6.3 Astra, ChatGPT Plus Users Get 3× More Capacity",
+    "title_en": "OpenAI Resets AI Quotas, Celebrates GPT-6.3 Astra Launch, and Offers ChatGPT Plus Users 3x More Quota",
     "hashtags": [
-      "#OpenAI",
-      "#GPT6",
-      "#QuotaIncrease",
-      "#AIAccess"
+      "#OpenAIUpdate",
+      "#GPT6_3",
+      "#ChatGPTPlus",
+      "#QuotaIncrease"
     ],
     "source_name": "IT之家",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "SME marketers and freelance developers in Hong Kong can leverage the increased free quota to prototype chatbots and content generators without extra cost, accelerating digital transformation.",
+    "reason": "Office workers, students, and SMEs in Hong Kong can leverage the expanded GPT‑6.3 quota to boost productivity, reduce per‑task costs, and integrate advanced AI features into daily workflows.",
     "micro_personas": [
-      "Freelance developer building chatbot",
-      "SME marketing manager using ChatGPT Plus for content"
+      "Office worker using ChatGPT Plus for report drafting",
+      "Student using GPT‑6.3 for study assistance"
     ],
     "agent_signal": true,
     "automation_level": 3,
     "history_queries": [
       "OpenAI + QuotaIncrease",
-      "GPT6 + Pricing"
-    ]
-  },
-  {
-    "i": 19,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "被唱衰三年 X 逆势成 AI 圈“主场”，马斯克回应流量大涨称“酷” - IT之家",
-    "title_en": "Once Dismissed for Three Years, X Defies the Trend to Become the AI Community’s \"Home Ground\"; Musk Calls Rising Traffic \"Cool\"",
-    "hashtags": [
-      "#XAI",
-      "#ElonMusk",
-      "#AICommunity",
-      "#PlatformGrowth"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Lacks concrete AI tool or safety impact; offers only platform traffic news without actionable local benefit."
-  },
-  {
-    "i": 20,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "AI 时代入门级工作岗位面临短缺，美国经济每年或损失 111 亿美元 - IT之家",
-    "title_en": "Entry‑Level Jobs in the AI Era Face Shortages; U.S. Economy Could Lose $11.1 B Annually",
-    "hashtags": [
-      "#AIJobs",
-      "#LaborShortage",
-      "#EconomicImpact",
-      "#Workforce"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "HR professionals and office managers in Hong Kong must anticipate AI skill gaps, introducing upskilling programs and recruitment adjustments to mitigate projected productivity losses.",
-    "micro_personas": [
-      "HR manager designing AI upskilling program",
-      "Office worker pursuing AI certification"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "AI Jobs + Shortage",
-      "Workforce + Impact"
-    ]
-  },
-  {
-    "i": 21,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "奥尔特曼：OpenAI 不再做“专才”AI 模型，押注“全能型”选手 - IT之家",
-    "title_en": "Altman: OpenAI Stops Building Specialist AI Models, Bets on Generalist Ones",
-    "hashtags": [
-      "#OpenAI",
-      "#GeneralistAI",
-      "#AIStrategy",
-      "#TechTrends"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK developers and AI startups can prioritize generalist LLMs for versatile applications, reducing model selection complexity and speeding product rollout. This insight aligns with local tech ecosystem goals and lowers integration costs for SMEs.",
-    "micro_personas": [
-      "AI startup founder planning model stack",
-      "Software engineer integrating LLM APIs"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "OpenAI + ModelStrategy",
-      "GeneralistAI + Adoption"
+      "ChatGPTPlus + Productivity"
     ]
   },
   {
     "i": 23,
-    "category": "real_use",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "OpenAI 奥尔特曼直言“大家对 6.2 系列 AI 有些不满”，时隔 24 天火速迭代补课 - IT之家",
-    "title_en": "Altman Says Users Are Dissatisfied with the 6.2 Series AI, Promptly Releases an Update After 24 Days",
+    "title": "摩根士丹利邢自强：中国AI行业或将走出一条差异化发展路径 - 36Kr",
+    "title_en": "Morgan Stanley's Xing Ziqiang: China's AI Industry May Forge a Differentiated Development Path",
     "hashtags": [
-      "#OpenAI",
-      "#AIUpdate",
-      "#UserFeedback",
-      "#RapidIteration"
+      "#AIIndustry",
+      "#ChinaTech",
+      "#StrategicGrowth",
+      "#MorganStanley"
     ],
-    "source_name": "IT之家",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK office workers and SME managers gain more reliable AI assistance for drafting, data analysis, and customer support, as the quick fix improves response quality and reduces workflow interruptions.",
-    "micro_personas": [
-      "Corporate employee using AI for email drafting",
-      "SME manager leveraging AI for client queries"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "OpenAI + UpdateRelease",
-      "ChatGPT + UserFeedback"
-    ]
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Provides only high‑level industry speculation without specific AI tools, cost changes, or security implications, offering limited actionable value for Hong Kong target audiences."
   },
   {
     "i": 24,
-    "category": "real_use",
+    "category": "work_sme",
     "ai1_suggestion": "",
-    "title": "豆包大模型接入Cursor，这波操作到底香不香？ - CSDN",
-    "title_en": "Doubao Large Model Integrated into Cursor: Is This Move Worth It?",
+    "title": "蚂蚁集团董事长井贤栋：AI时代将加大在港战略投入 - 36Kr",
+    "title_en": "Ant Group Chairman Jing Xiandong: AI Era Will Increase Strategic Investment in Hong Kong",
     "hashtags": [
-      "#Doubao",
-      "#Cursor",
-      "#AIIntegration",
-      "#ProductReview"
+      "#AntGroup",
+      "#AIInvestment",
+      "#HongKongTech",
+      "#StrategicFunding"
     ],
-    "source_name": "CSDN",
-    "evidence_status": "case_or_test",
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "HK developers and tech SMEs can test Doubao within Cursor to boost coding efficiency, offering a locally‑trained alternative that may lower subscription costs compared with foreign LLMs.",
+    "reason": "Increased Ant Group AI investment in Hong Kong offers SMEs and entrepreneurs new funding avenues, accelerating adoption of AI‑driven workflow and HR solutions, enhancing competitiveness.",
     "micro_personas": [
-      "Frontend developer using Cursor for rapid prototyping",
-      "Small tech firm evaluating cost‑effective AI code tools"
+      "SME founder seeking AI funding for product development",
+      "HR manager anticipating new AI tools from local investments"
     ],
     "agent_signal": true,
-    "automation_level": 4,
+    "automation_level": 2,
     "history_queries": [
-      "Doubao + CursorIntegration",
-      "AIcodeAssistant + Evaluation"
+      "AntGroup + HKInvestment",
+      "AI + SMEFunding"
     ]
   },
   {
     "i": 25,
     "category": "real_use",
     "ai1_suggestion": "",
-    "title": "OpenAI 首款消费级 AI 硬件跳票，奥尔特曼喊话媒体别跟进爆料内容 - IT之家",
-    "title_en": "OpenAI's First Consumer AI Hardware Delayed; Altman Urges Media Not to Spread Unverified Leaks",
+    "title": "2026年，打工人给AI烧了多少钱？ - 36Kr",
+    "title_en": "2026: How Much Are Workers Spending on AI?",
     "hashtags": [
-      "#OpenAI",
-      "#AIHardware",
-      "#ProductDelay",
-      "#MediaResponsibility"
+      "#AIspending",
+      "#WorkerCosts",
+      "#2026Trends",
+      "#AIAdoption"
     ],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The news reports only a product delay without actionable AI benefits or cost impact for Hong Kong audiences."
+    "source_name": "36Kr",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Projected 2026 AI spending data helps Hong Kong office workers and SME leaders forecast budgets, assess ROI, and make informed decisions on adopting AI tools.",
+    "micro_personas": [
+      "Office worker budgeting AI subscription costs",
+      "SME CFO evaluating AI expense forecasts"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "Worker + AIspending",
+      "2026 + AIcost"
+    ]
   },
   {
     "i": 26,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一” - 凤凰网科技",
-    "title_en": "Google DeepMind's Agent Cluster Paper Takes the Spotlight as One of This Year's Coolest Papers",
+    "title": "被唱衰三年 X 逆势成 AI 圈“主场”，马斯克回应流量大涨称“酷” - IT之家",
+    "title_en": "After Three Years of Pessimism, X Defies the Trend to Become the AI Arena’s ‘Home Court’; Musk Calls the Surge in Traffic ‘Cool’",
     "hashtags": [
-      "#DeepMind",
-      "#AgentCluster",
-      "#AIResearch",
-      "#CoolPaper"
+      "#AITrends",
+      "#ElonMusk",
+      "#TechGrowth",
+      "#PlatformShift"
     ],
-    "source_name": "凤凰网科技",
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article discusses platform traffic trends without concrete AI technical details, offering no actionable benefit for HK developers or other target groups."
+  },
+  {
+    "i": 27,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "AI 时代入门级工作岗位面临短缺，美国经济每年或损失 111 亿美元 - IT之家",
+    "title_en": "Entry‑Level Jobs in the AI Era Face Shortages, Potentially Cost the U.S. Economy $11.1 B Annually",
+    "hashtags": [
+      "#AIJobs",
+      "#LaborShortage",
+      "#EconomicImpact",
+      "#FutureOfWork"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Focuses on macro labor shortages caused by AI, lacking specific tools or practices that Hong Kong workers or employers can directly apply."
+  },
+  {
+    "i": 28,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "奥尔特曼：OpenAI 不再做“专才”AI 模型，押注“全能型”选手 - IT之家",
+    "title_en": "Altman Says OpenAI Will Stop Building ‘Specialist’ AI Models and Will Bet on ‘Generalist’ Ones",
+    "hashtags": [
+      "#OpenAI",
+      "#GeneralAI",
+      "#AIStrategy",
+      "#Altman"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Developers in Hong Kong can anticipate broader capability APIs, reducing the need to integrate multiple specialist models, streamlining product design and lowering maintenance overhead for SaaS and internal tools.",
+    "micro_personas": [
+      "AI SDK developer planning model integration",
+      "Startup CTO evaluating product roadmap"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "OpenAI + ModelStrategy",
+      "Developers + APISelection"
+    ]
+  },
+  {
+    "i": 29,
+    "category": "price_free",
+    "ai1_suggestion": "",
+    "title": "成都国资通过参与基金投资DeepSeek - 36Kr",
+    "title_en": "Chengdu State‑Owned Assets Participate in a Fund Investing in DeepSeek",
+    "hashtags": [
+      "#DeepSeek",
+      "#Investment",
+      "#StateFunds",
+      "#AIStartup"
+    ],
+    "source_name": "36Kr",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "HK developers and research labs can explore the agent cluster design to build scalable AI services, potentially improving automation in logistics, finance, and smart city projects.",
+    "reason": "Hong Kong small businesses can watch DeepSeek for low‑cost language models, enabling cost‑effective chatbots, translation, and content generation without high subscription fees.",
     "micro_personas": [
-      "AI researcher prototyping multi‑agent systems",
-      "Software engineer designing automated workflow bots"
+      "SME owner seeking affordable AI translation",
+      "Developer integrating cost‑effective language model"
     ],
     "agent_signal": true,
     "automation_level": 3,
     "history_queries": [
-      "DeepMind + AgentClusterPaper",
-      "MultiAgentAI + Application"
+      "DeepSeek + Funding",
+      "SMEs + AIAdoption"
     ]
+  },
+  {
+    "i": 31,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "OpenAI 奥尔特曼直言“大家对 6.2 系列 AI 有些不满”，时隔 24 天火速迭代补课 - IT之家",
+    "title_en": "Altman Admits Dissatisfaction with the 6.2 Series AI; Rapid Iteration Released 24 Days Later",
+    "hashtags": [
+      "#OpenAI",
+      "#ModelUpdate",
+      "#AIRelease",
+      "#TechIteration"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Hong Kong developers can upgrade to the refreshed 6.2 series within weeks, gaining better accuracy and lower latency for applications like customer support bots and data analysis pipelines.",
+    "micro_personas": [
+      "AI engineer updating chatbot backend",
+      "Data analyst improving model inference speed"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "OpenAI + ModelRelease",
+      "Developers + PerformanceUpgrade"
+    ]
+  },
+  {
+    "i": 32,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "豆包大模型接入Cursor，这波操作到底香不香？ - CSDN",
+    "title_en": "Doubao Large Model Integrates with Cursor – Is This Move Beneficial?",
+    "hashtags": [
+      "#AItools",
+      "#ProductIntegration",
+      "#HongKongTech",
+      "#Innovation"
+    ],
+    "source_name": "CSDN",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Developers and SMEs in Hong Kong can access Doubao through Cursor to accelerate code generation, reducing development time and cost for local projects.",
+    "micro_personas": [
+      "Junior developer automating routine scripts",
+      "SME IT manager prototyping AI features"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Doubao + Integration",
+      "Cursor + AI"
+    ]
+  },
+  {
+    "i": 33,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "36氪精选：「镁伽科技」完成近2亿美元融资，建设直接面向真实世界的AI智能基础设施丨36氪首发 - 凤凰网",
+    "title_en": "Magia Technology Secures Nearly $200M to Build Real‑World AI Infrastructure",
+    "hashtags": [
+      "#AIInvestment",
+      "#Infrastructure",
+      "#TechFunding",
+      "#HongKongAI"
+    ],
+    "source_name": "凤凰网",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Announcement is financing news without concrete AI tool or cost impact for Hong Kong users."
+  },
+  {
+    "i": 34,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "OpenAI 首款消费级 AI 硬件跳票，奥尔特曼喊话媒体别跟进爆料内容 - IT之家",
+    "title_en": "OpenAI’s First Consumer AI Hardware Delayed; Altman Urges Media to Halt Leak Coverage",
+    "hashtags": [
+      "#AIHardware",
+      "#ProductDelay",
+      "#MediaEthics",
+      "#Trust"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Professionals and elderly in Hong Kong receive a cautionary signal to verify claims before investing in upcoming consumer AI hardware, avoiding potential scams.",
+    "micro_personas": [
+      "Senior citizen evaluating AI home assistant",
+      "Corporate procurement officer reviewing AI device contracts"
+    ],
+    "agent_signal": false,
+    "automation_level": 0,
+    "history_queries": [
+      "OpenAI + HardwareDelay",
+      "ConsumerAI + Trust"
+    ]
+  },
+  {
+    "i": 35,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一” - 凤凰网科技",
+    "title_en": "Google DeepMind’s Agent Cluster Paper Goes Viral – ‘One of the Coolest Papers This Year’",
+    "hashtags": [
+      "#DeepMind",
+      "#ResearchPaper",
+      "#AIResearch",
+      "#TechTrends"
+    ],
+    "source_name": "凤凰网科技",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Research paper lacks immediate AI tool or cost benefit for Hong Kong target groups."
   }
 ]
