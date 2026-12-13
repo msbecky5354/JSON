@@ -8,43 +8,16 @@
     "hashtags": [
       "#Windows11",
       "#MicrosoftUpdate",
-      "#SystemPerformance",
-      "#TechNews"
+      "#TechSupport",
+      "#Performance"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "The article discusses a Windows 11 task manager bug without any AI component, offering no AI‑related utility for Hong Kong audiences."
+    "reject_reason": "No AI component present; the issue concerns Windows OS performance, offering no AI‑related utility for Hong Kong audiences."
   },
   {
     "i": 2,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "網安事故頻現 近600企業申請政府免費AI保安掃描 - 堅料網",
-    "title_en": "Frequent Cybersecurity Incidents Prompt Nearly 600 Companies to Apply for Government Free AI Security Scans",
-    "hashtags": [
-      "#CyberSecurity",
-      "#AIProtection",
-      "#FreeScan",
-      "#HKBusiness"
-    ],
-    "source_name": "堅料網",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Free AI security scans help Hong Kong firms quickly identify cyber threats, protecting professionals and vulnerable elderly employees from phishing and ransomware, aligning with safety‑trust priorities.",
-    "micro_personas": [
-      "IT security manager in an SME",
-      "Senior executive overseeing data protection"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Company + Apply for AI scan",
-      "Government + Offer free security service"
-    ]
-  },
-  {
-    "i": 3,
     "category": "price_free",
     "ai1_suggestion": "",
     "title": "Can’t beat the retry tax: the real economics of cheap Chinese AI video generators",
@@ -58,175 +31,167 @@
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "Understanding low per‑second pricing enables Hong Kong SMEs and entrepreneurs to budget AI video production, expanding marketing capabilities while keeping expenses minimal.",
+    "reason": "HK SMEs and freelance developers can leverage the low‑cost Chinese AI video APIs to produce marketing clips, reducing production budgets and accelerating content turnaround, enhancing competitiveness in local digital campaigns.",
     "micro_personas": [
-      "SME marketing manager",
-      "Startup founder creating promotional videos"
+      "SME marketing manager creating promotional videos",
+      "Freelance developer integrating AI video API"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Chinese AI Video Generators + Cost Analysis",
+      "AI Video API + Pricing"
+    ]
+  },
+  {
+    "i": 3,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "一張手機相可估死亡風險 丹麥研究指 AI 勝急症分流評分",
+    "title_en": "A Single Photo Can Estimate Mortality Risk: Danish Study Shows AI Outperforms Emergency Triage Scoring",
+    "hashtags": [
+      "#AIHealth",
+      "#MedicalAI",
+      "#SafetyTrust",
+      "#RiskAssessment"
+    ],
+    "source_name": "未知",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Hong Kong emergency departments and elderly care services can adopt the AI mortality‑risk tool to prioritize critical patients, improving triage accuracy and reducing waiting times for vulnerable seniors in hospitals.",
+    "micro_personas": [
+      "Hospital emergency physician evaluating patient risk",
+      "Elderly caregiver using mobile health risk assessment app"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "Company + Evaluate AI video cost",
-      "Video + Generate with AI"
+      "AI Mortality Risk + Emergency Triage",
+      "Medical AI + Safety Trust"
     ]
   },
   {
     "i": 4,
     "category": "real_use",
     "ai1_suggestion": "",
-    "title": "一張手機相可估死亡風險 丹麥研究指 AI 勝急症分流評分",
-    "title_en": "A Single Photo Can Estimate Mortality Risk: Danish Study Shows AI Outperforms Emergency Triage Scoring",
-    "hashtags": [
-      "#HealthAI",
-      "#RiskPrediction",
-      "#MedicalTech",
-      "#AIResearch"
-    ],
-    "source_name": "未知",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "The AI triage tool offers Hong Kong hospitals faster risk assessment, aiding clinicians and protecting elderly patients by prioritizing care based on accurate mortality predictions.",
-    "micro_personas": [
-      "Emergency department physician",
-      "Family caregiver evaluating patient risk"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Hospital + Implement AI triage",
-      "Patient + Assess mortality risk"
-    ]
-  },
-  {
-    "i": 6,
-    "category": "tools_access",
-    "ai1_suggestion": "",
     "title": "OpenAI、Mazda 用 4 隊 AI 改車 CX-5 模擬減阻 9.3%",
-    "title_en": "OpenAI and Mazda Deploy Four AI Teams to Redesign CX‑5, Achieving 9.3% Drag Reduction",
+    "title_en": "OpenAI and Mazda Use Four AI Teams to Redesign CX-5, Achieving 9.3% Drag Reduction",
     "hashtags": [
-      "#AutomotiveAI",
+      "#AIDesign",
+      "#AutomotiveInnovation",
       "#OpenAI",
       "#Mazda",
-      "#DesignInnovation"
+      "#Efficiency"
     ],
     "source_name": "未知",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "The AI‑driven design workflow demonstrates to Hong Kong automotive engineers and product developers how to leverage generative models for aerodynamic improvements, fostering local innovation.",
+    "reason": "Hong Kong automotive engineers and component suppliers can apply the AI‑driven aerodynamic design workflow to cut drag, lower fuel consumption, and accelerate product development cycles for local vehicle projects today.",
     "micro_personas": [
-      "Automotive design engineer",
-      "SME product developer in vehicle accessories"
+      "Automotive design engineer optimizing aerodynamics",
+      "Product manager at HK car parts supplier evaluating efficiency gains"
     ],
     "agent_signal": true,
-    "automation_level": 3,
+    "automation_level": 4,
     "history_queries": [
-      "Company + Use AI for design",
-      "Vehicle + Optimize aerodynamics"
+      "AI Automotive Design + Drag Reduction",
+      "OpenAI + Vehicle Aerodynamics"
     ]
   },
   {
-    "i": 9,
-    "category": "tech_background",
+    "i": 5,
+    "category": "work_sme",
     "ai1_suggestion": "",
     "title": "Ant Group to boost frontier AI investments in Hong Kong as city hosts robotics challenge",
     "title_en": "Ant Group to Boost Frontier AI Investments in Hong Kong as City Hosts Robotics Challenge",
     "hashtags": [
+      "#AntGroup",
       "#AIInvestment",
-      "#Robotics",
       "#HongKongTech",
-      "#AntGroup"
+      "#RoboticsChallenge",
+      "#FrontierAI"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Lacks concrete AI tool or deployment details; investment news offers no immediate utility for HK developers."
+    "reject_reason": "Focuses on investment announcements rather than concrete AI tools or workflow benefits, providing limited immediate value to HK SMEs."
   },
   {
-    "i": 10,
+    "i": 6,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "Banks need a post-quantum, post-AI upgrade – starting now",
     "title_en": "Banks Need a Post‑Quantum, Post‑AI Upgrade – Starting Now",
     "hashtags": [
-      "#PostQuantum",
-      "#BankingSecurity",
-      "#FinTech",
-      "#HKPayments"
+      "#PostQuantumSecurity",
+      "#BankingInnovation",
+      "#HongKongFinance"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "Highlights imminent AI‑driven security threats to banking apps, urging Hong Kong professionals and elderly users to demand post‑quantum encryption upgrades, protecting transactions and building trust in digital payments.",
+    "reason": "Office workers and professionals using banking apps gain stronger transaction protection, reducing fraud risk and complying with upcoming post‑quantum regulations, enhancing trust in digital payments across the city today.",
     "micro_personas": [
-      "Bank security officer implementing post‑quantum encryption",
-      "Elderly user concerned about transaction safety"
+      "Office worker using mobile banking for daily expenses",
+      "Financial analyst reviewing transaction security"
     ],
     "agent_signal": true,
-    "automation_level": 2,
+    "automation_level": 3,
     "history_queries": [
       "Banks + Upgrade",
       "Encryption + Post‑Quantum"
     ]
   },
   {
-    "i": 11,
-    "category": "tools_access",
+    "i": 7,
+    "category": "tech_background",
     "ai1_suggestion": "",
     "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
     "title_en": "Huawei Projects Tenfold Surge in Ascend AI Chip Shipments Despite US Export Controls",
     "hashtags": [
       "#AIChips",
       "#Huawei",
-      "#Hardware",
-      "#TechSupply"
+      "#TechGrowth"
     ],
     "source_name": "未知",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Huawei’s surge in Ascend AI chip shipments expands affordable high‑performance compute for Hong Kong developers and SMEs, enabling local model training and AI product deployment at lower cost.",
+    "reason": "Developers in Hong Kong can access high‑performance Ascend AI chips, enabling faster model training and lower inference costs, supporting local AI startups and reducing reliance on foreign hardware for innovation.",
     "micro_personas": [
-      "AI startup engineer building models on Ascend GPUs",
-      "SME IT manager procuring AI accelerators"
+      "AI startup CTO evaluating hardware options",
+      "Freelance ML engineer scaling models"
     ],
     "agent_signal": true,
-    "automation_level": 3,
+    "automation_level": 2,
     "history_queries": [
-      "Huawei + Chip shipments",
-      "AI compute + Procurement"
+      "Huawei + ChipShipment",
+      "AIHardware + MarketGrowth"
     ]
   },
   {
-    "i": 12,
+    "i": 8,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "As global AI fears reach fever pitch, China races to recruit safety engineers",
-    "title_en": "As Global AI Fears Rise, China Races to Recruit Safety Engineers",
+    "title_en": "As Global AI Fears Reach Fever Pitch, China Races to Recruit Safety Engineers",
     "hashtags": [
       "#AISafety",
       "#TalentWar",
-      "#AIResearch",
-      "#ChinaTech"
+      "#AIResearch"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Focuses on Chinese talent recruitment without direct AI safety impact or actionable guidance for Hong Kong audiences."
-  },
-  {
-    "i": 13,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "機構企業共話發展路徑深圳模力營首次赴港舉辦交流會- 灣區企業 - 香港文匯報",
-    "title_en": "Institutions and Enterprises Discuss Development Path; Shenzhen MoLiCamp Holds First Hong Kong Exchange",
-    "hashtags": [
-      "#SMECollaboration",
-      "#BusinessExchange",
-      "#HongKong",
-      "#Shenzhen"
+    "decision": "accept",
+    "reason": "Hong Kong professionals can anticipate increased demand for AI safety expertise, prompting upskilling opportunities, while heightened safety focus reassures elderly users about trustworthy AI services and mitigates fraud risks.",
+    "micro_personas": [
+      "Mid‑level IT manager planning AI safety training",
+      "Elderly user advocacy group leader"
     ],
-    "source_name": "香港文匯報",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Event description lacks AI content; it centers on business exchange without AI tool or workflow relevance for Hong Kong SMEs."
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "China + AI SafetyHiring",
+      "Talent + AIRiskManagement"
+    ]
   }
 ]
