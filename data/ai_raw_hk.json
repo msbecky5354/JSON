@@ -7,9 +7,9 @@
     "title_en": "Budget Proposal to Allocate More Resources to Innovation and AI Development",
     "hashtags": [
       "#AIInvestment",
-      "#InnovationHK",
-      "#TechFunding",
-      "#SmartCity"
+      "#InnovationFunding",
+      "#HKTech",
+      "#Policy"
     ],
     "source_name": "香港電台新聞網",
     "evidence_status": "thin_or_unclear",
@@ -18,15 +18,32 @@
   },
   {
     "i": 2,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "普通話台|飛越大中華|朔音科技首席執行官兼創始人左一翔下：灣區實現AI規範化的重要性 - 香港電台",
+    "title_en": "Bay Area AI Standardization Importance Highlighted by Suoyin Technology CEO",
+    "hashtags": [
+      "#AIRegulation",
+      "#BayAreaTech",
+      "#AIStandards",
+      "#HKTech"
+    ],
+    "source_name": "香港電台",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 3,
     "category": "real_use",
     "ai1_suggestion": "",
     "title": "Microsoft 確認 Windows 11 工作管理員報錯 CPU 速度 效能不受影響 - unwire",
     "title_en": "Microsoft Confirms Windows 11 Task Manager CPU Speed Error Does Not Affect Performance",
     "hashtags": [
       "#Windows11",
+      "#TechBug",
       "#Performance",
-      "#TechSupport",
-      "#CPU"
+      "#Microsoft"
     ],
     "source_name": "unwire",
     "evidence_status": "thin_or_unclear",
@@ -34,16 +51,16 @@
     "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 3,
-    "category": "price_free",
+    "i": 4,
+    "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "網安事故頻現 近600企業申請政府免費AI保安掃描 - 堅料網",
-    "title_en": "Nearly 600 Companies Apply for Government's Free AI Security Scan Amid Rising Cyber Incidents",
+    "title_en": "Nearly 600 Companies Apply for Free Government AI Security Scans Amid Rising Cyber Incidents",
     "hashtags": [
-      "#CyberSecurity",
-      "#FreeAI",
-      "#SMEProtection",
-      "#HKTech"
+      "#AISecurity",
+      "#CyberSafety",
+      "#FreeScan",
+      "#HKBusinesses"
     ],
     "source_name": "堅料網",
     "evidence_status": "thin_or_unclear",
@@ -51,11 +68,11 @@
     "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 4,
-    "category": "tech_background",
+    "i": 5,
+    "category": "price_free",
     "ai1_suggestion": "",
     "title": "Can’t beat the retry tax: the real economics of cheap Chinese AI video generators",
-    "title_en": "Can’t Beat the Retry Tax: The Real Economics of Cheap Chinese AI Video Generators",
+    "title_en": "The Real Economics of Cheap Chinese AI Video Generators: Why Low Prices May Be Misleading",
     "hashtags": [
       "#AIVideo",
       "#CostAnalysis",
@@ -68,101 +85,136 @@
     "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 5,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "一張手機相可估死亡風險 丹麥研究指 AI 勝急症分流評分 - unwire",
-    "title_en": "A Single Phone Photo Can Estimate Mortality Risk, Danish Study Shows AI Outperforms Emergency Triage Scores",
-    "hashtags": [
-      "#HealthAI",
-      "#RiskAssessment",
-      "#MedicalTech",
-      "#AIResearch"
-    ],
-    "source_name": "unwire",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
-  },
-  {
     "i": 6,
     "category": "real_use",
     "ai1_suggestion": "",
-    "title": "科技園初創研AI遠距復健系統長者足不出戶居家做理療- 港聞 - dotdotnews",
-    "title_en": "TechPark Startup Develops AI Remote Rehabilitation System for Seniors to Receive Home Therapy",
+    "title": "一張手機相可估死亡風險 丹麥研究指 AI 勝急症分流評分 - unwire",
+    "title_en": "A Single Phone Photo Can Estimate Mortality Risk, Danish Study Shows AI Outperforms Emergency Triage Scoring",
     "hashtags": [
       "#AIHealth",
-      "#ElderCare",
-      "#RemoteRehab",
-      "#HongKongTech"
+      "#PredictiveAnalytics",
+      "#PublicSafety"
     ],
-    "source_name": "dotdotnews",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "source_name": "unwire",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "HK emergency physicians can adopt the AI mortality‑risk model to prioritize critical patients, shortening wait times and improving outcomes in crowded hospital triage units.",
+    "micro_personas": [
+      "Emergency physician assessing incoming patients",
+      "Triage nurse using AI risk scores"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "AI mortality risk + evaluate",
+      "Emergency department + prioritize"
+    ]
   },
   {
-    "i": 8,
+    "i": 7,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "科技園初創研AI遠距復健系統長者足不出戶居家做理療- 港聞 - dotdotnews",
+    "title_en": "Science Park Startup Develops AI Remote Rehabilitation System Enabling Seniors to Receive Therapy at Home",
+    "hashtags": [
+      "#AIMedTech",
+      "#ElderCare",
+      "#RemoteRehab"
+    ],
+    "source_name": "dotdotnews",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Seniors in Hong Kong can receive AI‑guided physiotherapy at home, reducing travel barriers and enabling caregivers to monitor progress, thus enhancing adherence and health outcomes.",
+    "micro_personas": [
+      "Senior citizen receiving AI‑guided physiotherapy",
+      "Family caregiver scheduling remote sessions"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "AI remote rehab + deliver",
+      "Senior home + therapy"
+    ]
+  },
+  {
+    "i": 9,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "HKGAI亮相「2027 WAIC HONG KONG全球啟新盛會」 深入探討人機共生與全球智能網絡前沿技術與創意應用雙線推進 - 堅料網",
-    "title_en": "HKGAI Showcases at 2027 WAIC Hong Kong Global Launch Event Exploring Human-Machine Symbiosis and Cutting-Edge AI Networks",
+    "title_en": "HKGAI Showcases at \"2027 WAIC HONG KONG Global Launch Event\" Exploring Human‑Machine Symbiosis and Frontier AI Technologies",
     "hashtags": [
-      "#WAIC2027",
-      "#HumanMachine",
       "#AIInnovation",
+      "#HumanMachine",
       "#TechConference"
     ],
     "source_name": "堅料網",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "Event provides only promotional overview without concrete technical details or actionable AI tools for developers, limiting local implementation value."
   },
   {
-    "i": 9,
+    "i": 10,
     "category": "real_use",
     "ai1_suggestion": "",
     "title": "OpenAI、Mazda 用 4 隊 AI 改車 CX-5 模擬減阻 9.3% - unwire",
-    "title_en": "OpenAI and Mazda Deploy Four AI Teams to Simulate CX-5 Aerodynamics, Cutting Drag by 9.3%",
+    "title_en": "OpenAI and Mazda Deploy Four AI Teams to Simulate CX‑5 Design, Achieving 9.3% Drag Reduction",
     "hashtags": [
-      "#AIinAutomotive",
-      "#MazdaCX5",
-      "#Aerodynamics",
-      "#Innovation"
+      "#AIAutomotive",
+      "#DesignOptimization",
+      "#OpenAI"
     ],
     "source_name": "unwire",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Local automotive engineers and SMEs can leverage OpenAI’s simulation AI to cut design cycles, achieve aerodynamic gains, and lower prototyping costs for Hong Kong vehicle projects.",
+    "micro_personas": [
+      "Automotive engineer using AI simulation for aerodynamic testing",
+      "SME product designer accelerating vehicle design with AI"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "AI aerodynamic simulation + optimize",
+      "Automotive design + accelerate"
+    ]
   },
   {
-    "i": 12,
-    "category": "tech_background",
+    "i": 13,
+    "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "AI 面相分析2026｜一鍵生成高質指南圖？附2大爆款Prompt教學及私隱風險剖析 - 新假期",
-    "title_en": "AI Face Analysis 2026: One‑Click High‑Quality Guide Generation, Prompt Tutorials and Privacy Risk Breakdown",
+    "title_en": "AI Face Analysis 2026: One‑Click High‑Quality Guides, Top Prompt Tutorials and Privacy Risk Breakdown",
     "hashtags": [
-      "#AIFaceAnalysis",
+      "#AIFace",
       "#PromptEngineering",
-      "#PrivacyRisk",
-      "#AI2026"
+      "#PrivacyRisk"
     ],
     "source_name": "新假期",
     "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "decision": "accept",
+    "reason": "The privacy risk analysis alerts Hong Kong seniors and corporate privacy officers to potential misuse of AI face‑recognition tools, prompting safer adoption practices and regulatory vigilance.",
+    "micro_personas": [
+      "Elderly user concerned about facial recognition misuse",
+      "Corporate privacy officer evaluating AI face tools"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "AI face analysis + expose",
+      "Privacy officer + assess risk"
+    ]
   },
   {
-    "i": 14,
+    "i": 15,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "研究調查：86%受訪亞太區企業預期AI將於三年內改變網絡架構｜真正限制在於數據傳輸而非運算能力 - 香港財經時報HKBT",
-    "title_en": "Survey: 86% of APAC Enterprises Expect AI to Transform Network Architecture Within Three Years, Data Transfer Limits More Than Compute Power",
+    "title_en": "Research Survey: 86% of Asia-Pacific Companies Expect AI to Transform Network Architecture Within Three Years – The Real Limitation Lies in Data Transmission, Not Computing Power",
     "hashtags": [
-      "#AIAdoption",
+      "#AIInfrastructure",
+      "#DataTransmission",
       "#NetworkArchitecture",
-      "#APACSurvey",
-      "#DataTransfer"
+      "#AsiaPacificTech"
     ],
     "source_name": "香港財經時報HKBT",
     "evidence_status": "thin_or_unclear",
@@ -170,160 +222,99 @@
     "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 15,
-    "category": "real_use",
+    "i": 16,
+    "category": "learning_family",
     "ai1_suggestion": "",
     "title": "普通話台|CIBS節目：當AI遇上老師傅|第十一集：驅寒保暖篇 - 香港電台",
-    "title_en": "CIBS Program: When AI Meets Master Craftsmen – Episode 11: Keeping Warm",
+    "title_en": "Mandarin Radio Program CIBS Episode 11: When AI Meets Veteran Teachers – The ‘Cold‑Weather Warmth’ Segment",
     "hashtags": [
-      "#AI",
-      "#Craftsmanship",
-      "#HKTech"
+      "#AIinEducation",
+      "#LifelongLearning",
+      "#VeteranTeachers",
+      "#CIBS"
     ],
     "source_name": "香港電台",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "HK master craftsmen can use the AI tool to receive precise heating recommendations, reducing material waste and improving product quality, offering SMEs and entrepreneurs a cost-effective way to enhance workflow efficiency.",
-    "micro_personas": [
-      "Master Craftsman using AI heating tool",
-      "SME owner integrating AI recommendations"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "Craftsman + Receive AI Recommendations",
-      "SME + Reduce Material Waste"
-    ]
-  },
-  {
-    "i": 16,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "墨芯人工智能：稀疏計算技術創新 提升AI算力競爭力 - - IT PRO Magazine",
-    "title_en": "InkCore AI Introduces Sparse Computing Innovation to Boost AI Compute Competitiveness",
-    "hashtags": [
-      "#SparseComputing",
-      "#AICompute",
-      "#Innovation"
-    ],
-    "source_name": "- IT PRO Magazine",
     "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Developers in Hong Kong can adopt InkCore’s sparse computing libraries to cut inference costs by up to 40%, enabling startups and SMEs to run larger models on limited hardware, accelerating AI product rollout.",
-    "micro_personas": [
-      "AI developer optimizing model inference",
-      "Startup CTO evaluating compute cost reduction"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Sparse Computing + Boost Efficiency",
-      "Developers + Lower Inference Cost"
-    ]
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
     "i": 17,
-    "category": "safety_trust",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "YouTube 開放 AI 換臉偵測 普通用戶毋須開頻道亦可申請 - unwire",
-    "title_en": "YouTube Opens AI Deepfake Detection to All Users Without a Channel",
+    "title": "墨芯人工智能：稀疏計算技術創新 提升AI算力競爭力 - - IT PRO Magazine",
+    "title_en": "MoXin AI Introduces Sparse Computing Innovation to Boost AI Computing Competitiveness",
     "hashtags": [
-      "#Deepfake",
-      "#YouTubeAI",
-      "#Safety"
+      "#SparseComputing",
+      "#AICompute",
+      "#TechInnovation",
+      "#MoXinAI"
     ],
-    "source_name": "unwire",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Elderly Hong Kong internet users gain a free AI deepfake detector, helping them verify video authenticity and avoid scams, while professionals can quickly flag manipulated media, strengthening overall digital trust.",
-    "micro_personas": [
-      "Elderly user verifying video authenticity",
-      "Corporate communications officer checking media integrity"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "YouTube + Deploy Deepfake Detection",
-      "Users + Verify Video Authenticity"
-    ]
+    "source_name": "- IT PRO Magazine",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
     "i": 18,
-    "category": "work_sme",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "星展銀行執行長陳淑珊訪台 揭示代理人AI策略擴大營運 - 商傳媒",
-    "title_en": "DBS CEO Chen Shushan Visits Taiwan, Unveils Agent AI Strategy to Expand Operations",
+    "title": "YouTube 開放 AI 換臉偵測 普通用戶毋須開頻道亦可申請 - unwire",
+    "title_en": "YouTube Opens AI Deep‑Fake Detection to All Users – No Channel Required for Application",
     "hashtags": [
-      "#BankingAI",
-      "#DBS",
-      "#Strategy"
+      "#DeepFakeDetection",
+      "#AITrust",
+      "#YouTubeAI",
+      "#ContentSafety"
     ],
-    "source_name": "商傳媒",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "SME owners in Hong Kong can leverage DBS’s AI agent platform to automate loan applications, cash‑flow analysis, and compliance checks, cutting processing time by half and freeing staff for strategic tasks.",
-    "micro_personas": [
-      "SME owner automating loan applications",
-      "Finance manager using AI for cash‑flow forecasting"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "DBS + Launch AI Agent",
-      "SME + Automate Financial Processes"
-    ]
+    "source_name": "unwire",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
     "i": 19,
-    "category": "safety_trust",
+    "category": "real_use",
     "ai1_suggestion": "",
-    "title": "剛在香港登頂榜首，卻遭亞馬遜和摩根大通封殺！Meta AI代理Muse被曝讀取加密訊息，還誤報“銀行餘額” - 鉅亨號",
-    "title_en": "Meta AI Agent Muse Tops Hong Kong Charts but Faces Blockade by Amazon and JPMorgan Over Encrypted Message Access and Erroneous Bank Balance Reports",
+    "title": "星展銀行執行長陳淑珊訪台 揭示代理人AI策略擴大營運 - 商傳媒",
+    "title_en": "DBS CEO Chen Shu‑shan Visits Taiwan, Reveals AI Agent Strategy to Expand Operations",
     "hashtags": [
-      "#MetaAI",
-      "#Privacy",
-      "#HK",
-      "#Security"
+      "#DBS",
+      "#AIStrategy",
+      "#BusinessExpansion",
+      "#FinTech"
     ],
-    "source_name": "鉅亨號",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Professionals and senior citizens in Hong Kong are warned that Meta’s AI Agent Muse may access encrypted communications and generate false financial data, prompting immediate review of AI usage policies and stricter privacy safeguards.",
-    "micro_personas": [
-      "Professional user of Meta AI agent",
-      "Elderly user concerned about privacy"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "Meta AI + Expose Privacy Flaw",
-      "Users + Experience Data Misreport"
-    ]
+    "source_name": "商傳媒",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
     "i": 20,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "剛在香港登頂榜首，卻遭亞馬遜和摩根大通封殺！Meta AI代理Muse被曝讀取加密訊息，還誤報“銀行餘額” - 鉅亨號",
+    "title_en": "",
+    "hashtags": [],
+    "source_name": "鉅亨號",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 21,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "Ant Group to boost frontier AI investments in Hong Kong as city hosts robotics challenge",
     "title_en": "",
     "hashtags": [],
     "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Developers and entrepreneurs gain access to new funding streams and co‑hosting opportunities, accelerating prototype creation and scaling of frontier AI solutions in Hong Kong.",
-    "micro_personas": [
-      "AI startup founder seeking seed funding",
-      "Robotics engineer looking for platform support"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "Ant Group + Invest",
-      "Developers + Access Funding"
-    ]
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 22,
+    "i": 23,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "Banks need a post-quantum, post-AI upgrade – starting now",
@@ -331,65 +322,35 @@
     "hashtags": [],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Fintech developers must adopt post‑quantum cryptography and AI‑aware security libraries, ensuring future‑proof applications for Hong Kong banks and protecting user data.",
-    "micro_personas": [
-      "Fintech API developer",
-      "Security engineer for banking apps"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Banks + Upgrade",
-      "Developers + Implement Security"
-    ]
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 23,
+    "i": 24,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "WAIC Hong Kong全球啟新盛會香港舉行 訊飛醫療分享國產醫療AI應用數據 - www.hkcna.hk",
     "title_en": "",
     "hashtags": [],
     "source_name": "www.hkcna.hk",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "Healthcare developers can integrate locally sourced medical imaging AI, improving diagnostic tools for hospitals and enabling student projects in Hong Kong's health tech ecosystem.",
-    "micro_personas": [
-      "Medical AI researcher building diagnostic tool",
-      "Health tech student developing AI app"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "WAIC + Present",
-      "Developers + Access Data"
-    ]
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 24,
+    "i": 25,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
     "title_en": "",
     "hashtags": [],
     "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Local AI developers gain broader access to high‑performance Ascend processors, enabling cost‑effective model training and deployment despite export restrictions.",
-    "micro_personas": [
-      "AI engineer scaling deep learning models",
-      "Startup CTO evaluating hardware platforms"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Huawei + Ship",
-      "Developers + Adopt Chips"
-    ]
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 25,
+    "i": 27,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "2026年12月14日討論文件立法會資訊科技及廣播事務委員會開設人工智能專員及前沿科技專組組長 - 香港特別行政區立法會",
@@ -398,22 +359,10 @@
     "source_name": "香港特別行政區立法會",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "The document discusses administrative AI officer roles without technical details, offering no actionable infrastructure insight for developers or other target groups."
-  },
-  {
-    "i": 26,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "華為昇騰回應與大模型廠商合作進展，強調生態系統構建及功能對標 CUDA｜AI 新聞 - Techritual",
-    "title_en": "",
-    "hashtags": [],
-    "source_name": "Techritual",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
     "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 27,
+    "i": 29,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "As global AI fears reach fever pitch, China races to recruit safety engineers",
@@ -425,7 +374,7 @@
     "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 28,
+    "i": 30,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "阿莫迪：黃仁勳朱克伯格一類人不解 AI 系統本質 - unwire",
@@ -437,7 +386,7 @@
     "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 29,
+    "i": 31,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "摩根大通、微軟警告AI會癱瘓關鍵基礎設施 Anthropic預測兩年後AI可能超越人類 | 李靖棠 | 新聞 - 風傳媒",
@@ -449,7 +398,7 @@
     "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 30,
+    "i": 33,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "機構企業共話發展路徑深圳模力營首次赴港舉辦交流會- 灣區企業 - 香港文匯報",
@@ -461,15 +410,20 @@
     "reject_reason": " AI#2 未完成判斷，直接 Reject"
   },
   {
-    "i": 31,
+    "i": 34,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "Matic 預告雙臂家務機械人 Droid 2027 年春完整公布 - unwire",
-    "title_en": "",
-    "hashtags": [],
+    "title_en": "Matic predicts dual-arm household robot Droid full release in spring 2027 - unwire",
+    "hashtags": [
+      "#Robotics",
+      "#HouseholdTech",
+      "#AI",
+      "#HKTech"
+    ],
     "source_name": "unwire",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "Announcement lacks technical details on AI models or infrastructure, offering little actionable insight for HK developers."
   }
 ]
