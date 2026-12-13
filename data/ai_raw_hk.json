@@ -14,14 +14,14 @@
     "source_name": "香港電台新聞網",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 2,
     "category": "regulation_public",
     "ai1_suggestion": "",
     "title": "普通話台|飛越大中華|朔音科技首席執行官兼創始人左一翔下：灣區實現AI規範化的重要性 - 香港電台",
-    "title_en": "Bay Area AI Standardization Importance Highlighted by Suoyin Technology CEO",
+    "title_en": "Bay Area AI Standardization Importance Highlighted by Suoyin Technology CEO Zuo Yixiang",
     "hashtags": [
       "#AIRegulation",
       "#BayAreaTech",
@@ -31,7 +31,7 @@
     "source_name": "香港電台",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 3,
@@ -48,14 +48,14 @@
     "source_name": "unwire",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 4,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "網安事故頻現 近600企業申請政府免費AI保安掃描 - 堅料網",
-    "title_en": "Nearly 600 Companies Apply for Free Government AI Security Scans Amid Rising Cyber Incidents",
+    "title_en": "Nearly 600 Companies Apply for Government's Free AI Security Scan Amid Rising Cyber Incidents",
     "hashtags": [
       "#AISecurity",
       "#CyberSafety",
@@ -65,11 +65,11 @@
     "source_name": "堅料網",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 5,
-    "category": "price_free",
+    "category": "real_use",
     "ai1_suggestion": "",
     "title": "Can’t beat the retry tax: the real economics of cheap Chinese AI video generators",
     "title_en": "The Real Economics of Cheap Chinese AI Video Generators: Why Low Prices May Be Misleading",
@@ -77,232 +77,208 @@
       "#AIVideo",
       "#CostAnalysis",
       "#AIEconomics",
-      "#ChinaTech"
+      "#TechInsights"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 6,
     "category": "real_use",
     "ai1_suggestion": "",
     "title": "一張手機相可估死亡風險 丹麥研究指 AI 勝急症分流評分 - unwire",
-    "title_en": "A Single Phone Photo Can Estimate Mortality Risk, Danish Study Shows AI Outperforms Emergency Triage Scoring",
+    "title_en": "A Single Phone Photo Can Estimate Mortality Risk, Danish Study Says AI Outperforms Emergency Triage Scoring",
     "hashtags": [
       "#AIHealth",
-      "#PredictiveAnalytics",
-      "#PublicSafety"
+      "#MedicalInnovation",
+      "#RiskAssessment"
     ],
     "source_name": "unwire",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "HK emergency physicians can adopt the AI mortality‑risk model to prioritize critical patients, shortening wait times and improving outcomes in crowded hospital triage units.",
-    "micro_personas": [
-      "Emergency physician assessing incoming patients",
-      "Triage nurse using AI risk scores"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "AI mortality risk + evaluate",
-      "Emergency department + prioritize"
-    ]
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 7,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "科技園初創研AI遠距復健系統長者足不出戶居家做理療- 港聞 - dotdotnews",
-    "title_en": "Science Park Startup Develops AI Remote Rehabilitation System Enabling Seniors to Receive Therapy at Home",
-    "hashtags": [
-      "#AIMedTech",
-      "#ElderCare",
-      "#RemoteRehab"
-    ],
-    "source_name": "dotdotnews",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "Seniors in Hong Kong can receive AI‑guided physiotherapy at home, reducing travel barriers and enabling caregivers to monitor progress, thus enhancing adherence and health outcomes.",
-    "micro_personas": [
-      "Senior citizen receiving AI‑guided physiotherapy",
-      "Family caregiver scheduling remote sessions"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "AI remote rehab + deliver",
-      "Senior home + therapy"
-    ]
-  },
-  {
-    "i": 9,
+    "i": 8,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "HKGAI亮相「2027 WAIC HONG KONG全球啟新盛會」 深入探討人機共生與全球智能網絡前沿技術與創意應用雙線推進 - 堅料網",
-    "title_en": "HKGAI Showcases at \"2027 WAIC HONG KONG Global Launch Event\" Exploring Human‑Machine Symbiosis and Frontier AI Technologies",
+    "title_en": "HKGAI Showcases at \"2027 WAIC HONG KONG Global Launch Event\" Exploring Human‑Machine Symbiosis and Frontier Intelligent Network Technologies",
     "hashtags": [
-      "#AIInnovation",
+      "#WAIC2027",
       "#HumanMachine",
-      "#TechConference"
+      "#TechConference",
+      "#Innovation"
     ],
     "source_name": "堅料網",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Event provides only promotional overview without concrete technical details or actionable AI tools for developers, limiting local implementation value."
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 10,
+    "i": 9,
     "category": "real_use",
     "ai1_suggestion": "",
     "title": "OpenAI、Mazda 用 4 隊 AI 改車 CX-5 模擬減阻 9.3% - unwire",
-    "title_en": "OpenAI and Mazda Deploy Four AI Teams to Simulate CX‑5 Design, Achieving 9.3% Drag Reduction",
+    "title_en": "OpenAI and Mazda Deploy Four AI Teams to Simulate CX‑5 Aerodynamics, Achieving 9.3% Drag Reduction",
     "hashtags": [
-      "#AIAutomotive",
-      "#DesignOptimization",
-      "#OpenAI"
+      "#AIinAutomotive",
+      "#Aerodynamics",
+      "#OpenAI",
+      "#Mazda"
     ],
     "source_name": "unwire",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "Local automotive engineers and SMEs can leverage OpenAI’s simulation AI to cut design cycles, achieve aerodynamic gains, and lower prototyping costs for Hong Kong vehicle projects.",
-    "micro_personas": [
-      "Automotive engineer using AI simulation for aerodynamic testing",
-      "SME product designer accelerating vehicle design with AI"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "AI aerodynamic simulation + optimize",
-      "Automotive design + accelerate"
-    ]
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 13,
+    "i": 12,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "AI 面相分析2026｜一鍵生成高質指南圖？附2大爆款Prompt教學及私隱風險剖析 - 新假期",
-    "title_en": "AI Face Analysis 2026: One‑Click High‑Quality Guides, Top Prompt Tutorials and Privacy Risk Breakdown",
+    "title_en": "AI Face‑Analysis 2026: One‑Click High‑Quality Guide Maps, Two Popular Prompt Tutorials and Privacy Risk Analysis",
     "hashtags": [
-      "#AIFace",
+      "#AIFaceAnalysis",
       "#PromptEngineering",
-      "#PrivacyRisk"
+      "#PrivacyRisk",
+      "#AI2026"
     ],
     "source_name": "新假期",
     "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "The privacy risk analysis alerts Hong Kong seniors and corporate privacy officers to potential misuse of AI face‑recognition tools, prompting safer adoption practices and regulatory vigilance.",
-    "micro_personas": [
-      "Elderly user concerned about facial recognition misuse",
-      "Corporate privacy officer evaluating AI face tools"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "AI face analysis + expose",
-      "Privacy officer + assess risk"
-    ]
+    "decision": "reject",
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 15,
+    "i": 13,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "香港初創AI遠距復健 北區醫院已採用｜AI 新聞 - Techritual",
+    "title_en": "Hong Kong Startup Launches AI Remote Rehabilitation; North District Hospital Already Adopted",
+    "hashtags": [
+      "#AIRehab",
+      "#HealthcareAI",
+      "#StartupHK",
+      "#RemoteTherapy"
+    ],
+    "source_name": "Techritual",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
+  },
+  {
+    "i": 14,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "研究調查：86%受訪亞太區企業預期AI將於三年內改變網絡架構｜真正限制在於數據傳輸而非運算能力 - 香港財經時報HKBT",
-    "title_en": "Research Survey: 86% of Asia-Pacific Companies Expect AI to Transform Network Architecture Within Three Years – The Real Limitation Lies in Data Transmission, Not Computing Power",
+    "title_en": "Research Survey: 86% of Asia-Pacific Companies Expect AI to Transform Network Architecture Within Three Years, with Data Transmission, Not Computing Power, as the Real Limitation",
     "hashtags": [
       "#AIInfrastructure",
+      "#NetworkTransformation",
       "#DataTransmission",
-      "#NetworkArchitecture",
-      "#AsiaPacificTech"
+      "#AsiaPacific"
     ],
     "source_name": "香港財經時報HKBT",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
+  },
+  {
+    "i": 15,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "未來城市：從台灣注音翻譯 看出版隱形特權 - 20261213 - 圖片看世界 - 明報新聞網",
+    "title_en": "Future City: Insights from Taiwan's Phonetic Translation Reveal Hidden Privileges in Publishing",
+    "hashtags": [
+      "#FutureCity",
+      "#PublishingPrivileges",
+      "#Taiwan",
+      "#MediaAnalysis"
+    ],
+    "source_name": "明報新聞網",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 16,
     "category": "learning_family",
     "ai1_suggestion": "",
     "title": "普通話台|CIBS節目：當AI遇上老師傅|第十一集：驅寒保暖篇 - 香港電台",
-    "title_en": "Mandarin Radio Program CIBS Episode 11: When AI Meets Veteran Teachers – The ‘Cold‑Weather Warmth’ Segment",
+    "title_en": "CIBS Program: When AI Meets Veteran Teachers – Episode 11: Keeping Warm and Driving Away Cold",
     "hashtags": [
       "#AIinEducation",
-      "#LifelongLearning",
       "#VeteranTeachers",
-      "#CIBS"
+      "#CIBS",
+      "#LearningInnovation"
     ],
     "source_name": "香港電台",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 17,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "墨芯人工智能：稀疏計算技術創新 提升AI算力競爭力 - - IT PRO Magazine",
-    "title_en": "MoXin AI Introduces Sparse Computing Innovation to Boost AI Computing Competitiveness",
+    "title_en": "InkCore AI: Sparse Computing Innovation Boosts AI Computing Power Competitiveness",
     "hashtags": [
       "#SparseComputing",
       "#AICompute",
       "#TechInnovation",
-      "#MoXinAI"
+      "#PerformanceBoost"
     ],
     "source_name": "- IT PRO Magazine",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 18,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "YouTube 開放 AI 換臉偵測 普通用戶毋須開頻道亦可申請 - unwire",
-    "title_en": "YouTube Opens AI Deep‑Fake Detection to All Users – No Channel Required for Application",
+    "title_en": "YouTube Opens AI Deepfake Detection to All Users, No Channel Required",
     "hashtags": [
-      "#DeepFakeDetection",
+      "#DeepfakeDetection",
       "#AITrust",
-      "#YouTubeAI",
+      "#YouTubeUpdates",
       "#ContentSafety"
     ],
     "source_name": "unwire",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 19,
-    "category": "real_use",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "星展銀行執行長陳淑珊訪台 揭示代理人AI策略擴大營運 - 商傳媒",
-    "title_en": "DBS CEO Chen Shu‑shan Visits Taiwan, Reveals AI Agent Strategy to Expand Operations",
-    "hashtags": [
-      "#DBS",
-      "#AIStrategy",
-      "#BusinessExpansion",
-      "#FinTech"
-    ],
-    "source_name": "商傳媒",
+    "title": "Meta個人AI助理Muse已登陸香港 資訊安全引發疑慮 - 新城廣播",
+    "title_en": "",
+    "hashtags": [],
+    "source_name": "新城廣播",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 20,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "剛在香港登頂榜首，卻遭亞馬遜和摩根大通封殺！Meta AI代理Muse被曝讀取加密訊息，還誤報“銀行餘額” - 鉅亨號",
+    "title": "星展銀行執行長陳淑珊訪台 揭示代理人AI策略擴大營運 - 商傳媒",
     "title_en": "",
     "hashtags": [],
-    "source_name": "鉅亨號",
+    "source_name": "商傳媒",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 21,
+    "i": 22,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "Ant Group to boost frontier AI investments in Hong Kong as city hosts robotics challenge",
@@ -311,10 +287,10 @@
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 23,
+    "i": 24,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "Banks need a post-quantum, post-AI upgrade – starting now",
@@ -323,10 +299,10 @@
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 24,
+    "i": 25,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "WAIC Hong Kong全球啟新盛會香港舉行 訊飛醫療分享國產醫療AI應用數據 - www.hkcna.hk",
@@ -335,10 +311,10 @@
     "source_name": "www.hkcna.hk",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 25,
+    "i": 26,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
@@ -347,10 +323,10 @@
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 27,
+    "i": 28,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "2026年12月14日討論文件立法會資訊科技及廣播事務委員會開設人工智能專員及前沿科技專組組長 - 香港特別行政區立法會",
@@ -359,10 +335,10 @@
     "source_name": "香港特別行政區立法會",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 29,
+    "i": 30,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "As global AI fears reach fever pitch, China races to recruit safety engineers",
@@ -371,10 +347,10 @@
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 30,
+    "i": 31,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "阿莫迪：黃仁勳朱克伯格一類人不解 AI 系統本質 - unwire",
@@ -383,10 +359,10 @@
     "source_name": "unwire",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
-    "i": 31,
+    "i": 32,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "摩根大通、微軟警告AI會癱瘓關鍵基礎設施 Anthropic預測兩年後AI可能超越人類 | 李靖棠 | 新聞 - 風傳媒",
@@ -395,35 +371,57 @@
     "source_name": "風傳媒",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 33,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "機構企業共話發展路徑深圳模力營首次赴港舉辦交流會- 灣區企業 - 香港文匯報",
-    "title_en": "",
-    "hashtags": [],
-    "source_name": "香港文匯報",
+    "title": "井賢棟:螞蟻集團於 AI 時代加大在港戰略投入 - AAstocks",
+    "title_en": "Jian Dong: Ant Group Increases Strategic Investment in Hong Kong During the AI Era",
+    "hashtags": [
+      "#AntGroup",
+      "#AIInvestment",
+      "#HongKongTech",
+      "#StrategicGrowth"
+    ],
+    "source_name": "AAstocks",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   },
   {
     "i": 34,
-    "category": "tech_background",
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "機構企業共話發展路徑深圳模力營首次赴港舉辦交流會- 灣區企業 - 香港文匯報",
+    "title_en": "Institutions and Enterprises Discuss Development Path; Shenzhen MoLi Holds First Hong Kong Exchange Meeting",
+    "hashtags": [
+      "#SMECollaboration",
+      "#HongKongBusiness",
+      "#ShenzhenMoLi",
+      "#IndustryExchange"
+    ],
+    "source_name": "香港文匯報",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
+  },
+  {
+    "i": 35,
+    "category": "real_use",
     "ai1_suggestion": "",
     "title": "Matic 預告雙臂家務機械人 Droid 2027 年春完整公布 - unwire",
-    "title_en": "Matic predicts dual-arm household robot Droid full release in spring 2027 - unwire",
+    "title_en": "Matic Announces Dual-Arm Household Robot 'Droid' for Full Release in Spring 2027",
     "hashtags": [
-      "#Robotics",
-      "#HouseholdTech",
-      "#AI",
-      "#HKTech"
+      "#Matic",
+      "#HouseholdRobot",
+      "#Droid2027",
+      "#AIHome"
     ],
     "source_name": "unwire",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Announcement lacks technical details on AI models or infrastructure, offering little actionable insight for HK developers."
+    "reject_reason": "AI#2 冇 JSON，未判項目直接 Reject · 開頭：Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxsr7"
   }
 ]
