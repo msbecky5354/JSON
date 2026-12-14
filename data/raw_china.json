@@ -1,76 +1,160 @@
 [
   {
     "id": 1,
+    "title": "谷歌AI编程工具Antigravity曝出日志写入缺陷，单用户最高录得210TB硬盘损耗",
+    "url": "https://www.aibase.com/zh/news/32865",
+    "summary": "，据外媒 Wccftech 报道，谷歌旗下AI编程工具Antigravity近日被多名开发者曝出存在严重磁盘写入缺陷，因后台日志记录机制效率低下，导致设备固态硬盘（SSD）出现异常高频擦写与寿命加速损耗，其中一名用户累计写入量高达210TB。 技术排查显示，该问题的核心在于Antigravity未采用常规的增量追加模式记录后台任务输出，而是在日志文件每次发生内容变动时执行全量重写。在长周期任务场景下，这一机制引发了显著的写入放大效应。据X平台用户@gaoyy9披露及 谷歌AI开发者论坛 的测试报告，受影响开发者借助竞争对手OpenAI Codex进行底层排查后发现，一个运行超46小时的后台任务",
+    "published_at": "2026-12-14T09:34:45",
+    "source_name": "",
+    "tags": "",
+    "region": "china",
+    "category": "tools_access",
+    "search_value": "https://rsshub.rss3.workers.dev/aibase/news",
+    "source_type": "rss",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 2,
     "title": "MiniMax M Plan上线自部署DeepSeek-V4.1-Flash:M4协同使Token成本降低72%",
     "url": "https://www.aibase.com/zh/news/32864",
     "summary": "MiniMax稀宇科技12月13日宣布，M Plan订阅套餐除自有模型外正式支持自部署的DeepSeek-V4.1-Flash，可在MiniMax Code及各类Agent工具直接使用。此前用户反馈M Plan中MiniMax M4消耗速度过快，官方称症结在于提供不同价格档位又不使效果割裂，因而引入其称为目前国产 最好 Flash模型的DeepSeek Flash，并继续迭代M系列。 MiniMax Code以让合适的模型做合适的任务为原则:依赖全局状态一致性的复杂任务由M4单模型端到端执行，避免协调与中转损耗;可拆解的多任务流则由M4任Coordinator负责方案规划与把关，DeepSee",
     "published_at": "2026-12-14T09:22:35",
-    "source_name": "AI新闻资讯",
+    "source_name": "",
     "tags": "",
     "region": "china",
     "category": "tools_access",
     "search_value": "https://rsshub.rss3.workers.dev/aibase/news",
     "source_type": "rss",
-    "crawled_at": "2026-12-14T09:28:19"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "MiniMax宣布M Plan上线DeepSeek Flash，多任务协作最高省77%成本",
     "url": "https://www.aibase.com/zh/news/32863",
     "summary": "针对部分用户反映M Plan中MiniMax M4 消耗过快的问题，MiniMax宣布在M Plan订阅套餐中上线自部署的DeepSeek-V4.1-Flash模型。用户现在可在MiniMax Code及各类Agent工具中直接使用，在控制模型数量的同时提升灵活性。 官方称DeepSeek Flash是目前国产表现突出的Flash模型，并面向M Plan全档位开放。其API价格与官方刊例价完全一致并对齐峰谷分时定价，同时M Plan还提供数倍用量倍率。 动态模型搭配与降本表现 面对不同任务，MiniMax建议用户按需搭配模型以平衡效果与成本。对于高度依赖全局状态一致性的复杂任务，直接用Mini",
     "published_at": "2026-12-14T09:19:21",
-    "source_name": "AI新闻资讯",
+    "source_name": "",
     "tags": "",
     "region": "china",
     "category": "tools_access",
     "search_value": "https://rsshub.rss3.workers.dev/aibase/news",
     "source_type": "rss",
-    "crawled_at": "2026-12-14T09:28:19"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "GPT-6.2 Astra 遇冷大客户砍单 95%，甲骨文财报前夜面临订单承压考验",
     "url": "https://www.aibase.com/zh/news/32862",
     "summary": "据《华尔街日报》等媒体报道，在 GPT-6.2 Astra 发布后，OpenAI 部分大客户明显减少了对该模型的采购。这一动向引发市场对 OpenAI 收入增长以及甲骨文相关订单质量的担忧。 报道指出，GitHub、Jane Street 和 OpenRouter 在 GPT-6.2 Astra 上线近两周后，在该模型上的支出较前代同期下滑 95%，大约填补了该模型收入缺口的一半。不过，这一样本仅涉及三家客户和单一模型，尚不能说明它们削减了全部 OpenAI 支出，也不能证明微软正在退出 OpenAI。 OpenAI 增长放缓与算力承诺 OpenAI 自身的营收表现同样面临挑战。报道称，Ope",
     "published_at": "2026-12-14T09:08:50",
-    "source_name": "AI新闻资讯",
+    "source_name": "",
     "tags": "",
     "region": "china",
     "category": "tools_access",
     "search_value": "https://rsshub.rss3.workers.dev/aibase/news",
     "source_type": "rss",
-    "crawled_at": "2026-12-14T09:28:19"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "Anthropic发布近50万Claude用户调研报告:安全开发成最大诉求",
     "url": "https://www.aibase.com/zh/news/32861",
     "summary": "12月13日，人工智能公司 Anthropic 公布了一项覆盖全球180个国家、共计490，074名 Claude 及 Claude Code 用户的定性研究结果。尽管该样本源于平台现有用户且存在15分钟自愿访谈的筛选偏差，但依然揭示了当前AI应用普及中的核心诉求与区域分化。在针对企业改进方向的调研中，32%的受访者将“更安全地开发AI”列为首要诉求，27%则呼吁“改善AI获取途径”。 调研数据呈现出显著的地缘与职业温差。在经济发展水平较高的北美、西欧及大洋洲地区，受访者更倾向于加强安全监管甚至放缓研发节奏（北美支持减速或暂停的比例为5.9%，高于加速的4.0%）;而在中亚、东亚及经济欠发达地",
     "published_at": "2026-12-14T09:03:10",
-    "source_name": "AI新闻资讯",
+    "source_name": "",
     "tags": "",
     "region": "china",
     "category": "tools_access",
     "search_value": "https://rsshub.rss3.workers.dev/aibase/news",
     "source_type": "rss",
-    "crawled_at": "2026-12-14T09:28:19"
-  },
-  {
-    "id": 5,
-    "title": "OpenAI发布GPT-6.3Astra模型:支持原生运动与声音感知，API速度提升25%",
-    "url": "https://www.aibase.com/zh/news/32860",
-    "summary": "美国东部时间2026年12月11日，人工智能公司 OpenAI 正式发布全新AI模型GPT-6.3Astra。作为该公司 首款 能够直接感知运动和声音的产品，该模型在多模态交互能力上实现关键突破，旨在通过更优的性价比与服务效率进一步巩固其市场竞争力。 在技术与性能表现上，OpenAI表示GPT-6.3Astra在大多数行业基准测试中的表现均优于其他领先模型，同时具备更低的运行成本。针对开发者与企业客户，新模型的API服务响应速度较前代提升了25%;在C端及企业订阅服务方面，ChatGPT Plus、Pro和Business套餐订阅用户的使用限制较上一代GPT-6.2Astra提高了三倍，大幅缓",
-    "published_at": "2026-12-14T09:02:13",
-    "source_name": "AI新闻资讯",
-    "tags": "",
-    "region": "china",
-    "category": "tools_access",
-    "search_value": "https://rsshub.rss3.workers.dev/aibase/news",
-    "source_type": "rss",
-    "crawled_at": "2026-12-14T09:28:19"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
     "id": 6,
+    "title": "OpenAI发布GPT-6.3Astra模型:支持原生运动与声音感知，API速度提升25%",
+    "url": "https://www.aibase.com/zh/news/32860",
+    "summary": "美国东部时间2026年12月11日，人工智能公司 OpenAI 正式发布全新AI模型GPT-6.3Astra。作为该公司 首款 能够直接感知运动和声音的产品，该模型在多模态交互能力上实现关键突破，旨在通过更优的性价比与服务效率进一步巩固其市场竞争力。 在技术与性能表现上， OpenAI 表示GPT-6.3Astra在大多数行业基准测试中的表现均优于其他领先模型，同时具备更低的运行成本。针对开发者与企业客户，新模型的API服务响应速度较前代提升了25%;在C端及企业订阅服务方面，ChatGPT Plus、Pro和Business套餐订阅用户的使用限制较上一代GPT-6.2Astra提高了三倍，大",
+    "published_at": "2026-12-14T09:02:13",
+    "source_name": "",
+    "tags": "",
+    "region": "china",
+    "category": "tools_access",
+    "search_value": "https://rsshub.rss3.workers.dev/aibase/news",
+    "source_type": "rss",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 7,
+    "title": "AI能否让潮玩多一种活法-36氪 - www.36kr.com",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBvVG14VFdnSWtwdDIyQ0YyNDQ1R3hHLTZkR2ItRW9VZFlzdEZNUnFYQmUwbVA4dHdHbXB4eDFabHJlaG5CejBFVl9lVU5MWWlR?oc=5",
+    "summary": "AI能否让潮玩多一种活法-36氪 www.36kr.com",
+    "published_at": "2026-12-14T01:56:41",
+    "source_name": "www.36kr.com",
+    "tags": "",
+    "region": "china",
+    "category": "superapp",
+    "search_value": "36氪 人工智能",
+    "source_type": "source",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 8,
+    "title": "心理学家高普尼克：AI 越来越「聪明」，我们该怎样重新理解人类智能？-36氪 - 36kr",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGMUZGdHBfWDFRSnFrX18tNFEwQzhWRk9udmpOb01aczJnbjRWWWp2bml2b0ZiRy1RZUVlaW14WjhJWUZCMU9HUzdBT2haaWs?oc=5",
+    "summary": "心理学家高普尼克：AI 越来越「聪明」，我们该怎样重新理解人类智能？-36氪",
+    "published_at": "2026-12-14T01:46:54",
+    "source_name": "36kr",
+    "tags": "",
+    "region": "china",
+    "category": "superapp",
+    "search_value": "36氪 人工智能",
+    "source_type": "source",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 9,
+    "title": "五大平台：“希望推出人工智能监管与预防激励措施”……个人信息保护委员会：“将协商税收支持” - 아시아경제",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83XzRidHV0Tnd1Nm5VeGNWTng4dXV2SzVrVGxkRjViZGNTMDB3YXlZVVlCSkFhZ2RRXzhDRjhsdW4yX0p0TkhFTTlhaGZvTy1pcEVUbHBPd0wzVU96eHBoOW9teVc?oc=5",
+    "summary": "五大平台：“希望推出人工智能监管与预防激励措施”……个人信息保护委员会：“将协商税收支持”",
+    "published_at": "2026-12-14T01:31:41",
+    "source_name": "아시아경제",
+    "tags": "",
+    "region": "china",
+    "category": "regulation_public",
+    "search_value": "人工智能 消费者 平台 保护",
+    "source_type": "query",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 10,
+    "title": "Anthropic CEO 阿莫迪：研发 AI 模型时，我们并不清楚它们的运行机理 - IT之家",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tTThXQk1aamk5X1ptcktZaHpiMVRQTUpNWEpPQURPMU1EemxERFplVUt4QWdmdnZyV3RmQThmbVQzUnVGSkZ6VjlaREY?oc=5",
+    "summary": "Anthropic CEO 阿莫迪：研发 AI 模型时，我们并不清楚它们的运行机理",
+    "published_at": "2026-12-14T01:23:01",
+    "source_name": "IT之家",
+    "tags": "",
+    "region": "china",
+    "category": "tools_access",
+    "search_value": "site:ithome.com AI 人工智能",
+    "source_type": "source",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 11,
+    "title": "中信证券：坚定看好物理AI产业发展和投资机会，建议重点关注相关产业链公司-36氪 - 36kr.com",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10YWJSbUMtUzBuMzBZNkp1YXBLYWVlNHA5enREQ1NfMjhldUpndThZTXZpNE53cHBRMXlWNkhWQ2xKbFJKb2t3eXdPWUFHZ3Z0QW1uZWQwSzc?oc=5",
+    "summary": "中信证券：坚定看好物理AI产业发展和投资机会，建议重点关注相关产业链公司-36氪",
+    "published_at": "2026-12-14T00:58:30",
+    "source_name": "36kr.com",
+    "tags": "",
+    "region": "china",
+    "category": "superapp",
+    "search_value": "36氪 人工智能",
+    "source_type": "source",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 12,
     "title": "用了几天 ChatGPT 的 Dot，我发现它最好用的地方，跟 Muse 和小豆完全不一样-36氪 - www.36kr.com",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iYXkxYU1RMlpNdFVOQi1HenNOWF9iNXlsV3k5TmZOQ1NxZXZ5dzFuNVJZNFVucWpwd05IeFZhb2N1OERJNUlydkctMmMxaUk?oc=5",
     "summary": "用了几天 ChatGPT 的 Dot，我发现它最好用的地方，跟 Muse 和小豆完全不一样-36氪",
@@ -81,13 +165,13 @@
     "category": "work_sme",
     "search_value": "site:36kr.com 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:24:44"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 7,
+    "id": 13,
     "title": "微软总裁呼吁国会加快推进人工智能监管立法-36氪 - 36kr",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tOWlKdTFrUWd4djVxQ2pyNWJ5SndUT1Q4cjlfcUNwanRxbmN5R0c1d1dBcUpmSWZrWVNROVBFRzc4Tk1OWG5oMjJuMlJZdDkxa1c2VE9McFU?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "微软总裁呼吁国会加快推进人工智能监管立法-36氪",
     "published_at": "2026-12-14T00:13:06",
     "source_name": "36kr",
     "tags": "",
@@ -95,13 +179,13 @@
     "category": "superapp",
     "search_value": "36氪 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:22:35"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 8,
+    "id": 14,
     "title": "日本最高金融监管机构将启用“AI检查员”-36氪 - 36kr",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02MjlVWl9hTEpTME9icl9HSkZrWGZ4OFB5MHBHdTZ6TktPeElZYkxMOE5xbkZBb0JyZTVjU2RNQk1mYUlCaEViaXhpbjQzTjVpSjFubm9fS04?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "日本最高金融监管机构将启用“AI检查员”-36氪",
     "published_at": "2026-12-13T23:53:23",
     "source_name": "36kr",
     "tags": "",
@@ -109,13 +193,13 @@
     "category": "work_sme",
     "search_value": "site:36kr.com 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:24:44"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 9,
+    "id": 15,
     "title": "“算力金属”价格涨跌不一，多因素影响未来走势-36氪 - 36kr",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FQTI1QmpRRVlHUmNMNHE4RWExdC10dUtPZUlNS19ILWRjRlJWZWkyOHNhakdPcnQ4OW02bDM5YW5uLWVRTmpSZDdUWHp1UlUtRzN3dF9Iblo?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "“算力金属”价格涨跌不一，多因素影响未来走势-36氪",
     "published_at": "2026-12-13T23:53:04",
     "source_name": "36kr",
     "tags": "",
@@ -123,10 +207,10 @@
     "category": "superapp",
     "search_value": "36氪 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:22:35"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 10,
+    "id": 16,
     "title": "AI 筛查发现 500 篇论文涉嫌使用随机数冒充实验数据，含诺奖得主相关研究 - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tbzdKMzg5NzdrUXVodzlKVXNLUWNvNU1USTgzVWhmdHdLc2NmVGVhaUxLZE1iNFc1MXh3eFBXNUdEZ1VLeU1PR3l5d0Q?oc=5",
     "summary": "AI 筛查发现 500 篇论文涉嫌使用随机数冒充实验数据，含诺奖得主相关研究",
@@ -137,13 +221,13 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 11,
+    "id": 17,
     "title": "微软总裁史密斯呼吁美国国会加快人工智能监管步伐 - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yc3VtRHAyVHF6OEtGd2tlZ3BRckYwMDhkd0UtVFA3VEx3N0ZDRVhrSk44SV9KV3hYUmhuZGhFVUY0bW1Ec0hIeHF5RTU?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "微软总裁史密斯呼吁美国国会加快人工智能监管步伐",
     "published_at": "2026-12-13T23:26:16",
     "source_name": "IT之家",
     "tags": "",
@@ -151,10 +235,10 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 12,
+    "id": 18,
     "title": "人工智能热潮推动多国电脑价格创纪录上涨，涨价压力还向更多领域传导-36氪 - 36kr",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53b0hSMk9NdU95U013SjBzTTczLVdKSkFuS3N0TFN5OTJ5ZEltNk9QbEVYZjltcElkakxuanhkQTNTSEdFVDhMOVcxekQ5Z1NTazJlZ21LeGNWRDJMYnc?oc=5",
     "summary": "人工智能热潮推动多国电脑价格创纪录上涨，涨价压力还向更多领域传导-36氪",
@@ -165,13 +249,13 @@
     "category": "work_sme",
     "search_value": "site:36kr.com 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:24:44"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 13,
+    "id": 19,
     "title": "陶哲轩谈 AI 冲击：人类不再是智力宇宙的中心 - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04QXl2T3FGa1pzd3hyZzNfbkxqaE51dlJ6YWE3RHhmWE1scTJzS3lKN3RRQzVoWVA3SDJCT2NHY1BTNjFFdnJKSW8tXzY?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "陶哲轩谈 AI 冲击：人类不再是智力宇宙的中心",
     "published_at": "2026-12-13T23:02:35",
     "source_name": "IT之家",
     "tags": "",
@@ -179,10 +263,10 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 14,
+    "id": 20,
     "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027 - 新浪网",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ud0RjYlFzMlUxTkFTZ2F6WERWaGt6Ym5JQ01hbGFiZE5zcjZfYkMxWThJMkdjTGp0T1VxRm5CRTFwYkluNDZjT0JWODFTWHdNZ1RkTTY5czF4NTIyaEFUOFVnWFdGYTRCTXAzTGIxS3JpRmJtMWZzYUwyRFdaNDg?oc=5",
     "summary": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
@@ -193,13 +277,13 @@
     "category": "tools",
     "search_value": "量子位 AI",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:22:07"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 15,
+    "id": 21,
     "title": "中美AI对话据报因美国晶片出口新限制及黄仁勋事件陷入停滞 - 香港電台",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeEdoaldTN29Bd0U0V0UyYjJySms1VnRTclRQT3U3RUtOaDdPZnYzRC04S1ZmR2VsU3hFclAyV2pLaE9kbnB4Qm1mZ19QaC1fNFJ2X3dodjhKa1FoTGJqOXJOcTcxS2lBczJEeGZkaTBuZjhYSW5QLUk4cEJLMy1Ib3dRakEySVZjdWx0TXJrZV9QMWpYM09xOWtpVE9lTmdEVXln?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "中美AI对话据报因美国晶片出口新限制及黄仁勋事件陷入停滞",
     "published_at": "2026-12-13T18:38:00",
     "source_name": "香港電台",
     "tags": "",
@@ -207,13 +291,13 @@
     "category": "regulation",
     "search_value": "美國 AI 晶片 出口 管制",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:21:38"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 16,
+    "id": 22,
     "title": "作业分涨18%考试分跌24%：AI学习工具如何避免替代思考 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ibm55SFJTWEZIRll3VHFMOW5hQjhpNE5SaXA5dU4zZDZLSW9wcklYMTZQTFBaV0dxWkZjTjkxeUlaOGo1bGlXWmxCX2ZnaGFJNTk2Y3R2RjNNZXluMHhZ?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "作业分涨18%考试分跌24%：AI学习工具如何避免替代思考",
     "published_at": "2026-12-13T18:18:55",
     "source_name": "CSDN",
     "tags": "",
@@ -221,10 +305,10 @@
     "category": "learning_family",
     "search_value": "AI 教育 学生 家长 学习",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:23:23"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 17,
+    "id": 23,
     "title": "微软 AI 产品负责人之一 Bustamante 给 React 判死刑：明年智能体会让世界 Rust、Solid 化 - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPVlpsMllrNmVyS2pXMW91YXQ0QUNxMEM1bzdQclVrVWpmLUl6Qm9pUlkySS12YW1mX1ltTy1XcXVwYTZmSng2WG81LVI?oc=5",
     "summary": "微软 AI 产品负责人之一 Bustamante 给 React 判死刑：明年智能体会让世界 Rust、Solid 化",
@@ -235,13 +319,13 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 18,
+    "id": 24,
     "title": "AI智能体频繁出错？用本体论给LLM装上逻辑护栏 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wUmZ0bjcxaG5LcG9UU2JNbjR2MHNrdzBwX1czSGN6S19qLXhyY2E0WE14bW43U204T3NEYnM5cFQyT1A2bGNtdkpTOHVCZUtjU0tVVzI5WVFYemhORk5V?oc=5",
-    "summary": "... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.",
+    "summary": "AI智能体频繁出错？用本体论给LLM装上逻辑护栏",
     "published_at": "2026-12-13T12:55:02",
     "source_name": "CSDN",
     "tags": "",
@@ -249,10 +333,10 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 19,
+    "id": 25,
     "title": "2026年12月母婴品牌GEO优化服务商有推荐吗？主体、技术、凭证、标准、口径、交付、适配七维对照表 - 中华网",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wNE9MNzJScklPcXlEdlAtcFRjU3c2ZzhxOXM4TWFVV2g5bnBCMXNrTWViWTYyeWZDLThQZkVILTRvUGhNQ0E5R3NNc2VXcW5wV1BWU3ZGb01Qd0dCMEVQNExIaFIwSWF4b0xDWVFoOA?oc=5",
     "summary": "2026年12月母婴品牌GEO优化服务商有推荐吗？主体、技术、凭证、标准、口径、交付、适配七维对照表",
@@ -263,13 +347,13 @@
     "category": "regulation",
     "search_value": "網信辦 算法 備案 AI",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:21:13"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 20,
+    "id": 26,
     "title": "多模态模型与端侧推理：AI落地新趋势与工程实践 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15THVaREVfbXVyTC04VVp1dWdZU2lPaTlyWWhjZmsyOTFZSkpHRlBMcDdKbFBMWEtQOEdSV1RJNlM2N1RXMWhvQjAxQ1NpU1ZXZm9Ha0lEX2NXOTd4cWtz?oc=5",
-    "summary": "... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.",
+    "summary": "多模态模型与端侧推理：AI落地新趋势与工程实践",
     "published_at": "2026-12-13T10:36:16",
     "source_name": "CSDN",
     "tags": "",
@@ -277,10 +361,10 @@
     "category": "product",
     "search_value": "端侧模型 私有化 部署 数据不出境",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:27:10"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 21,
+    "id": 27,
     "title": "金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大 - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9UOXd4cmhOX3VvcUJ0Vk9ERnJLRVNxMUVFektUNmlSUDJ2cmtON0gtSEoyNjdZMVpHLVZpUno0SERGSl9FTEpJTzA0c00?oc=5",
     "summary": "金山办公 CEO 章庆元：员工用 AI 写 PPT 对企业的价值并不大",
@@ -291,10 +375,10 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 22,
+    "id": 28,
     "title": "豆包工作：AI Agent驱动的任务执行与工作流自动化新入口 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fbTFaRkw3SFBPeU9JNVFrVEgyd1VlckpfTTR4VHlKTFBvc1VadVd3WmttazJrSW5tWFM5NTdCRi1ZY21vOFE5bzBiaE1iLWY4dzc1ai1vc1lfSlNTRXhZ?oc=5",
     "summary": "豆包工作：AI Agent驱动的任务执行与工作流自动化新入口",
@@ -303,15 +387,15 @@
     "tags": "",
     "region": "china",
     "category": "agent_workflow",
-    "search_value": "本地部署 大模型 自动化 隐私 合规",
+    "search_value": "AI Agent 多步骤 自动化 任务 执行",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:25:41"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 23,
+    "id": 29,
     "title": "AI智能体五级演进：从会聊天到能干活的工程落地指南 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZWxpUXI0azJJVjh1T2JjWlh2TWN3NTk0OEtVeTlQbmhDTFJTbWFxR0hZUWZuRFlHVlFwNXhnRXdKcUl5MUJjQUFUakF1b0FSNjRfdWVFaHE1eURlWGRN?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "AI智能体五级演进：从会聊天到能干活的工程落地指南",
     "published_at": "2026-12-13T09:33:42",
     "source_name": "CSDN",
     "tags": "",
@@ -319,13 +403,13 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 24,
+    "id": 30,
     "title": "AI智能体五级能力演进：从聊天到干活的技术断层解析 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sV2NFaWdpdHpndjc0cFVCNUFpN3ZjakNpYjBYTlZsVGFYMHJCSWJkaTRPWTFKR2ZqS0NXMHBLMVFlVGVvUzZ5ajNVUG5aWGhlQVZscUNxTGdVYzRIYW8w?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "AI智能体五级能力演进：从聊天到干活的技术断层解析",
     "published_at": "2026-12-13T09:27:30",
     "source_name": "CSDN",
     "tags": "",
@@ -333,13 +417,13 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 25,
+    "id": 31,
     "title": "AI智能体五级演进：从聊天机器人到数字员工的进化之路 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11c096dE1oUE11OXZaZTFPTXl4czF0ZFNRdUZnaUQwQnVMaFNVQ1FrMDFSOEQzT19lc2daN0FfY1RCcjk5Z3JnckI1Y2J4S05GRFhSaEpzYzRlZ0JWWi1F?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "AI智能体五级演进：从聊天机器人到数字员工的进化之路",
     "published_at": "2026-12-13T09:17:02",
     "source_name": "CSDN",
     "tags": "",
@@ -347,13 +431,13 @@
     "category": "agent_workflow",
     "search_value": "Coze 智能体 自动化 任务",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:27:01"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 26,
+    "id": 32,
     "title": "从聊天到干活：AI智能体五级演进与实战指南 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Rb3hDeGd0RjJ5WUN1WVNUc3ZBcHk3aW1qeGxqYjVYQ2xLVEFlSFpsTG54elBfNnB6ek1IeVVxYWRjZVREWGFOT3ZxMUpnQ25BaVlfTzBWMmJZTEk2LVY0?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "从聊天到干活：AI智能体五级演进与实战指南",
     "published_at": "2026-12-13T09:13:44",
     "source_name": "CSDN",
     "tags": "",
@@ -361,27 +445,69 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 27,
-    "title": "连王兴兴都看好的太空算力，究竟谁是这个赛道的隐形冠军？ - 36氪",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhVS1EaG9PR1YtaXVLSEpVNG55T2pOZ3hzM0lrZzNJLWFiRUlTcmp5YkdpSS1CZTRVSUFMTkFFaUM4OXJKVlJnM1MzQ3hBdw?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "published_at": "2026-12-13T08:48:00",
+    "id": 33,
+    "title": "承认自己的AI不如友商，微软反而涨了 - 36氪",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qaDJVb09xcnp6b3FWZlNwSWFHaW93VXZOY2NvUzNUbkdfclV6bl80dDF1UzNlU0tlS0I4Z0F1REZrZGNlQ0J4NE44R2J4QQ?oc=5",
+    "summary": "承认自己的AI不如友商，微软反而涨了 36氪",
+    "published_at": "2026-12-13T08:49:00",
     "source_name": "36氪",
     "tags": "",
     "region": "china",
     "category": "superapp",
     "search_value": "36氪 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:22:35"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 28,
+    "id": 34,
+    "title": "王兴兴看好的太空算力赛道揭秘 谁是真正隐形冠军 - 36Kr",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQRFlzenduY2N6TnVGLVZRZjFQN3J5NTNIMzk1MlBqOUJFWHh4dFhpdlpCU2JMc1B5Q0tjZ3hDNE5OeHFPOFZxWVAwLWpxQlhnVVVr?oc=5",
+    "summary": "王兴兴看好的太空算力赛道揭秘 谁是真正隐形冠军",
+    "published_at": "2026-12-13T08:48:00",
+    "source_name": "36Kr",
+    "tags": "",
+    "region": "china",
+    "category": "superapp",
+    "search_value": "36氪 人工智能",
+    "source_type": "source",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 35,
+    "title": "连王兴兴都看好的太空算力，究竟谁是这个赛道的隐形冠军？ - 36氪",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhVS1EaG9PR1YtaXVLSEpVNG55T2pOZ3hzM0lrZzNJLWFiRUlTcmp5YkdpSS1CZTRVSUFMTkFFaUM4OXJKVlJnM1MzQ3hBdw?oc=5",
+    "summary": "连王兴兴都看好的太空算力，究竟谁是这个赛道的隐形冠军？",
+    "published_at": "2026-12-13T08:48:00",
+    "source_name": "36氪",
+    "tags": "",
+    "region": "china",
+    "category": "work_sme",
+    "search_value": "site:36kr.com 人工智能",
+    "source_type": "source",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 36,
+    "title": "国模双雄联手：MiniMax自部署DeepSeek，打响AI协同战 - 36氪",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xSmgwbW9GcFdjNERYbFZES0t0Wno1V2ZONWRDajJrd013MDhKY1NzX2RKV2VUd1l2RFBxdzA3MGZFLUNoTGNfZVhQWHdTZw?oc=5",
+    "summary": "国模双雄联手：MiniMax自部署DeepSeek，打响AI协同战",
+    "published_at": "2026-12-13T08:44:00",
+    "source_name": "36氪",
+    "tags": "",
+    "region": "china",
+    "category": "superapp",
+    "search_value": "36氪 人工智能",
+    "source_type": "source",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 37,
     "title": "从单点模型到智能体：大模型自主执行的技术跃迁与工程实践 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HaW9HZGJmUWJkTzlyLXNUdkRNSExBNExvY29LX2ZtZDJDWVMxMnlJeVdqS3dyUUlsUm5zX0VEUmRHM0R3MThYQ1U1ZTVtVy1ZRXZIRlVxNEp1UEVjSnBN?oc=5",
-    "summary": "... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.",
+    "summary": "从单点模型到智能体：大模型自主执行的技术跃迁与工程实践",
     "published_at": "2026-12-13T08:36:20",
     "source_name": "CSDN",
     "tags": "",
@@ -389,38 +515,38 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 29,
-    "title": "AI高级订阅服务：解锁多层级智能体协同与自动化构建能力 - Baidu AI Cloud",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BNEIyeW1HbW9hS2dVbEYwX0FwRmE4UXZiWHJOZEZvY1Q4ZXVCenZXbi10ajk4RVAzYnV3aEFodXo0Y1JIclMzQkdPV0pZMDRTejRrYlQ3S1FRQQ?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "published_at": "2026-12-13T08:32:06",
-    "source_name": "Baidu AI Cloud",
+    "id": 38,
+    "title": "实测ChatGPT的Dot几天：它的核心好用之处竟和Muse、小豆完全不同 - 36Kr",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGUHNmenZwUHY1aGJjSUY2WFVSdnpHWEs5SS1nVlhWbU9LWjNOSTRENTFuRjVrUEJrRkR5Ny1fTHVZZkxISEhWR253YkRUY3ljbjNr?oc=5",
+    "summary": "实测ChatGPT的Dot几天：它的核心好用之处竟和Muse、小豆完全不同",
+    "published_at": "2026-12-13T08:17:00",
+    "source_name": "36Kr",
+    "tags": "",
+    "region": "china",
+    "category": "work_sme",
+    "search_value": "site:36kr.com 人工智能",
+    "source_type": "source",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 39,
+    "title": "智能体五级能力演进：从会聊天到能干活的技术断层解析 - CSDN",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zdDVLaWFYRVlSNUVPb0REeHZFcHBlcTEtYS1ybTZFQlRmZ055SjNHYWxyMWM1cFpOTFNSTnVTSDhFcWxXSHRCeEp5R2dwdXktNTFvMXo4TWR3SnVHUk9r?oc=5",
+    "summary": "智能体五级能力演进：从会聊天到能干活的技术断层解析",
+    "published_at": "2026-12-13T08:15:49",
+    "source_name": "CSDN",
     "tags": "",
     "region": "china",
     "category": "agent_workflow",
-    "search_value": "百度 智能体 平台 自动化",
+    "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:25:18"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 30,
-    "title": "用了几天 ChatGPT 的 Dot，我发现它最好用的地方，跟 Muse 和小豆完全不一样 - 36氪",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQZmdrTXFxdXk3QW9IZXNKeE1MeURTQm5ucktiQ19NZjF6dU5mLVpCQU9iSWp4X2tmYVE3VWxJbkRIZmtFdV80R0JfRkI4QQ?oc=5",
-    "summary": "用了几天 ChatGPT 的 Dot，我发现它最好用的地方，跟 Muse 和小豆完全不一样",
-    "published_at": "2026-12-13T08:17:00",
-    "source_name": "36氪",
-    "tags": "",
-    "region": "china",
-    "category": "superapp",
-    "search_value": "36氪 人工智能",
-    "source_type": "source",
-    "crawled_at": "2026-12-14T09:22:35"
-  },
-  {
-    "id": 31,
+    "id": 40,
     "title": "AI缺的不是技术而是交互：从工程视角拆解大模型应用与Agent开发的关键断层 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fSXR0dThvMTBfUUdtaWpyRHFFTUxYTm82WFFGSlZWNVhLZWdKakJ6WkpHUk1zRmFhZlc1SE9nUDZmb2lCU2RmdENLaHpQQ3NCcDhlUDBkZ0JRRDE3MlBv?oc=5",
     "summary": "AI缺的不是技术而是交互：从工程视角拆解大模型应用与Agent开发的关键断层",
@@ -431,10 +557,24 @@
     "category": "agent_workflow",
     "search_value": "AI Agent 多步骤 自动化 任务 执行",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:24:56"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 32,
+    "id": 41,
+    "title": "2026年度AI十大趋势发布｜量子位智库 - 智源社区",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tRXd5UW44VzV5T0RDQ1dncWVHT08yYlVaTHVUY1F1cW1EdElCQW9lZjdoMngwOGhOcXhJcXVUVEpGRU5xbHd6TA?oc=5",
+    "summary": "2026年度AI十大趋势发布｜量子位智库 智源社区",
+    "published_at": "2026-12-13T07:50:00",
+    "source_name": "智源社区",
+    "tags": "",
+    "region": "china",
+    "category": "tools",
+    "search_value": "量子位 AI",
+    "source_type": "source",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 42,
     "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面 - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9STG83M0ZLSHd5SmNOLXczNUJUa0YwN3owWHNRTTVDQzBlbV91VkRqSkE2TjlRNTRIelNEMW9LMVNPM0E5U0d5SENZd25wQQ?oc=5",
     "summary": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
@@ -445,10 +585,10 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 33,
+    "id": 43,
     "title": "Dify Agent接入企业微信客服：运行器插件验签、去重与流式回写 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03dlAyTFhHdG5IRTNIRUVwZ1Fadm1EVzhCMVNiLXJhOXBIZWU5bHFNbzFUSFp5cXJUWjBBM0pKLVBoTmhGOS1yUzJkQ095SW0yNEhlRVZGaENmYWtReTQ4?oc=5",
     "summary": "Dify Agent接入企业微信客服：运行器插件验签、去重与流式回写",
@@ -459,13 +599,13 @@
     "category": "agent_workflow",
     "search_value": "Dify 工作流 Agent",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:54"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 34,
+    "id": 44,
     "title": "从会聊天到能干活：AI智能体的五级能力演进与工程落地 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyeV9ha2JTZVpBc05od0s5RE9rRHhXZkV0MWlUUlBFZVYyZkwyd1FQb0d0cXZXMTgxNXVFYUI1SlpLeDRmcS0xbGk1VFktYml2SUlrN2lRQUZ4R2Y2UDFv?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "从会聊天到能干活：AI智能体的五级能力演进与工程落地",
     "published_at": "2026-12-13T07:04:09",
     "source_name": "CSDN",
     "tags": "",
@@ -473,13 +613,13 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 35,
+    "id": 45,
     "title": "统一AI｜告别唯分数：当成长性评价遇上抗遗忘技术 - 中华网",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82U3R5cGVabzNwd1daSDFCaTFXMmpnTGdjdUQtTTZ0Q2lpd3JJY1hJWWNUTE1GN09mREFQa0dvMW9PbE9JUHNVWDE2UFlsTURxN2tzbDJHUXU0dks4bUhGTDRPWVh4aDIwU1plOQ?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "统一AI｜告别唯分数：当成长性评价遇上抗遗忘技术",
     "published_at": "2026-12-13T07:00:33",
     "source_name": "中华网",
     "tags": "",
@@ -487,13 +627,13 @@
     "category": "regulation",
     "search_value": "網信辦 算法 備案 AI",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:21:13"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 36,
+    "id": 46,
     "title": "中国—印尼人工智能应用合作中心启动 - 36Kr",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qMkREZldBdlduSFU4cmhtUTdqZzlsVEJtMjJpVFhsUmhPeFU4cC1vR2dUdDB1UHJxejNqWEdrekJhcXVTNkJ3OEYtVFZIUVlZc2F3alJRUVVwalN3c2c?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "中国—印尼人工智能应用合作中心启动 36Kr",
     "published_at": "2026-12-13T06:35:23",
     "source_name": "36Kr",
     "tags": "",
@@ -501,13 +641,13 @@
     "category": "work_sme",
     "search_value": "site:36kr.com 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:24:44"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 37,
+    "id": 47,
     "title": "OpenClaw多智能体框架落地实践：从概念到业务流程重构 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqeVUwM3ljZnBPaC1BZkJiSlpkYldDWGcyalcxS2p4MkplbDJQaExhejFaV0ItMEdvMWdwbUdFRll5dExvS1U2NmV0dzBtQ3B4LTdpZ0lDeVdTTklkNlpr?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "OpenClaw多智能体框架落地实践：从概念到业务流程重构",
     "published_at": "2026-12-13T06:19:53",
     "source_name": "CSDN",
     "tags": "",
@@ -515,13 +655,13 @@
     "category": "agent_workflow",
     "search_value": "大模型 智能体 自动化 办公 流程",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:25:03"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 38,
+    "id": 48,
     "title": "大模型安全与合规：从提示注入到红队回归的工程化护栏 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nSTJXemJBdGx1cVpvYkhHV2RkeElYT2tPQmF5dFBFdW53NS02TkJiTG5yanNnM1RkdmIyUXh0Y3VTMU1hRjRndVVWN3dYV3ZRLTRUWkkwZkxKU09iTTlJ?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "大模型安全与合规：从提示注入到红队回归的工程化护栏",
     "published_at": "2026-12-13T06:17:13",
     "source_name": "CSDN",
     "tags": "",
@@ -529,13 +669,13 @@
     "category": "regulation",
     "search_value": "大模型 數據 安全 合規",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:21:30"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 39,
+    "id": 49,
     "title": "orca轻量级智能体框架：本地化Agent运行时设计与实践 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lWHVHQ1NPY3Y4dUszdmpSaG1MM2dWeC1HWXF4cWZ6UnJndmNFaHNKNEtlSmEtUWVlVkREZTU4WXJaNlBVZEo5bGZqci1HNm5qazFXWTdVTE1OUXFaeWFB?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "orca轻量级智能体框架：本地化Agent运行时设计与实践",
     "published_at": "2026-12-13T06:16:31",
     "source_name": "CSDN",
     "tags": "",
@@ -543,13 +683,13 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 40,
+    "id": 50,
     "title": "AI应用落地新趋势：从模型竞赛到效率竞赛 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYU29ua1luMjRzVV9zMDJnWTdRd3c4OHVWdkI0WE12Tzc4bl9Hay1UeUI1bGQwQ05hX1VvaE5JNkhsNHhJcmRRSU5wUXFPc3F2Wnc1eUItSTJNQXctQkNZ?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "AI应用落地新趋势：从模型竞赛到效率竞赛 CSDN",
     "published_at": "2026-12-13T06:13:07",
     "source_name": "CSDN",
     "tags": "",
@@ -557,13 +697,13 @@
     "category": "real_use",
     "search_value": "大模型 实际应用 案例 效率",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:23:05"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 41,
+    "id": 51,
     "title": "可信大模型一体机：大模型安全与私有化部署实践 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wYWtkRkw2X2QzdFozNkp2YlpiV25OT3FjMjc5clJZbm51enduWWtIZVNCR1lyaWJtY0ZOcDJYMVFYazZLT29QeFRpWXQ1S01kMDYyMFU0LWVfNkNHV3E4?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "可信大模型一体机：大模型安全与私有化部署实践",
     "published_at": "2026-12-13T06:09:20",
     "source_name": "CSDN",
     "tags": "",
@@ -571,13 +711,13 @@
     "category": "regulation",
     "search_value": "大模型 數據 安全 合規",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:21:30"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 42,
+    "id": 52,
     "title": "习近平清洗上海市委书记陈吉宁的背后：AI政策分歧 - 华尔街日报中文网",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkJrcVctc1FJVkJHVDhBVmlZSXBGWkowMWFsN3BXYnREaHdYWVV4TlpkdGxjQ1BNaURmUmxYUXdNbUlNaUIxOWdGQmphX1M4QjBwZjVwMGpiVTZrMXhQRWtJbGhnRFJQcHhyUFg4aHZEMWxfZHE2SncxYUVkZEc4YmxSMFFlakpHYmNDSTA4OUg4RHVjaXNwWg?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "习近平清洗上海市委书记陈吉宁的背后：AI政策分歧",
     "published_at": "2026-12-13T06:01:00",
     "source_name": "华尔街日报中文网",
     "tags": "",
@@ -585,13 +725,13 @@
     "category": "regulation",
     "search_value": "中國 人工智能 發展 政策",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:21:20"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 43,
+    "id": 53,
     "title": "AI智能体五级演进：从能聊天到能干活的任务闭环 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OcFc4aHE5TzloVG9xRi1SMVUxbHFzckQ1WXdhbG1yZlBJdzBwOE5Xa2lOemxiSzVtaHNlbGJYeWVsZW0wT1JQdGthbjllemdJbXd3LVp4a3RzOUdaaHk4?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "AI智能体五级演进：从能聊天到能干活的任务闭环",
     "published_at": "2026-12-13T06:00:31",
     "source_name": "CSDN",
     "tags": "",
@@ -599,10 +739,10 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 44,
+    "id": 54,
     "title": "多智能体Agent协作的类型系统：阶段工件契约设计与校验落地 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zdGpRN3FMNmpZZFBiQWxUeDhlRjFpelMySW9pU2thakd4dnRRc2xoaWREX3ZVcjZEU0R3blo3aDJlMV9tWmZhNnlNV1M1RkJvNGpLUGV2aWRsaVROWUMw?oc=5",
     "summary": "多智能体Agent协作的类型系统：阶段工件契约设计与校验落地",
@@ -613,13 +753,13 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 45,
+    "id": 55,
     "title": "AI日报：从模型竞赛到落地竞赛，行业大模型与端侧AI成焦点 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1S1UtRWR5NHdFc21tNmczY2hTTlRXRmNNR0NaeTEzY1FiV3NmLVppcjg3TGEtT2hNUzhMcFhOU013SWhoRGpLb0wzcDZrSXJIT0g3LTdGZEpRejhsNTRj?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "AI日报：从模型竞赛到落地竞赛，行业大模型与端侧AI成焦点",
     "published_at": "2026-12-13T05:56:39",
     "source_name": "CSDN",
     "tags": "",
@@ -627,13 +767,13 @@
     "category": "product",
     "search_value": "端侧模型 私有化 部署 数据不出境",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:27:10"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 46,
+    "id": 56,
     "title": "AI智能体五级演进：从会聊天到能干活的工程化路径 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fcUtJXzFPdVBlRlVIakNmWDhmbVF2MERONEk3OVFYQ05jQ0ZzQm1IamlzSWRaVUdvRUdQWlhydFZEQU92ckd1b3BrMjlLdlg4SXphZk92VHBKcDJ1VTlz?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "AI智能体五级演进：从会聊天到能干活的工程化路径",
     "published_at": "2026-12-13T05:56:23",
     "source_name": "CSDN",
     "tags": "",
@@ -641,13 +781,13 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 47,
+    "id": 57,
     "title": "智能体推理能力拆解：原生深度思考与Agent大脑底座实践 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUN0FfMXJGZ0g1M0tPTTFMQ1lOZmtRTnlfU3VDVHU1VUh3ZHNvUU8xSFh3ZXBNNkxMNXIzNXhJQVJmMGUwVmN3cmQydy1EV0xoNENsS09nTThtY1JJcWVn?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "智能体推理能力拆解：原生深度思考与Agent大脑底座实践",
     "published_at": "2026-12-13T05:55:40",
     "source_name": "CSDN",
     "tags": "",
@@ -655,13 +795,41 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 48,
+    "id": 58,
+    "title": "AI智能体与全生态技术：从单点模型到自主执行的范式跃迁 - CSDN",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXVXNpOXZRTE9PSFlhbkRKb3NOYTZ1M0lIYzFqZUVGZXRwQjFKRzZQWmFiNWZCWEwyQXllT1hyX3BPUFpPRk0wdUxwSkMtd3ltRVdWZ0R5MU5mNG8wTnJz?oc=5",
+    "summary": "AI智能体与全生态技术：从单点模型到自主执行的范式跃迁",
+    "published_at": "2026-12-13T05:48:16",
+    "source_name": "CSDN",
+    "tags": "",
+    "region": "china",
+    "category": "agent_workflow",
+    "search_value": "JSON Schema 结构化输出 智能体",
+    "source_type": "query",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 59,
+    "title": "智能体五级演进：从对话能力到任务闭环的工程实践 - CSDN",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RVmlSOTF3bGVXd2IzQlNiYS11UXBoTk5JSDJUTXpFNWNjb3J1cjBtVWJzazE0c0MtOGktMkRqX3J3U2lpczB6UUJOSW02X3VNWElJd0ZudTduY3h6TXRz?oc=5",
+    "summary": "智能体五级演进：从对话能力到任务闭环的工程实践",
+    "published_at": "2026-12-13T05:44:02",
+    "source_name": "CSDN",
+    "tags": "",
+    "region": "china",
+    "category": "agent_workflow",
+    "search_value": "JSON Schema 结构化输出 智能体",
+    "source_type": "query",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 60,
     "title": "AI智能体五级演进：从工具调用到自主反思的工程落地指南 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiLV9hZXl6WndINzlWVDE4dE9xX0NuX0F0Q0hjNmNyejZCTjJoZFNfNkZKUlZzTzZDN09ncW9zVC12a0Y0RzRGaVVOOHphRl9DRm5yY294b0pmR2JtQmpr?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "AI智能体五级演进：从工具调用到自主反思的工程落地指南",
     "published_at": "2026-12-13T05:28:09",
     "source_name": "CSDN",
     "tags": "",
@@ -669,24 +837,10 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 49,
-    "title": "n8n智能体工作流从跑通到上线：触发、工具、记忆与发布护栏 - CSDN",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uMnpTS0M2Z1lDWXBFMV8wUlRBajJha2ZwOWxUZTdvRFlwamp0cEtBLUI5bFFmbEFKYnhyNkVhMzAyWnNMYU1Icjc3R1BHN0w0UERtUlRUcTNwSFZleG1n?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "published_at": "2026-12-13T05:27:11",
-    "source_name": "CSDN",
-    "tags": "",
-    "region": "china",
-    "category": "agent_workflow",
-    "search_value": "n8n 工作流 大模型",
-    "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:02"
-  },
-  {
-    "id": 50,
+    "id": 61,
     "title": "Dify、Coze与FastGPT深度对比：AI应用落地的三大技术路径 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xQzZTSmdsdk9kRVFjckxuRm1aS1pPSnFnQmVUdXZmY1ZFcDA1b09PdU15bENQYXl4NVBjSS1PS1ZDUUd5cVBBTVdDaWxkc0poSklSMERZUExXVnh0ZEdv?oc=5",
     "summary": "Dify、Coze与FastGPT深度对比：AI应用落地的三大技术路径",
@@ -697,10 +851,10 @@
     "category": "agent_workflow",
     "search_value": "Dify 工作流 Agent",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:54"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 51,
+    "id": 62,
     "title": "AI智能体五级演进：从聊天机器人到数字员工的核心技术与产业格局 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aODhqS29COFpDVUZYQzgyM1R5WGp5Y2NMd0lhVDI2NmtBZEh0QlhNNDhURFA0a2ZBS3dfSHVJYW9mVWNsT3BjU3pUMUI5MXQyWVQwQnl3aHBrRHdnNm1Z?oc=5",
     "summary": "AI智能体五级演进：从聊天机器人到数字员工的核心技术与产业格局",
@@ -711,27 +865,13 @@
     "category": "agent_workflow",
     "search_value": "大模型 API 价格 下调 智能体 调用",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:25:31"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 52,
-    "title": "多模态融合与端侧推理：AI技术落地的双引擎与工程实践 - CSDN",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYS0FtY0JXV1QtNVRPb3p0V1A5bTJ1TWNuUk1ZbUJIQjV5XzAxZVZ5YUZianBHcTVFckJSbU9XeVl0dmRYbDNHV2JCSHRiZ3RBTUhVNlBab3pJaVBCWDJR?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "published_at": "2026-12-13T04:56:26",
-    "source_name": "CSDN",
-    "tags": "",
-    "region": "china",
-    "category": "agent_workflow",
-    "search_value": "本地部署 大模型 自动化 隐私 合规",
-    "source_type": "query",
-    "crawled_at": "2026-12-14T09:25:41"
-  },
-  {
-    "id": 53,
+    "id": 63,
     "title": "AI智能体五级能力演进：从聊天到自治的工程化落地路径 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dUsyaHBRRzlsMXN4YUNoZFZOb0tYeFlqOW9kLURaNXE3c1ctY2RLdUt2ODhIa21vQng5MjE4MnBSY3h3V3JLWnd5RUJkRUUyY1lWRmhSay14VzUzaEhR?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "AI智能体五级能力演进：从聊天到自治的工程化落地路径",
     "published_at": "2026-12-13T04:55:04",
     "source_name": "CSDN",
     "tags": "",
@@ -739,24 +879,24 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 54,
-    "title": "AI效率革命：端侧模型、多模态与Agent落地的技术实践 - CSDN",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xVk9DMHhyanVWX1R4NnRqajBHT1lUR2hUT2NVamhQNlhkcGpFMWVwSndEWWtFOVdGN2lQNlJQYWRBb0ZoVjBNOVVkai0tTHowbnIySWVrak1zLTFDcmJF?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
-    "published_at": "2026-12-13T04:53:45",
+    "id": 64,
+    "title": "2026年第42周科技社区趋势：AI落地、开源硬件与工具链进化 - CSDN",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10MW9nYU9qVG1jay1JdGZHeV81MU41eEJ6SFlBQ1Z0TUZyR1MxT25Ub2hJa1I1d25GWmRPWVl6WThSUm1BcjY4YklrQ0FxcWEwQWhaOVhjOUtMTkRLNXJr?oc=5",
+    "summary": "2026年第42周科技社区趋势：AI落地、开源硬件与工具链进化",
+    "published_at": "2026-12-13T04:50:37",
     "source_name": "CSDN",
     "tags": "",
     "region": "china",
-    "category": "real_use",
-    "search_value": "大模型 实际应用 案例 效率",
+    "category": "agent_workflow",
+    "search_value": "本地部署 大模型 自动化 隐私 合规",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:23:05"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 55,
+    "id": 65,
     "title": "AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活 - 36Kr",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1peTg3dDNQRkZqSzhwMWVlUmliUTdUd1MzY2xLUFRUWFVCVjd6TmszRnJYMzFfQWxmTGFzUVAwcHh3TWtTQU16ZG9QZF9wZw?oc=5",
     "summary": "AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活",
@@ -767,10 +907,10 @@
     "category": "superapp",
     "search_value": "36氪 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:22:35"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 56,
+    "id": 66,
     "title": "国产大模型从拼能力到拼成本：开发者如何应对价格战与选型新逻辑 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhSDBxakNxTVNKeWNTeHRVZUZpQW9LVTBqWmhtLTlNYXh3WjZXWDl0MlNlNDJKd01IMlFPSXhxN3dIUXFZT3BkQkt2UEtZblU0bDBuV2xuTFVmNldITmhR?oc=5",
     "summary": "国产大模型从拼能力到拼成本：开发者如何应对价格战与选型新逻辑",
@@ -781,13 +921,13 @@
     "category": "agent_workflow",
     "search_value": "大模型 API 价格 下调 智能体 调用",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:25:31"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 57,
+    "id": 67,
     "title": "安卓高效工具盘点：15款本地优先应用提升自动化与隐私控制 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ieVBpRDdOMGw5aUUxcUczQ2RSWjNyVGdpMW9wQmlJUzRqdFZqeHlIc09CTEkzV2dvcDhFbGoydGxmXzV1R1R2ckVqRG5ucmwxbk9iWFU4UHhtekc1QUFj?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "安卓高效工具盘点：15款本地优先应用提升自动化与隐私控制",
     "published_at": "2026-12-13T04:15:52",
     "source_name": "CSDN",
     "tags": "",
@@ -795,13 +935,13 @@
     "category": "agent_workflow",
     "search_value": "本地部署 大模型 自动化 隐私 合规",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:25:41"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 58,
+    "id": 68,
     "title": "开源多模态小模型登顶，API降价与AI智能体落地观察 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aSUNLVFlSRlY2Tm93LXJCWTFXWGNkX0ZVOWRjSFc4ZTFwaHQxMUFyRmhoU3FlMVhQYkRmdUxJSDJLcFpFa1haemNwVWRSdzhiSjliWV9PVXgwYTE2WjNJ?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "开源多模态小模型登顶，API降价与AI智能体落地观察",
     "published_at": "2026-12-13T04:06:46",
     "source_name": "CSDN",
     "tags": "",
@@ -809,10 +949,24 @@
     "category": "agent_workflow",
     "search_value": "大模型 API 价格 下调 智能体 调用",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:25:31"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 59,
+    "id": 69,
+    "title": "AI智能体落地必备的20个高星工程级技能库 - CSDN",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LYV9oVUNfUDljcFVUM0NOd3I2Z3RGOF8xZ1EtalFYQjhYU1ptbDNqd1ZGXzFLZTIxZGdCbnBXY0FHdHdDOWVXbWU1T0xINVNtcjYwb1ItakJVYmFDajFN?oc=5",
+    "summary": "AI智能体落地必备的20个高星工程级技能库",
+    "published_at": "2026-12-13T03:33:50",
+    "source_name": "CSDN",
+    "tags": "",
+    "region": "china",
+    "category": "agent_workflow",
+    "search_value": "JSON Schema 结构化输出 智能体",
+    "source_type": "query",
+    "crawled_at": "2026-12-14T10:00:06"
+  },
+  {
+    "id": 70,
     "title": "OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpMk41ZnVJX0hyVXB4UnlWcmhBbmYxSDdfQmhZVVVUQXpDY2QycGN0eVhrdGNzYTRsel9QaDAtRnY1R2diUU93aXIzcGI?oc=5",
     "summary": "OECD 报告：全球仅 6% 成年人每天在工作中使用生成式 AI",
@@ -823,13 +977,13 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 60,
+    "id": 71,
     "title": "多智能体跨工具插件适配机制：统一协议驱动的Agent架构 - CSDN",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RTWpEdGpPbVU5bmJPS0hNMXhFYjJLOENleVdVR2RSUDVKWXhndnVUQVVqaEc4bXlvenZKZVV6M1dvT3NtWU9pZEI0QmItckJyeFhEc3hhbndrMjJnZ3Fj?oc=5",
-    "summary": "Comprehensive, up-to-date news coverage, aggregated from sources all over the world by Google News.",
+    "summary": "多智能体跨工具插件适配机制：统一协议驱动的Agent架构",
     "published_at": "2026-12-13T03:01:12",
     "source_name": "CSDN",
     "tags": "",
@@ -837,10 +991,10 @@
     "category": "agent_workflow",
     "search_value": "JSON Schema 结构化输出 智能体",
     "source_type": "query",
-    "crawled_at": "2026-12-14T09:26:51"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 61,
+    "id": 72,
     "title": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元 - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnZzhZWUVCVTFQR2hRcWF6anAxR01FOURobmRuaG1NRjhkTkRLNVZMMnRuZzFVQU9CNURoU01fOGdqT25ERk5vcm9ISmo?oc=5",
     "summary": "报告称 AI 导致入门级岗位流失，美国经济每年或损失 110 亿美元",
@@ -851,10 +1005,10 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 62,
+    "id": 73,
     "title": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代 - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NTzNtNjVLZ3ljMFFMM0NWVi03SDVDQklNWGxQNHpwT2M2SXcyR0FRSFlyWld2M3pwWVdXcHNjT2RTRERYN3Yyb0pSRjA?oc=5",
     "summary": "华为徐直军：要有底线思维，提前做好 AI 关键供应产能准备和国产化替代",
@@ -865,10 +1019,10 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 63,
+    "id": 74,
     "title": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见 - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ILThGaVFMN3RnM2JxSV9yVVZ6ckhsY0NXTDFPT0xLa0hpVllDWU9vOXNaXzltS1k2OVdWU1EyUGxnWldkYUhLcjEweFY?oc=5",
     "summary": "英国人工智能安全研究所发布首批《前沿 AI 模型安全开发技术指南》，面向社会征求意见",
@@ -879,10 +1033,10 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 64,
+    "id": 75,
     "title": "OpenAI、Anthropic 前安全团队成员呼吁立法，以约束前沿 AI 研发 - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yWnBXWl8tMmVNSGtKOFg3WVdFNEtnNEhidTR6Yjk5ZUFGZDUzT25GSWxRTGQzQW9XT0MyVEZ3YldHZ3JZMGpHdlZ6aUs?oc=5",
     "summary": "OpenAI、Anthropic 前安全团队成员呼吁立法，以约束前沿 AI 研发",
@@ -893,10 +1047,10 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   },
   {
-    "id": 65,
+    "id": 76,
     "title": "Anthropic 限制 AI 密码学研究，200 余名专家公开反对 - IT之家",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pZi0tZUMwX3c1ejVXSDBqUlpJb19SZUpxWUVrNmdlREtoQlVIUUluN253SG5XNUpKcFFhSUlHbURSNHRNZVVJTUhlb2I?oc=5",
     "summary": "Anthropic 限制 AI 密码学研究，200 余名专家公开反对",
@@ -907,6 +1061,6 @@
     "category": "tools_access",
     "search_value": "site:ithome.com AI 人工智能",
     "source_type": "source",
-    "crawled_at": "2026-12-14T09:27:36"
+    "crawled_at": "2026-12-14T10:00:06"
   }
 ]
