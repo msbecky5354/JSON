@@ -1,6 +1,6 @@
 {
   "schema_version": "ainews.frontend.four_region_congress.v1",
-  "exported_at": "2026-12-14T00:09:11.685Z",
+  "exported_at": "2026-12-14T00:19:09.259Z",
   "report_type": "four_region_congress",
   "scope": {
     "from": "2026-12-01",
@@ -780,25 +780,26 @@
     "publication_status": "publishable",
     "provenance": {
       "status": "complete",
-      "captured_at": "2026-12-14T00:09:08.918Z",
+      "captured_at": "2026-12-14T00:19:07.044Z",
       "missing_fields": [],
       "summary_omitted": [
         "香港 ITEM_ID 17397（按相似度規則只保留 Title）",
-        "香港 ITEM_ID 17799（按相似度規則只保留 Title）",
+        "香港 ITEM_ID 17805（按相似度規則只保留 Title）",
         "中國 ITEM_ID 17815（按相似度規則只保留 Title）",
-        "香港 ITEM_ID 17805（按相似度規則只保留 Title）"
+        "中國 ITEM_ID 17950（按相似度規則只保留 Title）",
+        "香港 ITEM_ID 17937（按相似度規則只保留 Title）"
       ],
       "missing_evidence": []
     }
   },
   "reader_report": {
-    "picture_title": "四區 AI 總會｜2026-12-01 至 2026-12-13",
-    "objective": "識別香港、中國、台灣及全球 AI 資訊中真正影響香港讀者的跨區資安共通信號，以及各地 AI 資安風險與應對方向的實質差異。",
+    "picture_title": "四區 AI 資訊總會 · 2026-12-01 至 2026-12-13",
+    "objective": "找出香港讀者需要優先掌握的跨區 AI 安全與治理訊號，以及不同地區在實際風險、監管措施和應用方向上的差異。",
     "common_signals": [
       {
         "l1": "safety_trust",
-        "signal": "AI 正同時擴大網絡攻擊能力及 AI 開發環境本身的安全漏洞。風險已不再局限於傳統惡意程式，亦包括 AI 代理套件、生成程式碼、訓練數據及開發憑證遭到利用或竊取。香港、中國、台灣及全球的 Picture 均出現企業需要重新檢查 AI 資安防線的具體訊號。",
-        "why_now": "四區的資料分別顯示，企業正面對 AI 攻擊自動化、開發工具漏洞、訓練資料合規問題及 AI 生成程式碼漏洞等不同風險。當 AI 工具逐漸進入正式工作流程，只依靠傳統防毒或一般員工培訓已不足以覆蓋整個風險範圍。",
+        "signal": "AI 代理正在同時擴大攻擊能力及軟件供應鏈風險。台灣出現 Docker 沙箱憑證竊取、開源模型帳號劫持及 AI 協助漏洞攻擊等具體風險；中國亦有 TrojanPony 偽裝成 AI Skills 插件，滲透超過 480 個開源倉庫；全球則出現 AI 自動搜尋漏洞及協助駭客自動化攻擊的訊號。香港政府同期推出免費 AI 資安掃描，反映企業防護已不再只是傳統系統安全問題，而是需要涵蓋 AI 插件、模型來源、程式碼及存取憑證的整體治理。",
+        "why_now": "風險已由理論上的 AI 濫用轉為實際攻擊及供應鏈漏洞。尤其 AI 代理可以接觸程式碼、帳號憑證和企業系統，單靠傳統防毒或一般員工培訓未必足夠。企業應趁現有資安支援及漏洞資訊仍可利用時，重新檢查 AI 工具的安裝來源、授權範圍及程式碼審核流程。",
         "evidence": [
           {
             "l1": "safety_trust",
@@ -813,34 +814,6 @@
             "item_date": "2026-12-02",
             "raw_found": true,
             "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLWdxR2tJd1QyeEptaW44ZVJKSjEtZ095amZiN3BWWFhVdURzamVKWUhNUFZ1NHFYUDh1cXluTnJIVDlZSGp4SFNWOFBxZ3BoeDEybGlNLVQ2cy14THhqcW02cEpWQ0YwakFXQnR6bnFIQVN1b2dXQlRGaXVvTTRqZDlFSlNoMWVacG9uYVRaNk5vY0FvVGJxQVhIRGRsXzlHS2ZEMENGSEZlTzhoeUxKeGE3RjZObnQwTmdqS29uTDFuSDdpZ2phcWhJel9uN1BkcmdwQ1VOVDNZSDV4ZjM5UF9oOWplM2dSRWNOSmNObGVkYzg?oc=5"
-          },
-          {
-            "l1": "real_use",
-            "l2": "adoption",
-            "ref": "78",
-            "title": "數字辦提供中小企免費AI保安掃描 累計近300宗申請 - www.5news.com.hk",
-            "region": "hongkong",
-            "source": "www.5news.com.hk｜信報網站｜香港電台新聞網",
-            "item_id": "17799",
-            "summary": "",
-            "fact_used": "數字辦提供中小企免費AI保安掃描 累計近300宗申請",
-            "item_date": "2026-12-06",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jMmoyMzk5Sm10bEVLNnVDMV9WU1M1STZlTzlBN0dGbk1KLUdBRTd1Zm1pbjdYc19MZ2I1WnBTck5rSVhFQ2pld2tMRlB0TmUzS2FnMnFmVVhMMkRGdk9lclplZERQaE13Mm9xNnpR?oc=5 | https://news.google.com/rss/articles/CBMirwJBVV95cUxQT3haZnJPYlpsM2x4d0JCd1Y4OXJtYUc0MFdwU19EQnJha1B0WmIyRTdRRGpKSGdHVTZpTnVlV3FTQ1EzQ0JBekpGcUU5SkZZQVlwZThzZ01kLTNDeXhMeXlXMldWLUdrcGlJbjI3XzRINk1GeHU4QzI1WFJSUF9tR1k3QWFEYlJHb1UyWHowXzJVeVR1U0ozQll0Tzhnem5veXktQWlLTWpuTmhMQ2hPeGxlUUpDTWc3Wlh5eHN2YXVMbXdpUXVQWW1XaVIzcm1rSG50eTVqcDBha2VnSWFCRnZ1UjFwWG1PYXFUV1JodFlrbVBiNlp5bjFmV0c3cGxlQlhNY0VJRHRoRWtGbFllTXlkMldZQkZ4Z1Rpenp2NVdkaVZfOXMxQUN1VjRIWVU?oc=5 | https://news.google.com/rss/articles/CBMib0FVX3lxTFBMYncteVhHRmlKc25kZGJaTUsxTFZxZHUxYlJPQnlwVjdyemV1dnEzWlVtd0c3VUJ1Q1VKOEJzWVBsazQtV3pQRmFWR3pHR1hJMEJaM0ExMU51NENmNkJmVWJPeDFIMUpnbmQ5cEh2UQ?oc=5"
-          },
-          {
-            "l1": "safety_trust",
-            "l2": "regulation",
-            "ref": "86",
-            "title": "中国公安部网安局：逾六成受检企业AI训练数据存在合规问题 - 联合早报",
-            "region": "china",
-            "source": "联合早报｜IT之家",
-            "item_id": "17815",
-            "summary": "",
-            "fact_used": "中国公安部网安局：逾六成受检企业AI训练数据存在合规问题",
-            "item_date": "2026-12-06",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43cFBQMVhoWnlOakw2aGZ0VWVkUkFyaG0wVVFXRHRaaUJOem9CYTc2Zmp1NV9XYzdCVS1JUGRudW1RanJUaGhBN0lLekZvbVI0bXFQUDNvWjJXcnI5djhmZFVWTUVsM3BHV2Fr?oc=5 | https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zZUZmVmtMLUc4c2R2LUNSVThYdHQ2NHV3bW5ZRkhVOTBSQ0Q1VlMzdk92VnZ2eE93S0E0elVidXVaNjh4Q2FVZndTbzU?oc=5"
           },
           {
             "l1": "tech_background",
@@ -886,17 +859,31 @@
           },
           {
             "l1": "safety_trust",
-            "l2": "agent_workflow",
-            "ref": "26",
-            "title": "GitHub rolls out layered AI security scans as agent-generated code drives vulnerability surge - news.lavx.hu",
-            "region": "global",
-            "source": "news.lavx.hu",
-            "item_id": "17583",
-            "summary": "GitHub rolls out layered AI security scans as agent-generated code drives vulnerability surge",
-            "fact_used": "GitHub rolls out layered AI security scans as agent-generated code drives vulnerability surge",
-            "item_date": "2026-12-03",
+            "l2": "general",
+            "ref": "36",
+            "title": "研究人員示範劫持Kokoro模型Hugging Face帳號手法，僅需重新註冊網域",
+            "region": "tw",
+            "source": "iThome 新聞",
+            "item_id": "17561",
+            "summary": "資安研究人員Alon Hertz及其團隊展示劫持Hugging Face帳號，作為發動供應鏈攻擊管道的手法。研究團隊透過重新註冊模型發布者已失效的網域，從而控制Hugging Face上的Kokoro模型帳號，進而竄改模型權重。",
+            "fact_used": "研究人員示範劫持Kokoro模型Hugging Face帳號手法，僅需重新註冊網域",
+            "item_date": "2026-12-02",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzJLemdjWG9rWjVtNFEteHZsNTg0QUdzcWJEYjdCNXRvb1VQS0NmeXZGb3FqUlpZand5c3N0WGQ2YlEyYXBxMkZnZkJRb29EQmhzYXptejB1WjFfVUtGRUMtUmlmd2dvUUpvcUlSY1RlczJUenNoamoxbnpPRGVvMnJ4SGQ5WEwxa1cxWl80bUxhcXMtUGFtNWdMZzJ5YzdWaHRpTklHTjZ3OEZHYlh1UXFMX2FzaGNnZG92dlJrdw?oc=5"
+            "source_url": "https://www.ithome.com.tw/news/180969"
+          },
+          {
+            "l1": "safety_trust",
+            "l2": "must_read",
+            "ref": "69",
+            "title": "微軟急修 IIS 重大漏洞 數千伺服器遭駭客以 AI 擴大攻擊 - 蕃新聞",
+            "region": "tw",
+            "source": "蕃新聞",
+            "item_id": "18025",
+            "summary": "微軟急修 IIS 重大漏洞 數千伺服器遭駭客以 AI 擴大攻擊",
+            "fact_used": "微軟急修 IIS 重大漏洞 數千伺服器遭駭客以 AI 擴大攻擊",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pbnA2aEliNU1pU2w1SFZsNmExM2pVcVJELXVkUnhweklZVk1PQk1PaGQ0OU43VnhCY0dQazNVNEFGOFpvVnFYM21UYU0xQjBobHc?oc=5"
           },
           {
             "l1": "safety_trust",
@@ -911,20 +898,124 @@
             "item_date": "2026-12-05",
             "raw_found": true,
             "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjk5NVgyMEtnWkJnSVhvOUJOYjVfV3ViMDZ2bnZYR1NVQmpjdThhVmtSX3BRb2xPRkM5N1FseGZzeTBzYVFjSWRtRTFwUFVoOVRBMm5SVXhsd25HdGg0VUZFUXllS2ZTVE1nbVdtOF9GXzlPNUdqUmFiRFg5a3BScE9VVjE5SExnNWowdUV6UUxzTFR5Y2M4SWZ0Rmd3MWxxQm9xOGN2VENDMndIckdaTjJfcw?oc=5"
+          },
+          {
+            "l1": "safety_trust",
+            "l2": "must_read",
+            "ref": "314",
+            "title": "The era of AI agents autonomously hunting vulnerabilities arrives, as 360's Tulongfeng tops global benchmark - BigGo Finance",
+            "region": "global",
+            "source": "BigGo Finance",
+            "item_id": "18127",
+            "summary": "The era of AI agents autonomously hunting vulnerabilities arrives, as 360's Tulongfeng tops global benchmark",
+            "fact_used": "The era of AI agents autonomously hunting vulnerabilities arrives, as 360's Tulongfeng tops global benchmark",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OaWZwMU9rX0NZNXlfdE05UnkwZWNMX1piYnFLUE9wUEpPa1JwcVo2NEgwZVZjd0tSdmxqa2xJSnZmMFRWNzhFeXdZcjNRbHFsalBBVDJJenN2R3ZjWjh4R29OVlpKOS1EX2loclc0cHNxcFluMHc?oc=5"
+          },
+          {
+            "l1": "safety_trust",
+            "l2": "agent_workflow",
+            "ref": "26",
+            "title": "GitHub rolls out layered AI security scans as agent-generated code drives vulnerability surge - news.lavx.hu",
+            "region": "global",
+            "source": "news.lavx.hu",
+            "item_id": "17583",
+            "summary": "GitHub rolls out layered AI security scans as agent-generated code drives vulnerability surge",
+            "fact_used": "GitHub rolls out layered AI security scans as agent-generated code drives vulnerability surge",
+            "item_date": "2026-12-03",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzJLemdjWG9rWjVtNFEteHZsNTg0QUdzcWJEYjdCNXRvb1VQS0NmeXZGb3FqUlpZand5c3N0WGQ2YlEyYXBxMkZnZkJRb29EQmhzYXptejB1WjFfVUtGRUMtUmlmd2dvUUpvcUlSY1RlczJUenNoamoxbnpPRGVvMnJ4SGQ5WEwxa1cxWl80bUxhcXMtUGFtNWdMZzJ5YzdWaHRpTklHTjZ3OEZHYlh1UXFMX2FzaGNnZG92dlJrdw?oc=5"
           }
         ],
         "audiences": [
           "中小企 IT 管理員",
-          "企業資訊安全主管",
-          "AI 應用開發者",
-          "企業合規負責人"
+          "軟件開發者",
+          "AI 工具部署負責人",
+          "企業資訊安全主管"
         ],
-        "action_guide": "企業應先盤點所有正在使用的 AI 代理、插件、開源模型及 AI 生成程式碼；檢查開發工具與伺服器是否已安裝最新安全修補；對 AI 生成程式碼實施上線前人工審查及安全測試；限制 API 憑證及敏感資料存取權限；同時建立資料來源審核及資安事件應變流程。香港中小企可進一步利用政府提供的免費 AI 資安掃描服務，先找出現有系統的弱點。",
-        "audience_focus": "正在企業環境使用 AI 工具、AI 代理及生成式程式碼的管理者與技術負責人",
+        "action_guide": "先盤點所有已安裝的 AI Skills、代理套件、開源模型及第三方插件；移除來源不明或不再維護的組件；檢查 API 憑證及帳號權限，對可能受影響的憑證進行輪換；建立 AI 生成程式碼必須經人工審核及安全測試才可上線的制度。香港中小企可同時申請政府免費 AI 資安掃描，並根據檢測結果修補弱點。",
+        "audience_focus": "使用 AI 代理、開源模型及自動化開發工具的企業與技術團隊",
         "regions_supported": [
           "hongkong",
           "china",
           "tw",
+          "global"
+        ]
+      },
+      {
+        "l1": "regulation_public",
+        "signal": "AI 生成內容的透明度及真實性正由自願披露逐步轉為平台規則和技術驗證。香港及中國的 Picture 均記錄 Instagram 收緊逼真 AI 影像標籤要求，未披露內容可能失去推薦資格；中國另有抖音禁止利用 AI 虛構門店排隊、擁擠及搶購等宣傳假象的規定。全球方面，Google SynthID Detector 開始支援識別 C2PA 內容憑證，反映內容平台及媒體正逐步建立 AI 生成與編輯內容的識別機制。",
+        "why_now": "AI 生成影像及宣傳素材已直接影響內容曝光、商業收入及資訊可信度。創作者若仍將 AI 標籤視為可有可無的選項，可能面臨平台推薦限制；商家若利用 AI 製造虛假人氣，亦可能違反平台規則。另一方面，內容驗證技術發展意味著未來單靠肉眼判斷內容真偽會愈來愈不足夠。",
+        "evidence": [
+          {
+            "l1": "regulation_public",
+            "l2": "broad_context",
+            "ref": "83",
+            "title": "Instagram 收緊 AI 內容標籤規則 未標明逼真 AI 相片將失推薦資格 - unwire",
+            "region": "hongkong",
+            "source": "unwire",
+            "item_id": "17804",
+            "summary": "Instagram 收緊 AI 內容標籤規則 未標明逼真 AI 相片將失推薦資格",
+            "fact_used": "Instagram 收緊 AI 內容標籤規則 未標明逼真 AI 相片將失推薦資格",
+            "item_date": "2026-12-05",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHptc01qSFBzaDEzUW1FR0FTUmlFeHFOcjQ1ZjFmTUZTXzlkSE1LQ1lfNXh3U0lZaGx4aGNXVkl1QjNubGpveVB5OWgxTUdrNlhQNDRRMDZMWXpEaEtpaUFqR2dpY1R4S2ZNM0x1Q0NseUhJZzQ1NkdhNEN1U3pZN0FQWWlSZ1h1Y1BRN2xubmhoeWc4TndOSnJDSURPUHI1bjE4RXEtQzE5cG8yTGo4?oc=5"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "tools_access",
+            "ref": "16",
+            "title": "Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐",
+            "region": "china",
+            "source": "AI新闻资讯",
+            "item_id": "17452",
+            "summary": "12月2日，Meta旗下社交平台Instagram宣布更新AI生成内容管理规则，针对易与真实影像混淆的逼真AI内容收紧披露要求，并对未合规标注的内容实施分发限制。 随着生成式AI视觉技术的快速迭代，合成影像与真实摄影的边界日益模糊。根据新规，凡是可能被误认为真实拍摄的AI生成内容均须添加AI披露标签，而卡通、数字艺术等明显风格化作品，以及仅经过轻微AI修饰的内容则不受此限。 Instagram强调，主动添加的AI标签仅作信息提示，不会影响内容正常分发;但未按要求标注的逼真AI内容将被剥夺向新受众推荐的资格，反复违规的账号更将被移出平台推荐池。创作者在内容受限时会收到通知，可通过补加标签或申请误",
+            "fact_used": "Instagram 收緊逼真 AI 内容标识规则，未披露内容将被限制推荐",
+            "item_date": "2026-12-03",
+            "raw_found": true,
+            "source_url": "https://www.aibase.com/zh/news/32672"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "tools_access",
+            "ref": "100",
+            "title": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象 - IT之家",
+            "region": "china",
+            "source": "IT之家",
+            "item_id": "17829",
+            "summary": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+            "fact_used": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+            "item_date": "2026-12-05",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiRlF6ek1sMmNKTHh0NGd6QzlfRDRxaDdrNWp1eTFST1l0bWRWOFNrdDFDZHlQQ21oX1RCREN5bXVlRlBzc3UyVEJ5bWM?oc=5"
+          },
+          {
+            "l1": "safety_trust",
+            "l2": "general",
+            "ref": "273",
+            "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+            "region": "global",
+            "source": "AI | The Verge",
+            "item_id": "18083",
+            "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only suppor",
+            "fact_used": "Google’s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+          }
+        ],
+        "audiences": [
+          "社交媒體創作者",
+          "數碼營銷團隊",
+          "網上商店經營者",
+          "媒體及內容編輯"
+        ],
+        "action_guide": "檢查現有 AI 生成及經 AI 修改的圖片、影片和宣傳素材，按平台要求加上 AI 標籤或披露說明；商家應確保所有排隊、銷售及產品效果宣傳均有真實依據；媒體及內容團隊可測試 SynthID Detector 和 C2PA 內容憑證識別，將來源驗證納入發佈前審核程序。",
+        "audience_focus": "使用 AI 生成內容及透過社交平台營運的創作者與企業",
+        "regions_supported": [
+          "hongkong",
+          "china",
           "global"
         ]
       }
@@ -932,7 +1023,7 @@
     "regional_differences": [
       {
         "l1": "safety_trust",
-        "topic": "AI 資安風險的主要來源及企業應對重心",
+        "topic": "AI 安全風險的主要表現及應對方式",
         "evidence": [
           {
             "l1": "safety_trust",
@@ -977,20 +1068,6 @@
             "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43cFBQMVhoWnlOakw2aGZ0VWVkUkFyaG0wVVFXRHRaaUJOem9CYTc2Zmp1NV9XYzdCVS1JUGRudW1RanJUaGhBN0lLekZvbVI0bXFQUDNvWjJXcnI5djhmZFVWTUVsM3BHV2Fr?oc=5 | https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zZUZmVmtMLUc4c2R2LUNSVThYdHQ2NHV3bW5ZRkhVOTBSQ0Q1VlMzdk92VnZ2eE93S0E0elVidXVaNjh4Q2FVZndTbzU?oc=5"
           },
           {
-            "l1": "tech_background",
-            "l2": "tools_access",
-            "ref": "46",
-            "title": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
-            "region": "china",
-            "source": "AI新闻资讯",
-            "item_id": "17483",
-            "summary": "安全机构 AIR Security 近日披露，名为 TrojanPony 的恶意活动正在网络上蔓延。攻击者通过伪装成适用于 Claude Code 的 AI 智能体技能和插件，在 Windows 10 和 Windows 11 电脑上窃取密码等敏感信息。 该活动最早可追溯至 2026 年 7 月，攻击者仿冒 ponytail、agents-council 和 andrej-karpathy-skills 等热门技能，打着“增强版”等旗号诱导下载。由于恶意版本保留了原有功能，用户很难在 第一 时间察觉异常。 隐蔽的攻击链与木马部署 攻击者借助带有数字签名的合法更新程序，通过 DLL 侧加载机制悄",
-            "fact_used": "新型木马 TrojanPony 盯上 AI Skills ，超 480 个开源仓库沦陷",
-            "item_date": "2026-12-02",
-            "raw_found": true,
-            "source_url": "https://www.aibase.com/zh/news/32662"
-          },
-          {
             "l1": "safety_trust",
             "l2": "general",
             "ref": "4",
@@ -1017,6 +1094,20 @@
             "item_date": "2026-12-02",
             "raw_found": true,
             "source_url": "https://www.ithome.com.tw/news/180969"
+          },
+          {
+            "l1": "safety_trust",
+            "l2": "must_read",
+            "ref": "69",
+            "title": "微軟急修 IIS 重大漏洞 數千伺服器遭駭客以 AI 擴大攻擊 - 蕃新聞",
+            "region": "tw",
+            "source": "蕃新聞",
+            "item_id": "18025",
+            "summary": "微軟急修 IIS 重大漏洞 數千伺服器遭駭客以 AI 擴大攻擊",
+            "fact_used": "微軟急修 IIS 重大漏洞 數千伺服器遭駭客以 AI 擴大攻擊",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pbnA2aEliNU1pU2w1SFZsNmExM2pVcVJELXVkUnhweklZVk1PQk1PaGQ0OU43VnhCY0dQazNVNEFGOFpvVnFYM21UYU0xQjBobHc?oc=5"
           },
           {
             "l1": "safety_trust",
@@ -1048,14 +1139,326 @@
           }
         ],
         "audiences": [
-          "香港中小企 IT 管理員",
-          "中國企業合規負責人",
-          "台灣軟件開發者",
-          "跨國企業資安主管"
+          "中小企管理層",
+          "企業 IT 主管",
+          "合規負責人",
+          "開發團隊"
         ],
-        "difference": "四區雖然同樣面對 AI 帶來的資安風險，但 Picture 所呈現的具體問題並不相同。香港較突出政府提供資安支援及資料外洩通報機制，企業可以透過公共資源加強防護；中國較集中 AI 訓練數據合規及惡意 AI 插件的供應鏈風險，企業需要處理資料治理與插件來源；台灣的訊號較集中開發環境及憑證安全，包括 Docker 沙箱漏洞、AI 代理攻擊及開源模型帳號遭劫持；全球則較突出 AI 生成程式碼漏洞、攻擊自動化及企業安全掃描工具的升級。這反映各地雖然面對相同的大方向，實際需要優先處理的資安環節有所不同。",
-        "audience_focus": "需要按所在地區的 AI 資安威脅類型，制定不同防護及合規策略的企業管理者",
-        "hongkong_reader_meaning": "香港企業不應只參考海外 AI 資安新聞便直接採用同一套防護措施。首先應利用本地免費 AI 資安掃描及現有通報資源，建立基本防線；若涉及 AI 開發、開源插件或跨境模型部署，則需要額外參考台灣及全球出現的開發環境和供應鏈風險，同時借鑑中國 Picture 所反映的訓練數據治理問題。企業應按自身實際使用的 AI 工具及資料流向制定分層防護。"
+        "difference": "香港的訊號較集中於政府提供免費 AI 資安掃描，以及推動更快的資料外洩通報機制，重點是降低中小企防護成本及改善事故通報。中國的訊號集中於 AI 訓練資料合規，逾六成受檢企業被指出存在合規問題，反映資料來源及標註治理已成為企業監管風險。台灣則出現較具體的技術攻擊案例，包括 Docker 沙箱漏洞、信用卡資料竊取、Hugging Face 模型帳號劫持及 IIS 漏洞攻擊。全球訊號進一步指向 AI 代理自動搜尋漏洞及協助攻擊者提高攻擊效率，同時 GitHub 推出分層 AI 安全掃描應對生成程式碼漏洞。",
+        "audience_focus": "需要制定 AI 資安及資料治理策略的香港企業決策者",
+        "hongkong_reader_meaning": "香港企業目前可利用政府提供的免費掃描服務降低初步防護成本，但不能因此只處理一般網絡漏洞。中國的資料合規問題提醒企業檢查 AI 訓練及輸入資料來源；台灣的案例則顯示開發環境、模型帳號及伺服器均可能成為攻擊入口。香港企業應將資安檢查擴展至 AI 插件、模型供應鏈、資料治理及自動化程式碼，並建立持續修補及事故通報制度。"
+      },
+      {
+        "l1": "regulation_public",
+        "topic": "AI 生成內容的監管及平台責任",
+        "evidence": [
+          {
+            "l1": "regulation_public",
+            "l2": "broad_context",
+            "ref": "83",
+            "title": "Instagram 收緊 AI 內容標籤規則 未標明逼真 AI 相片將失推薦資格 - unwire",
+            "region": "hongkong",
+            "source": "unwire",
+            "item_id": "17804",
+            "summary": "Instagram 收緊 AI 內容標籤規則 未標明逼真 AI 相片將失推薦資格",
+            "fact_used": "Instagram 收緊 AI 內容標籤規則 未標明逼真 AI 相片將失推薦資格",
+            "item_date": "2026-12-05",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHptc01qSFBzaDEzUW1FR0FTUmlFeHFOcjQ1ZjFmTUZTXzlkSE1LQ1lfNXh3U0lZaGx4aGNXVkl1QjNubGpveVB5OWgxTUdrNlhQNDRRMDZMWXpEaEtpaUFqR2dpY1R4S2ZNM0x1Q0NseUhJZzQ1NkdhNEN1U3pZN0FQWWlSZ1h1Y1BRN2xubmhoeWc4TndOSnJDSURPUHI1bjE4RXEtQzE5cG8yTGo4?oc=5"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "tools_access",
+            "ref": "16",
+            "title": "Instagram收紧逼真AI内容标识规则，未披露内容将被限制推荐",
+            "region": "china",
+            "source": "AI新闻资讯",
+            "item_id": "17452",
+            "summary": "12月2日，Meta旗下社交平台Instagram宣布更新AI生成内容管理规则，针对易与真实影像混淆的逼真AI内容收紧披露要求，并对未合规标注的内容实施分发限制。 随着生成式AI视觉技术的快速迭代，合成影像与真实摄影的边界日益模糊。根据新规，凡是可能被误认为真实拍摄的AI生成内容均须添加AI披露标签，而卡通、数字艺术等明显风格化作品，以及仅经过轻微AI修饰的内容则不受此限。 Instagram强调，主动添加的AI标签仅作信息提示，不会影响内容正常分发;但未按要求标注的逼真AI内容将被剥夺向新受众推荐的资格，反复违规的账号更将被移出平台推荐池。创作者在内容受限时会收到通知，可通过补加标签或申请误",
+            "fact_used": "Instagram 收緊逼真 AI 内容标识规则，未披露内容将被限制推荐",
+            "item_date": "2026-12-03",
+            "raw_found": true,
+            "source_url": "https://www.aibase.com/zh/news/32672"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "tools_access",
+            "ref": "100",
+            "title": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象 - IT之家",
+            "region": "china",
+            "source": "IT之家",
+            "item_id": "17829",
+            "summary": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+            "fact_used": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+            "item_date": "2026-12-05",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiRlF6ek1sMmNKTHh0NGd6QzlfRDRxaDdrNWp1eTFST1l0bWRWOFNrdDFDZHlQQ21oX1RCREN5bXVlRlBzc3UyVEJ5bWM?oc=5"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "tools_access",
+            "ref": "106",
+            "title": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成 - IT之家",
+            "region": "china",
+            "source": "IT之家",
+            "item_id": "17835",
+            "summary": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
+            "fact_used": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
+            "item_date": "2026-12-05",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83X0xPekg5akZGaVBfMzBfeHIxVUZzS1lCS0VuckNCSDRxd3R0cS1NRkFEcXo3RDNLcDVld2pTYnRyNEpKSVBwbDNMTnc?oc=5"
+          },
+          {
+            "l1": "safety_trust",
+            "l2": "general",
+            "ref": "273",
+            "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+            "region": "global",
+            "source": "AI | The Verge",
+            "item_id": "18083",
+            "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only suppor",
+            "fact_used": "Google’s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+          }
+        ],
+        "audiences": [
+          "社交媒體創作者",
+          "電商經營者",
+          "數碼營銷公司",
+          "平台開發者"
+        ],
+        "difference": "香港與中國均出現 Instagram 對逼真 AI 影像加強標籤要求的訊號，直接影響內容推薦及曝光。中國的監管訊號進一步延伸至抖音商業宣傳，明確禁止以 AI 製造虛假的門店排隊及搶購場面，並涉及 YouTube AI 音樂收入分成規則。全球則出現 Google SynthID Detector 擴大內容憑證識別能力，重點由平台規則延伸至 AI 生成或修改內容的技術驗證。台灣 Picture 沒有足夠的同主題證據，因此不作延伸比較。",
+        "audience_focus": "需要遵守 AI 內容規則及跨境平台政策的內容營運者",
+        "hongkong_reader_meaning": "香港創作者及商家需要同時留意跨境平台的內容披露規則，不能只按照香港本地要求處理 AI 素材。經營 Instagram、抖音或 YouTube 相關內容時，應分別檢查標籤、宣傳真實性及收入分成條款；媒體和企業亦可開始建立內容來源驗證流程，減少因 AI 素材引起的曝光損失及公信力問題。"
+      },
+      {
+        "l1": "tools_access",
+        "topic": "AI 工具取得方式及企業部署門檻",
+        "evidence": [
+          {
+            "l1": "tools_access",
+            "l2": "tools_access",
+            "ref": "45",
+            "title": "不再捆绑 Office，微软推出独立版 Copilot 加速渗透跨平台企业 AI 市场",
+            "region": "china",
+            "source": "AI新闻资讯",
+            "item_id": "17482",
+            "summary": "12月2日消息，微软发布官方博文宣布，自12月1日起正式向企业客户开放 Copilot 独立订阅购买，企业无需再预先持有或同步购买 Microsoft365许可证，即可按需引入该 AI 办公助手。此举旨在进一步降低企业级 AI 工具的部署门槛，并采用按用户、按月或按年订阅的灵活计费模式，具体定价由授权合作伙伴或企业销售渠道根据实际需求提供。 在核心能力与生态兼容性上，独立版 Copilot 完整保留了多模型驱动与核心办公组件支持，集成了 OpenAI、Anthropic 等机构的大模型，并可直接在界面内调用 Word、Excel 和 PowerPoint 功能，同时涵盖聊天、Copilot C",
+            "fact_used": "微軟推出獨立版 Copilot，企業可按需訂閱，無需預先持有或同步購買 Microsoft365 授權",
+            "item_date": "2026-12-02",
+            "raw_found": true,
+            "source_url": "https://www.aibase.com/zh/news/32663"
+          },
+          {
+            "l1": "tools_access",
+            "l2": "tools_access",
+            "ref": "126",
+            "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
+            "region": "china",
+            "source": "AI新闻资讯",
+            "item_id": "17964",
+            "summary": "Kimi 官方宣布 Kimi Work 正式接入超 30 款办公插件，涵盖飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、夸克网盘及 Notion 等主流工具。用户连接并授权插件后，即可让 Kimi 在授权范围内协助处理跨软件办公任务。 插件安装与对话调用更便捷 用户可在 Kimi 侧边栏的“插件”中找到“效率与办公”分类，安装工具并完成账号授权后，直接在对话中下达任务指令。此外，用户也能在聊天中直接提出需求，若涉及尚未安装的插件，按系统提示完成安装与授权即可使用。 本次更新还上线了“技能录制”功能，目前仅支持 macOS 版 Kimi Work 桌面端。针对难以用简短语言说清且需反",
+            "fact_used": "Kimi Work 正式接入超 30 款辦公插件，涵蓋飛書、釘釘、企業微信等主流工具，授權後可協助跨軟件辦公任務",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://www.aibase.com/zh/news/32851"
+          },
+          {
+            "l1": "tools_access",
+            "l2": "tools_access",
+            "ref": "148",
+            "title": "一句话就能做自动化？Chrome 浏览器 Gemini 迎来三大 AI 技能升级",
+            "region": "china",
+            "source": "AI新闻资讯",
+            "item_id": "17985",
+            "summary": "谷歌近日宣布为桌面版 Chrome 浏览器中的 Gemini 推出三项 AI skill 更新，并已逐步推送。用户现在只需用日常语言描述需求，就能让 Gemini 自动生成可重复使用的指令集，轻松搞定比价、查资料等高频网页任务。 技能创建与管理更省心 过去创建 AI skill 需要手动编写，如今通过对话式创建，只需在 Chrome 的 Gemini 中说明想法，系统就会自动生成并追问细节以确保符合预期。用户还能在技能库修改现有技能，或通过通用的 SKILL.md 格式导入导出，且保存前会经过 VirusTotal 扫描排查安全风险。 此外，新增的参考文件功能允许用户直接附加写作样本、团队清单",
+            "fact_used": "Chrome 浏览器 Gemini 迎来三大 AI 技能升级，用户只需用日常语言描述需求，即可自动生成可重复使用的指令集，轻松搞定比价、查资料等高频网页任务",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://www.aibase.com/zh/news/32834"
+          },
+          {
+            "l1": "tools_access",
+            "l2": "general",
+            "ref": "148",
+            "title": "AWS is making Anthropic Claude available on-premises for the first time",
+            "region": "global",
+            "source": "AI News & Artificial Intelligence | TechCrunch",
+            "item_id": "17705",
+            "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+            "fact_used": "AWS is making Anthropic Claude available on-premises for the first time",
+            "item_date": "2026-12-02",
+            "raw_found": true,
+            "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+          }
+        ],
+        "audiences": [
+          "中小企管理層",
+          "IT 採購負責人",
+          "創業團隊",
+          "企業自動化開發者"
+        ],
+        "difference": "中國 Picture 的工具訊號集中於辦公應用及自動化整合，包括 Microsoft Copilot 獨立訂閱、Kimi Work 接入超過 30 款辦公插件，以及 Chrome Gemini 以自然語言建立可重複使用的網頁任務指令。全球 Picture 則出現 AWS 提供 Claude 私有部署的方向，讓企業可在自家伺服器運行模型，重點是資料控制及部署環境。香港 Picture 沒有相同類型的工具接入或私有部署證據；台灣亦沒有足夠對應項目。",
+        "audience_focus": "需要控制 AI 辦公工具成本及部署方式的中小企",
+        "hongkong_reader_meaning": "香港中小企選擇 AI 工具時，不應只比較模型能力或訂閱價格，還要分清楚自己需要的是低成本辦公自動化，還是對內部資料及部署環境有較高控制要求。中國的辦公插件模式適合評估跨軟件工作流程的效率，但必須先檢查授權範圍；全球的私有部署模式則值得有資料治理要求的企業研究其技術成本及維護責任。"
+      },
+      {
+        "l1": "price_free",
+        "topic": "AI 發展帶來的成本變化",
+        "evidence": [
+          {
+            "l1": "price_free",
+            "l2": "work_sme",
+            "ref": "113",
+            "title": "香港技能提升局明年4月推免費AI課程 18個月計劃｜AI 新聞 - Techritual",
+            "region": "hongkong",
+            "source": "Techritual",
+            "item_id": "17924",
+            "summary": "香港技能提升局明年4月推免費AI課程 18個月計劃｜AI 新聞",
+            "fact_used": "香港技能提升局明年4月推免費AI課程 18個月計劃",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Xd08tOEZPNzhXNmp3TFVvWUJaN0JmczRhbHhfVjBhYjRQQlFkWHFrVWUwNEM5QkhYWTV4ZGhyTDR1bG5NOHpLdzhCX0NwM0xkNTh1OEZCbnVjY0NX?oc=5"
+          },
+          {
+            "l1": "price_free",
+            "l2": "general",
+            "ref": "91",
+            "title": "供應吃緊  SSD 價格連 7 季上漲、續創歷史新高",
+            "region": "tw",
+            "source": "TechNews 科技新報",
+            "item_id": "18047",
+            "summary": "AI 需求排擠供應，導致使用於 PC 等用途的通用型固態硬碟（SSD）供應持續吃緊，帶動 SSD 價格連七季上 […]",
+            "fact_used": "AI 需求排擠供應，導致使用於 PC 等用途的通用型固態硬碟（SSD）供應持續吃緊，帶動 SSD 價格連七季上漲、續創歷史新高",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://technews.tw/2026/12/11/ssd-prices-rise-for-seven-consecutive-quarters/"
+          },
+          {
+            "l1": "price_free",
+            "l2": "tools_access",
+            "ref": "18",
+            "title": "API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center - OpenAI Help Center",
+            "region": "global",
+            "source": "OpenAI Help Center",
+            "item_id": "17576",
+            "summary": "API credits benefit for eligible ChatGPT subscriptions |",
+            "fact_used": "API credits benefit for eligible ChatGPT subscriptions",
+            "item_date": "2026-12-03",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWVvSWd3Zkx2eUUxdTFBdHFOSTF2U2x6U3pqNXYyelVLUHVxSF9EY0Vlbkoxc2xkSjFYR0Nla1RlWDdhNWFTS29jcTl5RFFUc3hOdkFFaVpFbGE2bi00Tzh2VUVJcDRNd0lHTlhBUEdaNlBNUTVXU005bVBVaUs2TXBxX0pfQVdyd2duYy1fR0NWZkpHUnI3Q3dLNmt6YXN3?oc=5"
+          },
+          {
+            "l1": "tools_access",
+            "l2": "tools",
+            "ref": "111",
+            "title": "小团队调用大模型API省钱攻略：这5个渠道别错过 - CSDN",
+            "region": "china",
+            "source": "CSDN",
+            "item_id": "17950",
+            "summary": "",
+            "fact_used": "小团队调用大模型API省钱攻略：这5个渠道别错过",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qdldTdXppdWpaTzZJQnNUY1FHRFJZWWdlV2RlY0ZBUTRNTWtfaHRUd2c1U0pVZllIY21vQnk3NnExbWtqN29STzl6cWJwZFlIMHJ4aG5STjNlTE1Ed2c?oc=5"
+          }
+        ],
+        "audiences": [
+          "企業 IT 採購人員",
+          "AI 開發團隊",
+          "中小企財務主管",
+          "電腦設備採購者"
+        ],
+        "difference": "香港的 Picture 著重政府提供免費 AI 技能提升課程，透過公共培訓資源降低個人及企業的學習成本。台灣則出現 AI 需求排擠一般 SSD 供應、價格連續七季上升的訊號，反映 AI 基建需求可能推高一般企業設備採購成本。全球方面，OpenAI 推出符合條件的 ChatGPT 訂閱用戶 API 點數優惠，屬於降低 AI 使用成本的服務優惠。中國 Picture 則有小團隊降低大模型 API 開支的渠道建議，但未有足夠資料證明其與香港的免費培訓或台灣硬件價格形成同一政策方向。",
+        "audience_focus": "需要預算規劃及採購 AI 硬件的中小企與技術團隊",
+        "hongkong_reader_meaning": "香港企業需要分開處理 AI 軟件、培訓及硬件三種成本。政府免費課程可以降低員工培訓支出，但不代表 AI 部署的整體成本下降；台灣 SSD 價格訊號提醒企業應重新檢查儲存設備升級預算；全球 API 點數優惠則應先核對訂閱資格及使用條件，不能直接當作所有用戶均可獲得的折扣。"
+      },
+      {
+        "l1": "real_use",
+        "topic": "AI 自主化應用的實際效益與治理風險",
+        "evidence": [
+          {
+            "l1": "real_use",
+            "l2": "gov",
+            "ref": "4",
+            "title": "香港撥3億元設社福AI實驗室 主動致電關懷長者｜資安新聞 - Techritual",
+            "region": "hongkong",
+            "source": "Techritual",
+            "item_id": "17937",
+            "summary": "",
+            "fact_used": "香港撥3億元設社福AI實驗室 主動致電關懷長者",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yQ2lKVXRIMHJtY2RUVV9ZdEtpOWZpT2RCZnVvV1V6WjBDb2RQVlF3X2dUME44OTVJS3c0TFZuS09sZ1dhUWlMWFJ4RkxjVDZiMmMxWGowWVNoTU1nZWJ0VmJNVXY?oc=5"
+          },
+          {
+            "l1": "real_use",
+            "l2": "tools_access",
+            "ref": "7",
+            "title": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+            "region": "china",
+            "source": "AI新闻资讯",
+            "item_id": "17444",
+            "summary": "豆包工作正式推出“AI 同事”，将此前发布的团队智能体“豆包工作伙伴”全面升级并更名。该功能现已向所有企业客户开放，企业管理员只需在管理后台开启创建权限即可接入使用。 “AI 同事”最早可追溯至9月15日推出的豆包工作伙伴，曾是国内首个拥有独立员工身份的团队智能体。此次升级标志着字节跳动在企业级智能体协作上的进一步落地。 审批入组与主动推进任务 “AI 同事”需要经过企业审批才能正式加入组织，并支持按需配置相应权限。在团队协作中，它能够理解工作上下文，并主动推进任务执行。 完成相关工作后，“AI 同事”还能将处理结果带回团队，融入日常协作流程。这一机制让智能体从被动问答逐步转向持续跟进团队事务",
+            "fact_used": "豆包工作推出“AI 同事”，正式面向所有企业客户开放",
+            "item_date": "2026-12-03",
+            "raw_found": true,
+            "source_url": "https://www.aibase.com/zh/news/32682"
+          },
+          {
+            "l1": "tools_access",
+            "l2": "tools_access",
+            "ref": "126",
+            "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
+            "region": "china",
+            "source": "AI新闻资讯",
+            "item_id": "17964",
+            "summary": "Kimi 官方宣布 Kimi Work 正式接入超 30 款办公插件，涵盖飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、夸克网盘及 Notion 等主流工具。用户连接并授权插件后，即可让 Kimi 在授权范围内协助处理跨软件办公任务。 插件安装与对话调用更便捷 用户可在 Kimi 侧边栏的“插件”中找到“效率与办公”分类，安装工具并完成账号授权后，直接在对话中下达任务指令。此外，用户也能在聊天中直接提出需求，若涉及尚未安装的插件，按系统提示完成安装与授权即可使用。 本次更新还上线了“技能录制”功能，目前仅支持 macOS 版 Kimi Work 桌面端。针对难以用简短语言说清且需反",
+            "fact_used": "Kimi Work 正式接入超 30 款辦公插件，涵蓋飛書、釘釘、企業微信等主流工具，授權後可協助跨軟件辦公任務",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://www.aibase.com/zh/news/32851"
+          },
+          {
+            "l1": "real_use",
+            "l2": "tech_background",
+            "ref": "66",
+            "title": "Muse、Claude Duet⋯AI助理愈來愈多，為何我反而更忙了？ - 數位時代",
+            "region": "tw",
+            "source": "數位時代",
+            "item_id": "18059",
+            "summary": "Muse、Claude Duet⋯AI助理愈來愈多，為何我反而更忙了？",
+            "fact_used": "AI助理愈來愈多，為何我反而更忙了？",
+            "item_date": "2026-12-11",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1ZjJuQlgyZnhtaWNyQ3ZPMEFPRHRXa3Q1QmtnMmh3c3VxMFRGQ19rMmt4U3lIcWFjYWRvZFRTNlVuYjZnVms2MkFZVzQzdklvbzU0R0stX0JpbHp5dzJDMlYwcXZmNEQ1UVFCQ0I2akhrSjJz?oc=5"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "general",
+            "ref": "182",
+            "title": "Finma Flags Autonomous AI as New Risk to Swiss Finance - Bloomberg.com",
+            "region": "global",
+            "source": "Bloomberg.com",
+            "item_id": "17740",
+            "summary": "Finma Flags Autonomous AI as New Risk to Swiss Finance",
+            "fact_used": "FINMA Flags Autonomous AI as New Risk to Swiss Finance",
+            "item_date": "2026-12-02",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNczcxVHd0SXpyQVltTmhqNlRzU3N4eGNJVXFyR1VGaTY2bG1JZzdmRGNkcVp1RDNIY2hrX3RlWW5kR096dXMzbmFFeGFZMldGcTZjR1BhakYxT290MUpmdV9ib2Y5b2lvMFdibUtpanpOZWFmT3NPcVdQSk1OWllUME5sM1dUeXdyMWMyemt2ZzlINVVRdGN4b3F3NVdDUWZMZVdtcEF5eHA?oc=5"
+          }
+        ],
+        "audiences": [
+          "中小企管理層",
+          "辦公室主管",
+          "金融合規團隊",
+          "AI 工作流程設計者"
+        ],
+        "difference": "中國 Picture 著重企業開始把 AI 同事及跨軟件代理功能正式投入工作流程，例如豆包工作向企業客戶開放 AI 同事功能，以及 Kimi Work 接入多款辦公插件。台灣則從使用者角度提出另一面：AI 助理工具增加，實際工作反而可能更忙，顯示自動化功能不一定直接帶來時間節省。全球 Picture 的自主 AI 代理訊號集中於金融風險管理及企業治理，例如 FINMA 將自主 AI 代理列為金融新風險。香港 Picture 則有社福 AI 實驗室主動致電關懷長者的公共服務應用，應用場景與企業自動化不同。",
+        "audience_focus": "正在把 AI 助理及自主代理導入日常營運的企業管理者",
+        "hongkong_reader_meaning": "香港企業不應單純以 AI 代理數量或自動化任務數目衡量導入成效。中國的企業應用案例可作為工作流程試點參考；台灣的使用者經驗提醒企業必須量度實際節省時間，而不是增加監察及修正工作；全球金融監管訊號則說明自主代理需要明確權限、人工監督及責任分工。香港的公共服務應用亦應注意長者個人資料及服務適用性。"
       }
     ]
   }
