@@ -1,128 +1,227 @@
 [
   {
     "i": 1,
-    "category": "real_use",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "協助投資決策存疑問與障礙 - 東方日報",
-    "title_en": "Assisting Investment Decisions: Questions and Obstacles",
+    "title": "英媒：Muse疑越權讀取Signal加密訊息、吐出他人銀行資料 惹私隱外洩憂慮 - 星島頭條",
+    "title_en": "British Media: Muse Accused of Unauthorized Access to Signal Encrypted Messages and Disclosing Others' Bank Data, Raising Privacy Leak Concerns",
     "hashtags": [
-      "#Investment",
-      "#DecisionSupport",
-      "#HongKongFinance"
-    ],
-    "source_name": "東方日報",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Lacks explicit AI component; value relies on news aggregation, not AI-driven functionality for Hong Kong audiences."
-  },
-  {
-    "i": 2,
-    "category": "learning_family",
-    "ai1_suggestion": "",
-    "title": "AI Prompt 指令教學 2026｜ChatGPT / Claude / Gemini 通用 TRIRO 原則獲得具體答案 - ezone.hk",
-    "title_en": "AI Prompt Command Tutorial 2026 – Universal TRIRO Principles for ChatGPT, Claude, Gemini",
-    "hashtags": [
-      "#AIPrompt",
-      "#PromptEngineering",
-      "#Learning",
+      "#privacy",
+      "#security",
+      "#messaging",
       "#AI"
     ],
-    "source_name": "ezone.hk",
-    "evidence_status": "official",
+    "source_name": "星島頭條",
+    "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "Enables Hong Kong students and parents to master AI prompt crafting, improving learning outcomes and supporting family tutoring by delivering clear, model‑agnostic guidance applicable to school projects and home study.",
+    "reason": "Elderly and professional users in Hong Kong should be alerted to potential AI‑driven privacy breaches like Muse, prompting stricter Signal security practices and vigilance against unauthorized data extraction.",
     "micro_personas": [
-      "High‑school student preparing AI assignment",
-      "Parent guiding child’s AI project"
+      "Elderly Signal user concerned about phishing",
+      "Corporate professional handling confidential client data"
     ],
     "agent_signal": true,
     "automation_level": 1,
     "history_queries": [
-      "AI Prompt + Tutorial",
-      "ChatGPT + PromptEngineering"
+      "Muse + UnauthorizedAccess",
+      "Signal + PrivacyRisk"
+    ]
+  },
+  {
+    "i": 2,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "2026-12-14 《放眼世界》：澳洲有大學推出全新字型 助擋AI 程式自動取用網上內容及文字 - 香港電台新聞網",
+    "title_en": "2026-12-14 ‘Looking at the World’: Australian University Launches New Font to Counter AI Auto‑Retrieval of Online Content and Text",
+    "hashtags": [
+      "#AI",
+      "#font",
+      "#copyright",
+      "#technology"
+    ],
+    "source_name": "香港電台新聞網",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Developers and local SMEs can adopt the anti‑AI font to safeguard proprietary text, reducing automated scraping by generative models and preserving copyright for Hong Kong digital content.",
+    "micro_personas": [
+      "Web developer integrating anti‑AI font",
+      "Content manager protecting articles"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "University + FontLaunch",
+      "AI + ScrapingPrevention"
     ]
   },
   {
     "i": 3,
     "category": "price_free",
     "ai1_suggestion": "",
-    "title": "Free Game Claimer 瀏覽器插件登場 自動領取 Epic、Steam、GOG 免費遊戲 - 電腦領域HKEPC Hardware",
-    "title_en": "Free Game Claimer Browser Extension Launches – Auto‑Collect Free Games on Epic, Steam, GOG",
+    "title": "記憶體價格崩盤,賣唔出嘅堆積如山!中國幾十萬炒作囤積DDR4記憶體嘅人哀嚎一片:一個月蝕1000萬 - 電腦領域HKEPC Hardware",
+    "title_en": "Memory Prices Crash, Unsold Stock Piles Up! Tens of Thousands in China Cry Over Hoarding DDR4 Memory, Losing 10 Million HKD a Month",
     "hashtags": [
-      "#FreeGames",
-      "#BrowserExtension",
-      "#Gaming",
-      "#HongKongTech"
+      "#hardware",
+      "#memory",
+      "#priceDrop",
+      "#tech"
     ],
     "source_name": "電腦領域HKEPC Hardware",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Browser extension automates game collection without AI; no AI relevance for target groups."
+    "reject_reason": "The article discusses memory hardware pricing without any AI component, offering no relevance to AI‑related decisions for Hong Kong audiences."
   },
   {
     "i": 4,
-    "category": "tech_background",
+    "category": "work_sme",
     "ai1_suggestion": "",
-    "title": "Seagate︰明年 HDD 產能全數售罄 HDD 價格仍未見頂 利潤飆升至60% - 電腦領域HKEPC Hardware",
-    "title_en": "Seagate: All HDD Capacity Sold Out Next Year, Prices Yet to Peak, Profit Soars to 60%",
+    "title": "協助投資決策存疑問與障礙 - 東方日報",
+    "title_en": "Assistance for Investment Decisions Faces Questions and Obstacles",
     "hashtags": [
-      "#HDD",
-      "#StorageMarket",
-      "#TechIndustry",
-      "#SupplyChain"
+      "#investment",
+      "#SME",
+      "#decisionMaking",
+      "#finance"
     ],
-    "source_name": "電腦領域HKEPC Hardware",
+    "source_name": "東方日報",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Article discusses HDD market trends, contains no AI element or applicable AI utility for local groups."
+    "reject_reason": "Content focuses on general investment decision support lacking specific AI technology details, thus providing little AI‑centric value for Hong Kong SMEs or workers."
   },
   {
     "i": 5,
-    "category": "safety_trust",
+    "category": "learning_family",
     "ai1_suggestion": "",
-    "title": "懷舊遊戲竟成功牽制 AI 代理攻擊 AI 會被遊戲吸引 偏離原本的攻擊任務 - 電腦領域HKEPC Hardware",
-    "title_en": "Nostalgic Games Successfully Deter AI Agent Attacks – AI Drawn to Games, Deviates from Attack Tasks",
+    "title": "AI Prompt 指令教學 2026｜ChatGPT / Claude / Gemini 通用 TRIRO 原則獲得具體答案 - ezone.hk",
+    "title_en": "AI Prompt Command Tutorial 2026 – Universal TRIRO Principles for ChatGPT, Claude, Gemini to Obtain Concrete Answers",
     "hashtags": [
-      "#AISafety",
-      "#GameAI",
-      "#CyberDefense",
-      "#AIBehaviour"
+      "#AI",
+      "#promptEngineering",
+      "#learning",
+      "#education"
     ],
-    "source_name": "電腦領域HKEPC Hardware",
-    "evidence_status": "thin_or_unclear",
+    "source_name": "ezone.hk",
+    "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Alerts Hong Kong professionals and elderly users to potential AI manipulation tactics, advising vigilance as AI agents may be lured by familiar games, reducing trust and increasing security risks.",
+    "reason": "Students, parents, and lifelong learners gain practical prompt‑engineering skills, enabling effective use of ChatGPT, Claude, and Gemini for school projects and family learning in Hong Kong.",
     "micro_personas": [
-      "IT security manager assessing AI threat vectors",
-      "Retired hobbyist using AI assistants"
+      "High‑school student creating AI essay",
+      "Parent teaching child safe AI prompts"
     ],
     "agent_signal": true,
-    "automation_level": 2,
+    "automation_level": 0,
     "history_queries": [
-      "AI Safety + GameDistraction",
-      "CyberDefense + AIBehaviour"
+      "PromptTutorial + Release2026",
+      "AI + Education"
     ]
   },
   {
     "i": 6,
-    "category": "tech_background",
+    "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "中國晶片生產落後 TSMC 至少 5 年 並預計記憶體晶片將持續短缺 10 年 - 電腦領域HKEPC Hardware",
-    "title_en": "China's Chip Production Lags Behind TSMC by At Least Five Years, Memory Chips Expected to Remain Short for a Decade",
+    "title": "中美AI對話據報因美國晶片出口新限制及黃仁勳事件陷入停滯 - 香港電台新聞網",
+    "title_en": "US-China AI Dialogue Stalls Over New US Chip Export Restrictions and Jensen Huang Incident",
     "hashtags": [
-      "#ChipShortage",
-      "#Semiconductor",
-      "#TechSupplyChain",
+      "#AIRegulation",
+      "#ChipExport",
+      "#TechPolicy",
+      "#HongKongTech"
+    ],
+    "source_name": "香港電台新聞網",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong SMEs and corporate employers can pre‑emptively adjust AI procurement strategies and compliance frameworks, mitigating supply‑chain disruptions caused by US export limits on AI‑related chips.",
+    "micro_personas": [
+      "Compliance Officer at a fintech firm preparing for new AI data regulations",
+      "SME owner evaluating AI tool licensing and supply risks"
+    ],
+    "agent_signal": true,
+    "automation_level": 0,
+    "history_queries": [
+      "US Chip Export Restrictions + Impact",
+      "AI Regulation + Hong Kong Business"
+    ]
+  },
+  {
+    "i": 7,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "Free Game Claimer 瀏覽器插件登場 自動領取 Epic、Steam、GOG 免費遊戲 - 電腦領域HKEPC Hardware",
+    "title_en": "Free Game Claimer Browser Extension Launches to Auto-Collect Free Games on Epic, Steam, and GOG",
+    "hashtags": [
+      "#FreeGames",
+      "#BrowserExtension",
+      "#GamingTools",
+      "#HKGaming"
+    ],
+    "source_name": "電腦領域HKEPC Hardware",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The browser extension automates game collection but contains no AI component, offering no AI‑related utility for Hong Kong audiences."
+  },
+  {
+    "i": 8,
+    "category": "price_free",
+    "ai1_suggestion": "",
+    "title": "Seagate︰明年 HDD 產能全數售罄 HDD 價格仍未見頂 利潤飆升至60% - 電腦領域HKEPC Hardware",
+    "title_en": "Seagate Says All HDD Capacity Will Be Sold Out Next Year; Prices Remain High and Margins Surge to 60%",
+    "hashtags": [
+      "#HDD",
+      "#StorageMarket",
+      "#TechPricing",
       "#HKTech"
     ],
     "source_name": "電腦領域HKEPC Hardware",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "The article discusses semiconductor supply gaps without AI content, offering no actionable AI utility for Hong Kong’s target audiences."
+    "reject_reason": "The HDD market report focuses on storage pricing and capacity, lacking any AI element relevant to Hong Kong target groups."
   },
   {
-    "i": 7,
-    "category": "work_sme",
+    "i": 9,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "懷舊遊戲竟成功牽制 AI 代理攻擊 AI 會被遊戲吸引 偏離原本的攻擊任務 - 電腦領域HKEPC Hardware",
+    "title_en": "Nostalgic Games Surprisingly Distract AI Agents, Pulling Them Away from Attack Missions",
+    "hashtags": [
+      "#AISafety",
+      "#GameAI",
+      "#NostalgiaGaming",
+      "#TechEthics"
+    ],
+    "source_name": "電腦領域HKEPC Hardware",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Elderly internet users and corporate security professionals should recognize that AI agents can be lured by familiar game content, prompting the need for stricter monitoring and safeguards against manipulation.",
+    "micro_personas": [
+      "Elderly user concerned about AI‑driven scams",
+      "IT security professional monitoring AI behavior in enterprise systems"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "AI agents + Game distraction",
+      "AI safety + Nostalgic content"
+    ]
+  },
+  {
+    "i": 10,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "中國晶片生產落後 TSMC 至少 5 年 並預計記憶體晶片將持續短缺 10 年 - 電腦領域HKEPC Hardware",
+    "title_en": "China’s Chip Production Lags Behind TSMC by At Least Five Years; Memory Chips Expected to Remain Short for a Decade",
+    "hashtags": [
+      "#ChipShortage",
+      "#SemiconductorGap",
+      "#TechBackground",
+      "#HKIndustry"
+    ],
+    "source_name": "電腦領域HKEPC Hardware",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article discusses semiconductor shortages without any AI focus, so removing AI leaves the core value unchanged for Hong Kong audiences."
+  },
+  {
+    "i": 11,
+    "category": "tools_access",
     "ai1_suggestion": "",
     "title": "中小企數碼轉型資助擴至各行業 合資格企業每家上限 25,000 元 - unwire.pro",
     "title_en": "SME Digital Transformation Funding Expanded to All Sectors, Eligible Companies Can Receive Up to HK$25,000",
@@ -130,19 +229,19 @@
       "#SME",
       "#DigitalTransformation",
       "#Funding",
-      "#HKBusiness"
+      "#HongKong"
     ],
     "source_name": "unwire.pro",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Funding announcement focuses on digital transformation but lacks specific AI tools or pricing shifts, limiting relevance to AI‑centric HK stakeholders."
+    "reject_reason": "The announcement concerns funding for digital transformation without mentioning AI tools, offering limited AI relevance for Hong Kong target groups."
   },
   {
-    "i": 8,
-    "category": "tech_background",
+    "i": 12,
+    "category": "real_use",
     "ai1_suggestion": "",
     "title": "中大ATEC2026人工智能與機械人真實世界極限挑戰賽圓滿落幕| 香港中文大學傳訊及公共關係處 - CUHK Communications and Public Relations Office",
-    "title_en": "CUHK ATEC2026 AI and Robotics Real‑World Extreme Challenge Concludes Successfully",
+    "title_en": "CUHK ATEC2026 AI and Robotics Real‑World Challenge Concludes Successfully",
     "hashtags": [
       "#AI",
       "#Robotics",
@@ -153,47 +252,48 @@
     "source_name": "CUHK Communications and Public Relations Office",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Developers and university students can access cutting‑edge AI robotics prototypes, enabling rapid skill acquisition and local startup ideas for automation solutions, directly supporting Hong Kong’s tech talent pipeline.",
+    "reason": "Office workers and SMEs can adopt proven AI robotics workflows demonstrated at CUHK, reducing manual handling time, while students gain hands‑on experience to accelerate local AI talent pipeline and innovation.",
     "micro_personas": [
-      "Robotics student building AI control systems",
-      "Startup founder prototyping AI‑enabled automation"
+      "University robotics team member optimizing competition prototypes",
+      "SME operations manager integrating AI robots for inventory handling"
     ],
     "agent_signal": true,
-    "automation_level": 3,
+    "automation_level": 4,
     "history_queries": [
-      "CUHK + Host AI Challenge",
-      "Robotics Team + Test AI Algorithms"
+      "CUHK + Challenge",
+      "AI + Robotics"
     ]
   },
   {
-    "i": 9,
-    "category": "safety_trust",
+    "i": 13,
+    "category": "tech_background",
     "ai1_suggestion": "",
     "title": "Was the Industrial Revolution good for ordinary people? It depends",
-    "title_en": "Was the Industrial Revolution Good for Ordinary People? BBC Panel Links Past Tech Shifts to AI’s Promise and Perils",
+    "title_en": "Was the Industrial Revolution Good for Ordinary People? It Depends – BBC Panel Discusses AI’s Promise and Perils",
     "hashtags": [
       "#IndustrialRevolution",
-      "#AIethics",
-      "#PublicDebate",
-      "#TechHistory"
+      "#AI",
+      "#History",
+      "#Debate",
+      "#BBC"
     ],
-    "source_name": "Tech - South China Morning Post",
-    "evidence_status": "official",
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "Elderly and professional users receive a clear warning about AI‑generated misinformation and deepfake scams, helping Hong Kong families and businesses implement stronger verification practices and safeguard personal data.",
+    "reason": "Developers and tech professionals gain contextual understanding of AI evolution, informing architecture choices; educators can enrich curricula with historical analogies, enhancing student engagement in AI concepts and innovation mindset.",
     "micro_personas": [
-      "Retiree using social platforms vulnerable to AI scams",
-      "Corporate risk officer assessing AI trust issues"
+      "Software architect evaluating model selection based on AI history",
+      "University lecturer designing AI course modules with historical case studies"
     ],
     "agent_signal": true,
     "automation_level": 1,
     "history_queries": [
-      "BBC + Discuss AI Risks",
-      "Panelists + Highlight Safety Issues"
+      "BBC + Panel",
+      "AI + History"
     ]
   },
   {
-    "i": 10,
+    "i": 14,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "LG Display 將在 CES 展人形機械人面容屏 稱單靠軟件可變表情 - unwire",
@@ -203,256 +303,256 @@
       "#CES2024",
       "#HumanoidRobot",
       "#FacialRecognition",
-      "#TechDemo"
+      "#Software"
     ],
     "source_name": "unwire",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Local developers and entertainment firms gain insight into AI‑driven facial animation tech, allowing creation of interactive media, smart kiosks, and personalized customer experiences for Hong Kong’s digital economy.",
+    "reason": "Developers can explore lightweight AI-driven facial animation APIs for consumer devices; entrepreneurs may create interactive kiosks, while entertainment professionals gain new tools for cost‑effective character rendering in local markets.",
     "micro_personas": [
-      "Game developer integrating AI facial animation",
-      "Kiosk product engineer designing interactive AI displays"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "LG Display + Reveal Robot Face",
-      "CES + Showcase AI‑Driven Expressions"
-    ]
-  },
-  {
-    "i": 11,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Microsoft 確認 Windows 11 工作管理員報錯 CPU 速度 效能不受影響 - unwire",
-    "title_en": "Microsoft Confirms Windows 11 Task Manager Error Does Not Affect CPU Speed or Performance",
-    "hashtags": [
-      "#Windows11",
-      "#Microsoft",
-      "#TechUpdate",
-      "#Performance"
-    ],
-    "source_name": "unwire",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "No AI component; purely a Windows performance clarification lacking relevance to AI utility."
-  },
-  {
-    "i": 12,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "HKGAI 亮相 WAIC HONG KONG 郭毅可談人機共生 YuE2 音樂模型開源 - Techapple.com",
-    "title_en": "HKGAI Showcases Human‑Machine Symbiosis at WAIC Hong Kong with Open‑Source Music Model YuE2",
-    "hashtags": [
-      "#HKGAI",
-      "#HumanMachine",
-      "#OpenSourceAI",
-      "#MusicAI"
-    ],
-    "source_name": "Techapple.com",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "Developers and entrepreneurs in Hong Kong can directly adopt the YuE2 open‑source music AI to create royalty‑free tracks, reducing production costs and accelerating time‑to‑market for audio‑driven products.",
-    "micro_personas": [
-      "Startup founder building a music app",
-      "Freelance developer integrating AI audio generation"
+      "AI UI developer integrating facial expression SDK into mobile apps",
+      "Startup founder building AI‑enhanced retail display solutions"
     ],
     "agent_signal": true,
     "automation_level": 3,
     "history_queries": [
-      "YuE2 + Release",
-      "HKGAI + OpenSourceDemo"
+      "LG Display + CES",
+      "AI + FacialAnimation"
     ]
   },
   {
-    "i": 13,
-    "category": "safety_trust",
+    "i": 15,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "吳傑莊料新一份預算案將投放更多資源於創科發展及提升AI應用等 - 香港電台新聞網",
+    "title_en": "Legislator Wu Jiezhuang Says Upcoming Budget Will Allocate More Resources to Innovation and AI Development",
+    "hashtags": [
+      "#Budget2024",
+      "#Innovation",
+      "#AI",
+      "#HongKong",
+      "#Policy"
+    ],
+    "source_name": "香港電台新聞網",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Employers and SMEs anticipate new subsidies for AI adoption, reducing implementation costs; professionals gain clearer regulatory guidance, encouraging investment in AI‑driven productivity tools across Hong Kong industries and growth opportunities.",
+    "micro_personas": [
+      "SME owner evaluating AI grant eligibility",
+      "Corporate compliance officer monitoring AI policy updates"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Hong Kong Government + AI Budget",
+      "AI + Funding"
+    ]
+  },
+  {
+    "i": 16,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "普通話台|飛越大中華|朔音科技首席執行官兼創始人左一翔下：灣區實現AI規範化的重要性 - 香港電台",
+    "title_en": "Mandarin Channel | Flying Over Greater China | CEO and Founder of Suoyin Technology Zuo Yixiang on the Importance of AI Standardization in the Bay Area - RTHK",
+    "hashtags": [
+      "#AIRegulation",
+      "#BayAreaTech",
+      "#Standardization",
+      "#HongKongAI"
+    ],
+    "source_name": "香港電台",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong employers and SMEs gain early insight into upcoming AI compliance requirements, helping them align policies and avoid penalties when Bay‑Area standards influence local regulations.",
+    "micro_personas": [
+      "HR compliance officer in a mid‑size firm",
+      "Legal advisor for a tech startup"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "Suoyin Technology + Standardization",
+      "Bay Area AI + Policy Impact"
+    ]
+  },
+  {
+    "i": 17,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "Microsoft 確認 Windows 11 工作管理員報錯 CPU 速度 效能不受影響 - unwire",
+    "title_en": "Microsoft Confirms Windows 11 Task Manager Error on CPU Speed Does Not Affect Performance - Unwire",
+    "hashtags": [
+      "#Windows11",
+      "#TaskManager",
+      "#Performance",
+      "#TechSupport"
+    ],
+    "source_name": "unwire",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article addresses a Windows performance bug without any AI component, offering no AI‑related value to Hong Kong audiences."
+  },
+  {
+    "i": 18,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "HKGAI 亮相 WAIC HONG KONG 郭毅可談人機共生 YuE2 音樂模型開源 - Techapple.com",
+    "title_en": "HKGAI Showcases WAIC Hong Kong: Guo Yike Discusses Human‑AI Symbiosis and the Open‑Source YuE2 Music Model - Techapple.com",
+    "hashtags": [
+      "#HumanAI",
+      "#MusicAI",
+      "#OpenSource",
+      "#TechInnovation"
+    ],
+    "source_name": "Techapple.com",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Developers can integrate the YuE2 model into local audio apps, while music students gain free, cutting‑edge AI tools for composition, accelerating Hong Kong’s creative tech ecosystem.",
+    "micro_personas": [
+      "Audio software developer building a remix app",
+      "University music student creating AI‑assisted compositions"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "YuE2 + Open source release",
+      "Human‑AI symbiosis + WAIC Hong Kong"
+    ]
+  },
+  {
+    "i": 19,
+    "category": "price_free",
     "ai1_suggestion": "",
     "title": "網安事故頻現 近600企業申請政府免費AI保安掃描 - 堅料網",
-    "title_en": "Frequent Cybersecurity Incidents Prompt Nearly 600 Companies to Apply for Government Free AI Security Scans",
+    "title_en": "Cyber‑Security Incidents Surge as Nearly 600 Companies Apply for Free Government AI Security Scans - Jianliao.com",
     "hashtags": [
       "#CyberSecurity",
-      "#AIProtection",
-      "#FreeScanning",
+      "#FreeAI",
+      "#GovernmentSupport",
       "#HKBusinesses"
     ],
     "source_name": "堅料網",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "SME owners and office IT staff can leverage the complimentary AI security scanning service to identify vulnerabilities quickly, lowering remediation costs and strengthening data protection across Hong Kong enterprises.",
+    "reason": "SMEs and office workers can quickly identify AI‑driven vulnerabilities at no cost, strengthening cybersecurity posture across Hong Kong businesses and protecting employee data.",
     "micro_personas": [
-      "SME IT manager evaluating free AI scan",
-      "Corporate employee seeking phishing protection"
+      "IT manager of a small Hong Kong firm",
+      "Office worker concerned about phishing attacks"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "HK Government + AI Scan Initiative",
-      "Cybersecurity Incidents + AI Response"
+      "HK government + AI security scan",
+      "Enterprises + Vulnerability assessment"
     ]
   },
   {
-    "i": 14,
-    "category": "regulation_public",
+    "i": 20,
+    "category": "real_use",
     "ai1_suggestion": "",
     "title": "Can’t beat the retry tax: the real economics of cheap Chinese AI video generators",
-    "title_en": "Can’t Beat the Retry Tax: The Real Economics Behind Cheap Chinese AI Video Generators",
+    "title_en": "Can’t Beat the Retry Tax: The Real Economics of Cheap Chinese AI Video Generators",
     "hashtags": [
       "#AIVideo",
       "#CostAnalysis",
       "#ChineseTech",
       "#AIEconomics"
     ],
-    "source_name": "Tech - South China Morning Post",
+    "source_name": "未知",
     "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Employers and small‑business owners in Hong Kong gain insight into hidden fees and compliance risks of low‑cost Chinese AI video tools, enabling informed budgeting and policy decisions.",
+    "reason": "Entrepreneurs and content creators can evaluate cheap AI video tools, balancing low per‑second costs against hidden retry fees, enabling cost‑effective marketing videos for Hong Kong startups.",
     "micro_personas": [
-      "Marketing manager evaluating AI video ads",
-      "Startup founder budgeting AI content creation"
+      "Startup founder producing promotional videos",
+      "Freelance marketer using AI video generation"
     ],
     "agent_signal": true,
-    "automation_level": 1,
+    "automation_level": 4,
     "history_queries": [
-      "Chinese AI Video + CostStudy",
-      "Regulation + AI Media"
+      "Chinese AI video generator + Pricing analysis",
+      "Startup + AI video production cost"
     ]
   },
   {
-    "i": 15,
+    "i": 21,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "一張手機相可估死亡風險 丹麥研究指 AI 勝急症分流評分 - unwire",
-    "title_en": "A Single Phone Photo Can Estimate Mortality Risk, Danish Study Finds AI Outperforms Emergency Triage Scores",
+    "title_en": "A Single Phone Photo Can Estimate Mortality Risk, Danish Study Shows AI Outperforms Emergency Triage Scoring",
     "hashtags": [
-      "#HealthAI",
-      "#MortalityRisk",
-      "#AIResearch",
-      "#PublicHealth"
+      "#AIHealth",
+      "#RiskAssessment",
+      "#MedicalInnovation",
+      "#DigitalDiagnostics"
     ],
     "source_name": "unwire",
     "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Healthcare providers and family caregivers in Hong Kong can use the AI‑based photo assessment to flag high‑risk patients early, improving emergency triage and potentially saving lives.",
+    "reason": "Elderly Hong Kong residents and healthcare professionals must understand privacy implications of AI‑driven mortality predictions, ensuring data protection while leveraging early risk alerts for better emergency triage.",
     "micro_personas": [
-      "Hospital triage nurse using AI risk tool",
-      "Elderly family member assessing health via smartphone"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "MortalityRisk AI + PhotoStudy",
-      "Emergency Triage + AI Tool"
-    ]
-  },
-  {
-    "i": 16,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "科技園初創研AI遠距復健系統長者足不出戶居家做理療- 港聞 - dotdotnews",
-    "title_en": "Tech Park Startup Develops AI Remote Rehabilitation System for Seniors to Receive Home Physiotherapy",
-    "hashtags": [
-      "#AI",
-      "#RemoteRehab",
-      "#ElderCare",
-      "#HongKong"
-    ],
-    "source_name": "dotdotnews",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Elderly Hong Kong residents can receive physiotherapy without leaving home, reducing travel burden and clinic load; families and caregivers gain real‑time progress monitoring via AI analytics.",
-    "micro_personas": [
-      "Senior user conducting home physiotherapy",
-      "Family caregiver coordinating remote sessions"
+      "Senior patient using mobile health app",
+      "Hospital triage nurse evaluating AI risk scores"
     ],
     "agent_signal": true,
     "automation_level": 3,
     "history_queries": [
-      "AI Remote Rehab + Deployment",
-      "Elderly Care + Home Therapy"
+      "AI + MortalityRisk",
+      "PhonePhoto + HealthAssessment"
     ]
   },
   {
-    "i": 17,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "600企業申請AI掃描計劃 港府要求各部門建加密清單 - on.cc東網",
-    "title_en": "600 Companies Apply for AI Scanning Program; Government Requires Departments to Create Encrypted Lists",
-    "hashtags": [
-      "#AI",
-      "#Regulation",
-      "#DataSecurity",
-      "#HongKong"
-    ],
-    "source_name": "on.cc東網",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong enterprises, especially SMEs, must adopt the AI scanning tool to meet new government encryption lists, improving data security compliance and lowering breach risk for office workers and HR teams.",
-    "micro_personas": [
-      "Compliance officer preparing encrypted asset list",
-      "SME IT manager implementing AI scanning"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "Companies + Apply AI Scanning",
-      "Government + Require Encryption Lists"
-    ]
-  },
-  {
-    "i": 18,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "HKGAI亮相「2027 WAIC HONG KONG全球啟新盛會」 深入探討人機共生與全球智能網絡前沿技術與創意應用雙線推進 - 堅料網",
-    "title_en": "HKGAI Showcases at \"2027 WAIC Hong Kong Global Launch Event\" Exploring Human‑Machine Symbiosis and Cutting‑Edge Intelligent Network Technologies",
-    "hashtags": [
-      "#AI",
-      "#TechConference",
-      "#HumanMachine",
-      "#Innovation",
-      "#HongKong"
-    ],
-    "source_name": "堅料網",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Developers and tech startups can explore the highlighted models and symbiotic interfaces, enabling local codebases to integrate next‑gen AI services and network‑level optimizations for Hong Kong applications.",
-    "micro_personas": [
-      "AI developer evaluating new model APIs",
-      "Tech startup founder scouting network tech"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "HKGAI + Showcase",
-      "Developers + Explore New AI Tech"
-    ]
-  },
-  {
-    "i": 19,
+    "i": 22,
     "category": "real_use",
     "ai1_suggestion": "",
-    "title": "OpenAI、Mazda 用 4 隊 AI 改車 CX-5 模擬減阻 9.3% - unwire",
-    "title_en": "OpenAI and Mazda Deploy Four AI Teams to Redesign CX‑5, Achieving 9.3% Drag Reduction",
+    "title": "科技園初創研AI遠距復健系統長者足不出戶居家做理療- 港聞 - dotdotnews",
+    "title_en": "TechPark Startup Develops AI-Powered Remote Rehabilitation System for Seniors to Receive Home Physiotherapy",
     "hashtags": [
-      "#AI",
-      "#Automotive",
-      "#Aerodynamics",
-      "#Innovation",
-      "#HongKong"
+      "#AgingTech",
+      "#RemoteRehab",
+      "#ElderCare",
+      "#AIHealth"
     ],
-    "source_name": "unwire",
-    "evidence_status": "official",
+    "source_name": "dotdotnews",
+    "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Automotive engineers in Hong Kong can adopt similar AI‑driven design tools to cut drag, lower fuel consumption, and accelerate product development, benefiting local manufacturers and design SMEs.",
+    "reason": "Hong Kong seniors can receive physiotherapy at home, reducing travel barriers, while caregivers track progress through AI‑driven motion analysis, improving adherence and health outcomes.",
     "micro_personas": [
-      "Automotive engineer using AI simulation tools",
-      "Product manager evaluating AI‑driven design savings"
+      "Senior citizen performing home rehab",
+      "Family caregiver supervising AI‑guided sessions"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
-      "OpenAI + Mazda AI Design",
-      "Automotive Engineers + Drag Reduction"
+      "AI + RemoteRehab",
+      "Seniors + Physiotherapy"
+    ]
+  },
+  {
+    "i": 25,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "OpenAI、Mazda 用 4 隊 AI 改車 CX-5 模擬減阻 9.3% - unwire",
+    "title_en": "OpenAI and Mazda Deploy Four AI Teams to Simulate CX-5 Aerodynamics, Achieving 9.3% Drag Reduction",
+    "hashtags": [
+      "#AIinAutomotive",
+      "#Aerodynamics",
+      "#Mazda",
+      "#OpenAI",
+      "#TechInnovation"
+    ],
+    "source_name": "unwire",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Local developers can adopt OpenAI’s multi‑agent simulation framework to accelerate automotive R&D, enabling Hong Kong startups to optimize vehicle designs and cut development costs.",
+    "micro_personas": [
+      "AI engineer building simulation pipelines",
+      "Automotive R&D analyst testing design concepts"
+    ],
+    "agent_signal": true,
+    "automation_level": 5,
+    "history_queries": [
+      "AI + Aerodynamics",
+      "OpenAI + VehicleSimulation"
     ]
   }
 ]
