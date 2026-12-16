@@ -1,5 +1,11 @@
 {
-  "checked_at": "2026-12-16 08:31:00 HKT",
+  "checked_at": "2026-12-16 08:54:25 HKT",
+  "primary_model": "openai/gpt-oss-120b",
+  "model_list": [
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b",
+    "qwen/qwen3.8-27b"
+  ],
   "summary": {
     "total": 7,
     "available": 7,
@@ -10,7 +16,6 @@
     {
       "index": 1,
       "key_alias": "GROQ_KEY_MSB",
-      "masked_key": "gsk_y6TA…3qrM",
       "status": "✅ 正常可用",
       "http_code": 200,
       "daily_requests_remaining": "51 / 100",
@@ -24,7 +29,6 @@
     {
       "index": 2,
       "key_alias": "GROQ_KEY_B",
-      "masked_key": "gsk_0FP1…mCVI",
       "status": "✅ 正常可用",
       "http_code": 200,
       "daily_requests_remaining": "51 / 100",
@@ -38,7 +42,6 @@
     {
       "index": 3,
       "key_alias": "GROQ_KEY_HOILUNB",
-      "masked_key": "gsk_4EBc…o5gO",
       "status": "✅ 正常可用",
       "http_code": 200,
       "daily_requests_remaining": "47 / 100",
@@ -52,7 +55,6 @@
     {
       "index": 4,
       "key_alias": "GROQ_KEY_HSH",
-      "masked_key": "gsk_21UH…L5mv",
       "status": "✅ 正常可用",
       "http_code": 200,
       "daily_requests_remaining": "47 / 100",
@@ -66,7 +68,6 @@
     {
       "index": 5,
       "key_alias": "GROQ_KEY_BMUSIC",
-      "masked_key": "gsk_C4HR…kAnZ",
       "status": "✅ 正常可用",
       "http_code": 200,
       "daily_requests_remaining": "47 / 100",
@@ -80,7 +81,6 @@
     {
       "index": 6,
       "key_alias": "GROQ_KEY_888",
-      "masked_key": "gsk_dbz4…BvMa",
       "status": "✅ 正常可用",
       "http_code": 200,
       "daily_requests_remaining": "46 / 100",
@@ -94,7 +94,6 @@
     {
       "index": 7,
       "key_alias": "GROQ_KEY_LTS",
-      "masked_key": "gsk_BgIs…6XVG",
       "status": "✅ 正常可用",
       "http_code": 200,
       "daily_requests_remaining": "10 / 100",
@@ -105,5 +104,313 @@
       "model_checked": "openai/gpt-oss-120b",
       "note": ""
     }
-  ]
+  ],
+  "models": {
+    "openai/gpt-oss-120b": {
+      "model_id": "openai/gpt-oss-120b",
+      "summary": {
+        "total": 7,
+        "available": 7,
+        "limited": 0,
+        "invalid": 0
+      },
+      "keys": [
+        {
+          "index": 1,
+          "key_alias": "GROQ_KEY_MSB",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "51 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "11h45m36s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-120b",
+          "note": ""
+        },
+        {
+          "index": 2,
+          "key_alias": "GROQ_KEY_B",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "51 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "11h45m36s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-120b",
+          "note": ""
+        },
+        {
+          "index": 3,
+          "key_alias": "GROQ_KEY_HOILUNB",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "47 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "12h43m12s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-120b",
+          "note": ""
+        },
+        {
+          "index": 4,
+          "key_alias": "GROQ_KEY_HSH",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "47 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "12h43m12s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-120b",
+          "note": ""
+        },
+        {
+          "index": 5,
+          "key_alias": "GROQ_KEY_BMUSIC",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "47 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "12h43m12s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-120b",
+          "note": ""
+        },
+        {
+          "index": 6,
+          "key_alias": "GROQ_KEY_888",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "46 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "12h57m36s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-120b",
+          "note": ""
+        },
+        {
+          "index": 7,
+          "key_alias": "GROQ_KEY_LTS",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "10 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "21h36m0s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-120b",
+          "note": ""
+        }
+      ]
+    },
+    "openai/gpt-oss-20b": {
+      "model_id": "openai/gpt-oss-20b",
+      "summary": {
+        "total": 7,
+        "available": 7,
+        "limited": 0,
+        "invalid": 0
+      },
+      "keys": [
+        {
+          "index": 1,
+          "key_alias": "GROQ_KEY_MSB",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "12 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "21h7m12s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": ""
+        },
+        {
+          "index": 2,
+          "key_alias": "GROQ_KEY_B",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "12 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "21h7m12s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": ""
+        },
+        {
+          "index": 3,
+          "key_alias": "GROQ_KEY_HOILUNB",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "12 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "21h7m12s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": ""
+        },
+        {
+          "index": 4,
+          "key_alias": "GROQ_KEY_HSH",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "12 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "21h7m12s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": ""
+        },
+        {
+          "index": 5,
+          "key_alias": "GROQ_KEY_BMUSIC",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "12 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "21h7m12s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": ""
+        },
+        {
+          "index": 6,
+          "key_alias": "GROQ_KEY_888",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "12 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "21h7m12s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": ""
+        },
+        {
+          "index": 7,
+          "key_alias": "GROQ_KEY_LTS",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "12 / 100",
+          "minute_tokens_remaining": "7927 / 8000",
+          "reset_requests_in": "21h7m12s",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": ""
+        }
+      ]
+    },
+    "qwen/qwen3.8-27b": {
+      "model_id": "qwen/qwen3.8-27b",
+      "summary": {
+        "total": 7,
+        "available": 7,
+        "limited": 0,
+        "invalid": 0
+      },
+      "keys": [
+        {
+          "index": 1,
+          "key_alias": "GROQ_KEY_MSB",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "99 / 100",
+          "minute_tokens_remaining": "7986 / 8000",
+          "reset_requests_in": "14m24s",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
+          "model_checked": "qwen/qwen3.8-27b",
+          "note": ""
+        },
+        {
+          "index": 2,
+          "key_alias": "GROQ_KEY_B",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "99 / 100",
+          "minute_tokens_remaining": "7986 / 8000",
+          "reset_requests_in": "14m24s",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
+          "model_checked": "qwen/qwen3.8-27b",
+          "note": ""
+        },
+        {
+          "index": 3,
+          "key_alias": "GROQ_KEY_HOILUNB",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "99 / 100",
+          "minute_tokens_remaining": "7986 / 8000",
+          "reset_requests_in": "14m24s",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
+          "model_checked": "qwen/qwen3.8-27b",
+          "note": ""
+        },
+        {
+          "index": 4,
+          "key_alias": "GROQ_KEY_HSH",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "99 / 100",
+          "minute_tokens_remaining": "7986 / 8000",
+          "reset_requests_in": "14m24s",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
+          "model_checked": "qwen/qwen3.8-27b",
+          "note": ""
+        },
+        {
+          "index": 5,
+          "key_alias": "GROQ_KEY_BMUSIC",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "99 / 100",
+          "minute_tokens_remaining": "7986 / 8000",
+          "reset_requests_in": "14m24s",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
+          "model_checked": "qwen/qwen3.8-27b",
+          "note": ""
+        },
+        {
+          "index": 6,
+          "key_alias": "GROQ_KEY_888",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "99 / 100",
+          "minute_tokens_remaining": "7986 / 8000",
+          "reset_requests_in": "14m24s",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
+          "model_checked": "qwen/qwen3.8-27b",
+          "note": ""
+        },
+        {
+          "index": 7,
+          "key_alias": "GROQ_KEY_LTS",
+          "status": "✅ 正常可用",
+          "http_code": 200,
+          "daily_requests_remaining": "99 / 100",
+          "minute_tokens_remaining": "7986 / 8000",
+          "reset_requests_in": "14m24s",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
+          "model_checked": "qwen/qwen3.8-27b",
+          "note": ""
+        }
+      ]
+    }
+  }
 }
