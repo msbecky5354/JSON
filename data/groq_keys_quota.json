@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16 11:45:15 HKT",
+  "checked_at": "2026-12-16 11:45:38 HKT",
   "primary_model": "openai/gpt-oss-120b",
   "model_list": [
     "openai/gpt-oss-120b",
@@ -8,8 +8,8 @@
   ],
   "summary": {
     "total": 7,
-    "available": 7,
-    "limited": 0,
+    "available": 6,
+    "limited": 1,
     "invalid": 0
   },
   "keys": [
@@ -18,9 +18,9 @@
       "key_alias": "GROQ_KEY_MSB",
       "status": "✅ 正常可用",
       "http_code": 200,
-      "daily_requests_remaining": "32 / 100",
+      "daily_requests_remaining": "31 / 100",
       "minute_tokens_remaining": "7927 / 8000",
-      "reset_requests_in": "16h19m12s",
+      "reset_requests_in": "16h33m35.999s",
       "reset_tokens_in": "547ms",
       "retry_after_sec": "-",
       "model_checked": "openai/gpt-oss-120b",
@@ -29,58 +29,6 @@
     {
       "index": 2,
       "key_alias": "GROQ_KEY_B",
-      "status": "✅ 正常可用",
-      "http_code": 200,
-      "daily_requests_remaining": "30 / 100",
-      "minute_tokens_remaining": "7927 / 8000",
-      "reset_requests_in": "16h47m59.999s",
-      "reset_tokens_in": "547ms",
-      "retry_after_sec": "-",
-      "model_checked": "openai/gpt-oss-120b",
-      "note": ""
-    },
-    {
-      "index": 3,
-      "key_alias": "GROQ_KEY_HOILUNB",
-      "status": "✅ 正常可用",
-      "http_code": 200,
-      "daily_requests_remaining": "33 / 100",
-      "minute_tokens_remaining": "7927 / 8000",
-      "reset_requests_in": "16h4m48s",
-      "reset_tokens_in": "547ms",
-      "retry_after_sec": "-",
-      "model_checked": "openai/gpt-oss-120b",
-      "note": ""
-    },
-    {
-      "index": 4,
-      "key_alias": "GROQ_KEY_HSH",
-      "status": "✅ 正常可用",
-      "http_code": 200,
-      "daily_requests_remaining": "38 / 100",
-      "minute_tokens_remaining": "7927 / 8000",
-      "reset_requests_in": "14h52m48s",
-      "reset_tokens_in": "547ms",
-      "retry_after_sec": "-",
-      "model_checked": "openai/gpt-oss-120b",
-      "note": ""
-    },
-    {
-      "index": 5,
-      "key_alias": "GROQ_KEY_BMUSIC",
-      "status": "✅ 正常可用",
-      "http_code": 200,
-      "daily_requests_remaining": "35 / 100",
-      "minute_tokens_remaining": "7927 / 8000",
-      "reset_requests_in": "15h36m0s",
-      "reset_tokens_in": "547ms",
-      "retry_after_sec": "-",
-      "model_checked": "openai/gpt-oss-120b",
-      "note": ""
-    },
-    {
-      "index": 6,
-      "key_alias": "GROQ_KEY_888",
       "status": "✅ 正常可用",
       "http_code": 200,
       "daily_requests_remaining": "29 / 100",
@@ -92,17 +40,69 @@
       "note": ""
     },
     {
-      "index": 7,
-      "key_alias": "GROQ_KEY_LTS",
+      "index": 3,
+      "key_alias": "GROQ_KEY_HOILUNB",
       "status": "✅ 正常可用",
       "http_code": 200,
-      "daily_requests_remaining": "0 / 100",
+      "daily_requests_remaining": "32 / 100",
       "minute_tokens_remaining": "7927 / 8000",
-      "reset_requests_in": "24h0m0s",
+      "reset_requests_in": "16h19m12s",
       "reset_tokens_in": "547ms",
       "retry_after_sec": "-",
       "model_checked": "openai/gpt-oss-120b",
       "note": ""
+    },
+    {
+      "index": 4,
+      "key_alias": "GROQ_KEY_HSH",
+      "status": "✅ 正常可用",
+      "http_code": 200,
+      "daily_requests_remaining": "37 / 100",
+      "minute_tokens_remaining": "7927 / 8000",
+      "reset_requests_in": "15h7m12s",
+      "reset_tokens_in": "547ms",
+      "retry_after_sec": "-",
+      "model_checked": "openai/gpt-oss-120b",
+      "note": ""
+    },
+    {
+      "index": 5,
+      "key_alias": "GROQ_KEY_BMUSIC",
+      "status": "✅ 正常可用",
+      "http_code": 200,
+      "daily_requests_remaining": "34 / 100",
+      "minute_tokens_remaining": "7927 / 8000",
+      "reset_requests_in": "15h50m24s",
+      "reset_tokens_in": "547ms",
+      "retry_after_sec": "-",
+      "model_checked": "openai/gpt-oss-120b",
+      "note": ""
+    },
+    {
+      "index": 6,
+      "key_alias": "GROQ_KEY_888",
+      "status": "✅ 正常可用",
+      "http_code": 200,
+      "daily_requests_remaining": "28 / 100",
+      "minute_tokens_remaining": "7927 / 8000",
+      "reset_requests_in": "17h16m48s",
+      "reset_tokens_in": "547ms",
+      "retry_after_sec": "-",
+      "model_checked": "openai/gpt-oss-120b",
+      "note": ""
+    },
+    {
+      "index": 7,
+      "key_alias": "GROQ_KEY_LTS",
+      "status": "⚠️ 暫時限流 (429)",
+      "http_code": 429,
+      "daily_requests_remaining": "0 / 100",
+      "minute_tokens_remaining": "-",
+      "reset_requests_in": "24h0m0s",
+      "reset_tokens_in": "-",
+      "retry_after_sec": "864",
+      "model_checked": "openai/gpt-oss-120b",
+      "note": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9wkzj0kenrsbk358dak9ygv` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
     }
   ],
   "models": {
@@ -110,8 +110,8 @@
       "model_id": "openai/gpt-oss-120b",
       "summary": {
         "total": 7,
-        "available": 7,
-        "limited": 0,
+        "available": 6,
+        "limited": 1,
         "invalid": 0
       },
       "keys": [
@@ -120,9 +120,9 @@
           "key_alias": "GROQ_KEY_MSB",
           "status": "✅ 正常可用",
           "http_code": 200,
-          "daily_requests_remaining": "32 / 100",
+          "daily_requests_remaining": "31 / 100",
           "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "16h19m12s",
+          "reset_requests_in": "16h33m35.999s",
           "reset_tokens_in": "547ms",
           "retry_after_sec": "-",
           "model_checked": "openai/gpt-oss-120b",
@@ -131,58 +131,6 @@
         {
           "index": 2,
           "key_alias": "GROQ_KEY_B",
-          "status": "✅ 正常可用",
-          "http_code": 200,
-          "daily_requests_remaining": "30 / 100",
-          "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "16h47m59.999s",
-          "reset_tokens_in": "547ms",
-          "retry_after_sec": "-",
-          "model_checked": "openai/gpt-oss-120b",
-          "note": ""
-        },
-        {
-          "index": 3,
-          "key_alias": "GROQ_KEY_HOILUNB",
-          "status": "✅ 正常可用",
-          "http_code": 200,
-          "daily_requests_remaining": "33 / 100",
-          "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "16h4m48s",
-          "reset_tokens_in": "547ms",
-          "retry_after_sec": "-",
-          "model_checked": "openai/gpt-oss-120b",
-          "note": ""
-        },
-        {
-          "index": 4,
-          "key_alias": "GROQ_KEY_HSH",
-          "status": "✅ 正常可用",
-          "http_code": 200,
-          "daily_requests_remaining": "38 / 100",
-          "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "14h52m48s",
-          "reset_tokens_in": "547ms",
-          "retry_after_sec": "-",
-          "model_checked": "openai/gpt-oss-120b",
-          "note": ""
-        },
-        {
-          "index": 5,
-          "key_alias": "GROQ_KEY_BMUSIC",
-          "status": "✅ 正常可用",
-          "http_code": 200,
-          "daily_requests_remaining": "35 / 100",
-          "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "15h36m0s",
-          "reset_tokens_in": "547ms",
-          "retry_after_sec": "-",
-          "model_checked": "openai/gpt-oss-120b",
-          "note": ""
-        },
-        {
-          "index": 6,
-          "key_alias": "GROQ_KEY_888",
           "status": "✅ 正常可用",
           "http_code": 200,
           "daily_requests_remaining": "29 / 100",
@@ -194,66 +142,16 @@
           "note": ""
         },
         {
-          "index": 7,
-          "key_alias": "GROQ_KEY_LTS",
-          "status": "✅ 正常可用",
-          "http_code": 200,
-          "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "547ms",
-          "retry_after_sec": "-",
-          "model_checked": "openai/gpt-oss-120b",
-          "note": ""
-        }
-      ]
-    },
-    "openai/gpt-oss-20b": {
-      "model_id": "openai/gpt-oss-20b",
-      "summary": {
-        "total": 7,
-        "available": 7,
-        "limited": 0,
-        "invalid": 0
-      },
-      "keys": [
-        {
-          "index": 1,
-          "key_alias": "GROQ_KEY_MSB",
-          "status": "✅ 正常可用",
-          "http_code": 200,
-          "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "547ms",
-          "retry_after_sec": "-",
-          "model_checked": "openai/gpt-oss-20b",
-          "note": ""
-        },
-        {
-          "index": 2,
-          "key_alias": "GROQ_KEY_B",
-          "status": "✅ 正常可用",
-          "http_code": 200,
-          "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "547ms",
-          "retry_after_sec": "-",
-          "model_checked": "openai/gpt-oss-20b",
-          "note": ""
-        },
-        {
           "index": 3,
           "key_alias": "GROQ_KEY_HOILUNB",
           "status": "✅ 正常可用",
           "http_code": 200,
-          "daily_requests_remaining": "0 / 100",
+          "daily_requests_remaining": "32 / 100",
           "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "24h0m0s",
+          "reset_requests_in": "16h19m12s",
           "reset_tokens_in": "547ms",
           "retry_after_sec": "-",
-          "model_checked": "openai/gpt-oss-20b",
+          "model_checked": "openai/gpt-oss-120b",
           "note": ""
         },
         {
@@ -261,12 +159,12 @@
           "key_alias": "GROQ_KEY_HSH",
           "status": "✅ 正常可用",
           "http_code": 200,
-          "daily_requests_remaining": "0 / 100",
+          "daily_requests_remaining": "37 / 100",
           "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "24h0m0s",
+          "reset_requests_in": "15h7m12s",
           "reset_tokens_in": "547ms",
           "retry_after_sec": "-",
-          "model_checked": "openai/gpt-oss-20b",
+          "model_checked": "openai/gpt-oss-120b",
           "note": ""
         },
         {
@@ -274,12 +172,12 @@
           "key_alias": "GROQ_KEY_BMUSIC",
           "status": "✅ 正常可用",
           "http_code": 200,
-          "daily_requests_remaining": "0 / 100",
+          "daily_requests_remaining": "34 / 100",
           "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "24h0m0s",
+          "reset_requests_in": "15h50m24s",
           "reset_tokens_in": "547ms",
           "retry_after_sec": "-",
-          "model_checked": "openai/gpt-oss-20b",
+          "model_checked": "openai/gpt-oss-120b",
           "note": ""
         },
         {
@@ -287,26 +185,128 @@
           "key_alias": "GROQ_KEY_888",
           "status": "✅ 正常可用",
           "http_code": 200,
-          "daily_requests_remaining": "0 / 100",
+          "daily_requests_remaining": "28 / 100",
           "minute_tokens_remaining": "7927 / 8000",
-          "reset_requests_in": "24h0m0s",
+          "reset_requests_in": "17h16m48s",
           "reset_tokens_in": "547ms",
           "retry_after_sec": "-",
-          "model_checked": "openai/gpt-oss-20b",
+          "model_checked": "openai/gpt-oss-120b",
           "note": ""
         },
         {
           "index": 7,
           "key_alias": "GROQ_KEY_LTS",
-          "status": "✅ 正常可用",
-          "http_code": 200,
+          "status": "⚠️ 暫時限流 (429)",
+          "http_code": 429,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "7927 / 8000",
+          "minute_tokens_remaining": "-",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "547ms",
-          "retry_after_sec": "-",
+          "reset_tokens_in": "-",
+          "retry_after_sec": "864",
+          "model_checked": "openai/gpt-oss-120b",
+          "note": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9wkzj0kenrsbk358dak9ygv` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        }
+      ]
+    },
+    "openai/gpt-oss-20b": {
+      "model_id": "openai/gpt-oss-20b",
+      "summary": {
+        "total": 7,
+        "available": 0,
+        "limited": 7,
+        "invalid": 0
+      },
+      "keys": [
+        {
+          "index": 1,
+          "key_alias": "GROQ_KEY_MSB",
+          "status": "⚠️ 暫時限流 (429)",
+          "http_code": 429,
+          "daily_requests_remaining": "0 / 100",
+          "minute_tokens_remaining": "-",
+          "reset_requests_in": "24h0m0s",
+          "reset_tokens_in": "-",
+          "retry_after_sec": "864",
           "model_checked": "openai/gpt-oss-20b",
-          "note": ""
+          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kvxsr7cve1krjqgjcv6h7b3t` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "index": 2,
+          "key_alias": "GROQ_KEY_B",
+          "status": "⚠️ 暫時限流 (429)",
+          "http_code": 429,
+          "daily_requests_remaining": "0 / 100",
+          "minute_tokens_remaining": "-",
+          "reset_requests_in": "24h0m0s",
+          "reset_tokens_in": "-",
+          "retry_after_sec": "864",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kwa86q2mej4sz6zjfrnk66ec` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "index": 3,
+          "key_alias": "GROQ_KEY_HOILUNB",
+          "status": "⚠️ 暫時限流 (429)",
+          "http_code": 429,
+          "daily_requests_remaining": "0 / 100",
+          "minute_tokens_remaining": "-",
+          "reset_requests_in": "24h0m0s",
+          "reset_tokens_in": "-",
+          "retry_after_sec": "864",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kxqd8x8ff3bt8q5wx1peyt5g` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "index": 4,
+          "key_alias": "GROQ_KEY_HSH",
+          "status": "⚠️ 暫時限流 (429)",
+          "http_code": 429,
+          "daily_requests_remaining": "0 / 100",
+          "minute_tokens_remaining": "-",
+          "reset_requests_in": "24h0m0s",
+          "reset_tokens_in": "-",
+          "retry_after_sec": "864",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kxqddb83em2r2342ccbpkzc6` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "index": 5,
+          "key_alias": "GROQ_KEY_BMUSIC",
+          "status": "⚠️ 暫時限流 (429)",
+          "http_code": 429,
+          "daily_requests_remaining": "0 / 100",
+          "minute_tokens_remaining": "-",
+          "reset_requests_in": "24h0m0s",
+          "reset_tokens_in": "-",
+          "retry_after_sec": "864",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kxqdfj64fb5tkpa9ptawd5s0` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "index": 6,
+          "key_alias": "GROQ_KEY_888",
+          "status": "⚠️ 暫時限流 (429)",
+          "http_code": 429,
+          "daily_requests_remaining": "0 / 100",
+          "minute_tokens_remaining": "-",
+          "reset_requests_in": "24h0m0s",
+          "reset_tokens_in": "-",
+          "retry_after_sec": "864",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kxqdjrjme7gb5qx33ckft9jv` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+        },
+        {
+          "index": 7,
+          "key_alias": "GROQ_KEY_LTS",
+          "status": "⚠️ 暫時限流 (429)",
+          "http_code": 429,
+          "daily_requests_remaining": "0 / 100",
+          "minute_tokens_remaining": "-",
+          "reset_requests_in": "24h0m0s",
+          "reset_tokens_in": "-",
+          "retry_after_sec": "864",
+          "model_checked": "openai/gpt-oss-20b",
+          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9wkzj0kenrsbk358dak9ygv` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
         }
       ]
     },
