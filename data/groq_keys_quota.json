@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16 11:45:38 HKT",
+  "checked_at": "2026-12-16 12:02:31 HKT",
   "primary_model": "openai/gpt-oss-120b",
   "model_list": [
     "openai/gpt-oss-120b",
@@ -8,8 +8,8 @@
   ],
   "summary": {
     "total": 7,
-    "available": 6,
-    "limited": 1,
+    "available": 7,
+    "limited": 0,
     "invalid": 0
   },
   "keys": [
@@ -94,15 +94,15 @@
     {
       "index": 7,
       "key_alias": "GROQ_KEY_LTS",
-      "status": "⚠️ 暫時限流 (429)",
-      "http_code": 429,
+      "status": "✅ 正常可用",
+      "http_code": 200,
       "daily_requests_remaining": "0 / 100",
-      "minute_tokens_remaining": "-",
+      "minute_tokens_remaining": "7927 / 8000",
       "reset_requests_in": "24h0m0s",
-      "reset_tokens_in": "-",
-      "retry_after_sec": "864",
+      "reset_tokens_in": "547ms",
+      "retry_after_sec": "-",
       "model_checked": "openai/gpt-oss-120b",
-      "note": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9wkzj0kenrsbk358dak9ygv` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      "note": ""
     }
   ],
   "models": {
@@ -110,8 +110,8 @@
       "model_id": "openai/gpt-oss-120b",
       "summary": {
         "total": 7,
-        "available": 6,
-        "limited": 1,
+        "available": 7,
+        "limited": 0,
         "invalid": 0
       },
       "keys": [
@@ -196,15 +196,15 @@
         {
           "index": 7,
           "key_alias": "GROQ_KEY_LTS",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7927 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
           "model_checked": "openai/gpt-oss-120b",
-          "note": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9wkzj0kenrsbk358dak9ygv` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         }
       ]
     },
@@ -212,101 +212,101 @@
       "model_id": "openai/gpt-oss-20b",
       "summary": {
         "total": 7,
-        "available": 0,
-        "limited": 7,
+        "available": 7,
+        "limited": 0,
         "invalid": 0
       },
       "keys": [
         {
           "index": 1,
           "key_alias": "GROQ_KEY_MSB",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7927 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
           "model_checked": "openai/gpt-oss-20b",
-          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kvxsr7cve1krjqgjcv6h7b3t` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         },
         {
           "index": 2,
           "key_alias": "GROQ_KEY_B",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7927 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
           "model_checked": "openai/gpt-oss-20b",
-          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kwa86q2mej4sz6zjfrnk66ec` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         },
         {
           "index": 3,
           "key_alias": "GROQ_KEY_HOILUNB",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7927 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
           "model_checked": "openai/gpt-oss-20b",
-          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kxqd8x8ff3bt8q5wx1peyt5g` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         },
         {
           "index": 4,
           "key_alias": "GROQ_KEY_HSH",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7927 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
           "model_checked": "openai/gpt-oss-20b",
-          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kxqddb83em2r2342ccbpkzc6` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         },
         {
           "index": 5,
           "key_alias": "GROQ_KEY_BMUSIC",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7927 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
           "model_checked": "openai/gpt-oss-20b",
-          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kxqdfj64fb5tkpa9ptawd5s0` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         },
         {
           "index": 6,
           "key_alias": "GROQ_KEY_888",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7927 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
           "model_checked": "openai/gpt-oss-20b",
-          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kxqdjrjme7gb5qx33ckft9jv` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         },
         {
           "index": 7,
           "key_alias": "GROQ_KEY_LTS",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7927 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "547ms",
+          "retry_after_sec": "-",
           "model_checked": "openai/gpt-oss-20b",
-          "note": "Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m9wkzj0kenrsbk358dak9ygv` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         }
       ]
     },
@@ -314,75 +314,75 @@
       "model_id": "qwen/qwen3.8-27b",
       "summary": {
         "total": 7,
-        "available": 0,
-        "limited": 7,
+        "available": 6,
+        "limited": 1,
         "invalid": 0
       },
       "keys": [
         {
           "index": 1,
           "key_alias": "GROQ_KEY_MSB",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7986 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
           "model_checked": "qwen/qwen3.8-27b",
-          "note": "Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kvxsr7cve1krjqgjcv6h7b3t` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         },
         {
           "index": 2,
           "key_alias": "GROQ_KEY_B",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7986 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
           "model_checked": "qwen/qwen3.8-27b",
-          "note": "Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kwa86q2mej4sz6zjfrnk66ec` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         },
         {
           "index": 3,
           "key_alias": "GROQ_KEY_HOILUNB",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7986 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
           "model_checked": "qwen/qwen3.8-27b",
-          "note": "Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kxqd8x8ff3bt8q5wx1peyt5g` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         },
         {
           "index": 4,
           "key_alias": "GROQ_KEY_HSH",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7986 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
           "model_checked": "qwen/qwen3.8-27b",
-          "note": "Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kxqddb83em2r2342ccbpkzc6` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         },
         {
           "index": 5,
           "key_alias": "GROQ_KEY_BMUSIC",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7986 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
           "model_checked": "qwen/qwen3.8-27b",
-          "note": "Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kxqdfj64fb5tkpa9ptawd5s0` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         },
         {
           "index": 6,
@@ -400,15 +400,15 @@
         {
           "index": 7,
           "key_alias": "GROQ_KEY_LTS",
-          "status": "⚠️ 暫時限流 (429)",
-          "http_code": 429,
+          "status": "✅ 正常可用",
+          "http_code": 200,
           "daily_requests_remaining": "0 / 100",
-          "minute_tokens_remaining": "-",
+          "minute_tokens_remaining": "7986 / 8000",
           "reset_requests_in": "24h0m0s",
-          "reset_tokens_in": "-",
-          "retry_after_sec": "864",
+          "reset_tokens_in": "105ms",
+          "retry_after_sec": "-",
           "model_checked": "qwen/qwen3.8-27b",
-          "note": "Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m9wkzj0kenrsbk358dak9ygv` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+          "note": ""
         }
       ]
     }
