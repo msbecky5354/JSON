@@ -1,60 +1,90 @@
 [
   {
     "i": 1,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
+    "title_en": "Google Launches Gemini Decision2: Professional Decision Model Offering Direct Probabilities",
+    "hashtags": [
+      "#GoogleAI",
+      "#Gemini",
+      "#DecisionMaking",
+      "#EnterpriseAI",
+      "#TechNews"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Low-latency, cost-effective API enables HK developers and SMEs to build real-time decision support tools for finance and logistics operations.",
+    "micro_personas": [
+      "HK Fintech Developer integrating real-time risk assessment APIs",
+      "SME Logistics Manager automating route optimization decisions"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "Gemini Decision2 API latency benchmarks",
+      "Google Gemini enterprise pricing tiers"
+    ]
+  },
+  {
+    "i": 2,
     "category": "work_sme",
     "ai1_suggestion": "",
     "title": "微软 Copilot 每周活跃商业用户突破8000万，同比实现翻番",
     "title_en": "Microsoft Copilot Weekly Active Business Users Surpass 80 Million, Doubling Year-on-Year",
     "hashtags": [
       "#MicrosoftCopilot",
-      "#EnterpriseAI",
-      "#BusinessGrowth",
-      "#ProductivityTools"
+      "#BusinessAI",
+      "#Productivity",
+      "#SME",
+      "#Workplace"
     ],
     "source_name": "未知",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Validates enterprise AI maturity for HK SMEs and HR, signaling reliable workflow automation and productivity gains for office workers.",
+    "reason": "Validates Copilot's operational value for HK employers and HR, supporting decisions to standardize AI tools for document processing and workflow automation.",
     "micro_personas": [
-      "SME Operations Manager evaluating Copilot for document automation",
-      "HR Professional using AI for recruitment screening efficiency"
+      "HK HR Director evaluating AI productivity tools for staff",
+      "SME Owner implementing Copilot for administrative automation"
     ],
     "agent_signal": false,
     "automation_level": 3,
     "history_queries": [
-      "Microsoft Copilot Enterprise Adoption",
-      "AI Productivity Metrics SMEs"
+      "Microsoft Copilot enterprise ROI case studies",
+      "AI assistant adoption trends in Asia"
     ]
   },
   {
-    "i": 2,
+    "i": 3,
     "category": "tools_access",
     "ai1_suggestion": "",
     "title": "原生客户端双架构上线，Meta 智能体 Muse 登陆 Windows 平台",
     "title_en": "Meta Agent Muse Launches Native Windows Client with Dual-Architecture Support",
     "hashtags": [
-      "#MetaMuse",
-      "#WindowsAI",
-      "#NativeApp",
-      "#CrossPlatform"
+      "#MetaAI",
+      "#Windows",
+      "#AIAssistant",
+      "#CrossPlatform",
+      "#TechTools"
     ],
     "source_name": "未知",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Provides HK developers and tech-savvy users with a new native AI agent tool for Windows, enhancing local software integration capabilities.",
+    "reason": "Provides HK office workers and developers with a native, cross-platform AI agent for automating desktop tasks and system interactions.",
     "micro_personas": [
-      "Windows Developer testing Meta Muse API integration",
-      "Tech Enthusiast exploring native AI agent capabilities"
+      "HK Office Worker automating repetitive desktop tasks",
+      "Developer testing AI agent integration on Windows ARM"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
-      "Meta Muse Windows Client",
-      "AI Agent Native Apps"
+      "Meta Muse Windows client features",
+      "AI agent desktop automation capabilities"
     ]
   },
   {
-    "i": 3,
+    "i": 4,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "半个月内第五次故障，DeepSeek网页对话服务再现短暂中断",
@@ -63,161 +93,146 @@
       "#DeepSeek",
       "#ServiceReliability",
       "#AIInfrastructure",
-      "#TechOutage"
+      "#TechStability",
+      "#UserTrust"
     ],
     "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Service outage news lacks actionable AI utility or security insight for local groups, offering no operational advantage or risk mitigation."
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Warns HK SMEs and developers relying on DeepSeek APIs to implement redundancy strategies to mitigate operational downtime risks.",
+    "micro_personas": [
+      "HK SME IT Manager monitoring AI service uptime",
+      "Developer building fault-tolerant AI application architectures"
+    ],
+    "agent_signal": false,
+    "automation_level": 2,
+    "history_queries": [
+      "DeepSeek API outage history analysis",
+      "AI service redundancy best practices"
+    ]
   },
   {
-    "i": 4,
+    "i": 5,
     "category": "tools_access",
     "ai1_suggestion": "",
     "title": "谷歌为 Mac 与 Windows 推出四项免费 Gemini 更新，后台“计算机使用”正式落地 Mac",
-    "title_en": "Google Rolls Out Four Free Gemini Updates for Mac and Windows, Bringing 'Computer Use' to Mac",
+    "title_en": "Google Rolls Out Four Free Gemini Updates for Mac and Windows, Enabling Background Computer Use on Mac",
     "hashtags": [
       "#GoogleGemini",
       "#MacOS",
+      "#Windows",
       "#Automation",
       "#FreeTools"
     ],
     "source_name": "未知",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Offers HK office workers and students free AI automation for form-filling and data entry, significantly boosting daily productivity without cost.",
+    "reason": "Allows HK professionals and students to automate form-filling and data extraction across Apple apps without additional software costs.",
     "micro_personas": [
-      "Office Worker automating repetitive form filling tasks",
-      "Student using AI for research data organization"
+      "HK Professional automating invoice processing on Mac",
+      "Student using Gemini for research data organization"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
-      "Google Gemini Computer Use",
-      "Mac AI Automation Tools"
+      "Gemini Mac computer use features",
+      "AI automation for Apple ecosystem apps"
     ]
   },
   {
-    "i": 5,
-    "category": "tech_background",
+    "i": 6,
+    "category": "real_use",
     "ai1_suggestion": "",
     "title": "固碳酶最快提速 1.37 倍，Gemini 4 多点开花加速科学发现",
-    "title_en": "Gemini 4 Accelerates Scientific Discovery with Carbon Fixation Enzyme Optimization",
+    "title_en": "Gemini 4 Accelerates Scientific Discovery with 1.37x Faster Carbon Fixation Enzyme Optimization",
     "hashtags": [
-      "#GoogleDeepMind",
-      "#ScientificResearch",
       "#AIforScience",
-      "#CarbonCapture"
+      "#DeepMind",
+      "#Biotech",
+      "#ResearchTools"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Specialized scientific research application lacks direct operational utility or immediate accessibility for general Hong Kong business or consumer groups."
-  },
-  {
-    "i": 6,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "端到端延迟低至 120 毫秒，谷歌发布 Gemini Decision 2 前沿决策模型",
-    "title_en": "Google Unveils Gemini Decision 2 with 120ms Latency for Enterprise AI",
-    "hashtags": [
-      "#GoogleAI",
-      "#Gemini",
-      "#EnterpriseTech",
-      "#LowLatency"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Low-latency decision API enables real-time automation for HK SMEs and developers, reducing operational delays in logistics and finance workflows.",
-    "micro_personas": [
-      "SME Operations Manager automating inventory decisions",
-      "Developer integrating real-time risk assessment APIs"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Gemini Decision 2 API latency benchmarks",
-      "Enterprise AI decision model comparisons"
-    ]
-  },
-  {
-    "i": 7,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "CEO 亲自盯生命科学例会，Anthropic 押注生物科研 AI 证明价值",
-    "title_en": "Anthropic CEO Leads Push for AI in Life Sciences and Biomedical Research",
-    "hashtags": [
-      "#Anthropic",
-      "#BioAI",
-      "#LifeSciences",
-      "#AIResearch"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "reject",
-    "reject_reason": "Focuses on internal corporate strategy and long-term biomedical research, lacking immediate operational utility or accessible tools for local HK groups."
+    "reject_reason": "Specialized biotech research tooling lacks immediate operational utility for general HK office workers, SMEs, or developers outside niche academic labs."
   },
   {
     "i": 8,
-    "category": "tools_access",
+    "category": "real_use",
     "ai1_suggestion": "",
-    "title": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
-    "title_en": "OpenAI Upgrades ChatGPT dotmail to Enable Autonomous Email Outreach",
+    "title": "CEO 亲自盯生命科学例会，Anthropic 押注生物科研 AI 证明价值",
+    "title_en": "Anthropic CEO Personally Oversees Life Science Meetings as Company Bets on AI for Biological Research",
     "hashtags": [
-      "#OpenAI",
-      "#ChatGPT",
-      "#EmailAutomation",
-      "#AIAgents"
+      "#Anthropic",
+      "#BioAI",
+      "#GeneEditing",
+      "#HealthTech"
     ],
     "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Autonomous email outreach automates client follow-ups and scheduling for HK professionals and SMEs, significantly reducing manual administrative workload.",
-    "micro_personas": [
-      "HR Professional automating candidate follow-ups",
-      "SME Sales Manager managing client inquiries"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "ChatGPT dotmail autonomous email features",
-      "AI agent email automation workflows"
-    ]
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Corporate governance news regarding internal meetings lacks tangible product features, API changes, or actionable tools for local HK business users."
   },
   {
     "i": 9,
     "category": "tools_access",
     "ai1_suggestion": "",
-    "title": "一句话生成专属手机小部件，Claude将动态界面带入iOS与Android主屏幕",
-    "title_en": "Claude Launches Custom Widgets for iOS and Android Home Screens",
+    "title": "AI 邮箱能自己发信问位子了？ChatGPT dotmail 迎来主动外联升级",
+    "title_en": "ChatGPT dotmail Upgraded to Enable Agents to Proactively Send Emails and Manage Communications",
     "hashtags": [
-      "#Claude",
-      "#MobileAI",
-      "#Widgets",
-      "#Productivity"
+      "#OpenAI",
+      "#EmailAutomation",
+      "#Productivity",
+      "#AIAgents"
     ],
     "source_name": "未知",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Allows HK developers and students to create instant mobile utilities without app store delays, lowering the barrier for rapid prototyping and personal tools.",
+    "reason": "Enables HK SMEs and office workers to automate client follow-ups and scheduling, reducing manual email management and improving response times for business operations.",
     "micro_personas": [
-      "Student creating custom study tracker widgets",
-      "Developer prototyping mobile interfaces quickly"
+      "SME Sales Manager automating client follow-ups",
+      "Office Worker delegating meeting scheduling to AI agent"
     ],
-    "agent_signal": false,
-    "automation_level": 3,
+    "agent_signal": true,
+    "automation_level": 4,
     "history_queries": [
-      "Claude custom widget generation features",
-      "No-code mobile app development tools"
+      "OpenAI dotmail agent email sending",
+      "AI autonomous email communication tools"
     ]
   },
   {
     "i": 10,
     "category": "tools_access",
     "ai1_suggestion": "",
+    "title": "一句话生成专属手机小部件，Claude将动态界面带入iOS与Android主屏幕",
+    "title_en": "Claude Launches Custom Widgets for iOS and Android, Allowing One-Sentence Generation of Mobile Mini-Apps",
+    "hashtags": [
+      "#Claude",
+      "#MobileWidgets",
+      "#NoCode",
+      "#UserInterface"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Allows HK developers and non-technical users to rapidly prototype mobile utilities, bypassing app store delays for quick internal tools or personal productivity aids.",
+    "micro_personas": [
+      "HK Developer prototyping internal mobile tools",
+      "Student creating custom study dashboard widgets"
+    ],
+    "agent_signal": false,
+    "automation_level": 3,
+    "history_queries": [
+      "Claude custom mobile widgets generation",
+      "No-code mobile app creation AI"
+    ]
+  },
+  {
+    "i": 11,
+    "category": "tools_access",
+    "ai1_suggestion": "",
     "title": "200KB 模型搞定实时画质修复！微软推本地超分技术，数亿老电脑将迎清晰度升级",
-    "title_en": "Microsoft Releases 200KB Local AI Models for Real-Time Video Upscaling",
+    "title_en": "Microsoft Unveils 200KB Local AI Models for Real-Time Video Upscaling, Boosting Clarity on Older PCs",
     "hashtags": [
       "#Microsoft",
       "#LocalAI",
@@ -227,20 +242,20 @@
     "source_name": "未知",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Local AI upscaling improves video quality for HK developers and remote workers on older hardware, reducing cloud dependency and bandwidth costs.",
+    "reason": "Provides HK developers and users with privacy-preserving, low-latency video enhancement for older hardware, ideal for local media processing without cloud costs.",
     "micro_personas": [
-      "Developer optimizing video streaming apps",
-      "Remote worker enhancing video call clarity"
+      "HK Developer integrating local video enhancement",
+      "User enhancing low-res video on older PC"
     ],
     "agent_signal": false,
     "automation_level": 2,
     "history_queries": [
       "Microsoft local AI video upscaling models",
-      "Edge computing video enhancement techniques"
+      "Edge computing video enhancement tools"
     ]
   },
   {
-    "i": 11,
+    "i": 12,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "英伟达发布80亿参数开放权重决策模型 Nemotron3.5Decision，切入Jev赛道",
@@ -254,37 +269,1256 @@
     "source_name": "未知",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Developers and SMEs can self-host this open-weight model to reduce API costs for repetitive decision tasks, offering a tangible cost-saving alternative to proprietary LLMs for local operational workflows.",
+    "reason": "Developers can self-host this 8B model to reduce API costs for repetitive decision tasks, offering a tangible infrastructure advantage for local tech firms.",
     "micro_personas": [
-      "HK Developer self-hosting Nemotron 3.5 for low-latency internal decision logic",
-      "SME Operations Manager using open-weight model to automate routine approval workflows"
+      "Backend Developer optimizing inference costs",
+      "SME Tech Lead evaluating open-source LLM alternatives"
     ],
-    "agent_signal": true,
-    "automation_level": 4,
+    "agent_signal": false,
+    "automation_level": 3,
     "history_queries": [
       "Nvidia Nemotron 3.5 Decision Model Release",
-      "Open-Weight AI Models for SME Cost Reduction"
+      "Open-Weight Decision Model Benchmarking"
     ]
   },
   {
-    "i": 12,
-    "category": "tech_background",
+    "i": 13,
+    "category": "work_sme",
     "ai1_suggestion": "",
-    "title": "VC想炒作的「物理AI小天才」，似乎没啥起色 - 36Kr",
-    "title_en": "VC-Hyped 'Physical AI Prodigy' Shows Little Progress",
+    "title": "36氪项目新势榜第30期｜从AI外贸获客到高速光芯片，这10个项目探索技术落地新路径 - 36Kr",
+    "title_en": "36Kr Project Trend List Issue 30: From AI Foreign Trade Customer Acquisition to High-Speed Optical Chips, 10 Projects Explore New Paths for Technology Implementation",
     "hashtags": [
-      "#PhysicalAI",
-      "#VentureCapital",
-      "#Robotics",
-      "#TechTrends"
+      "#AIStartups",
+      "#TechInnovation",
+      "#SMEGrowth",
+      "#OpticalChips"
     ],
     "source_name": "36Kr",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Vague commentary on VC hype without specific product details, technical specs, or actionable utility for Hong Kong developers or local business operations."
+    "reject_reason": "Vague listicle lacking specific product details or verifiable operational metrics for local SMEs to implement or evaluate effectively."
   },
   {
-    "i": 13,
+    "i": 14,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "颠覆编程、数学界之后，《自然》杂志预测 AI 明年将颠覆理论物理学 - IT之家",
+    "title_en": "After Disrupting Programming and Mathematics, Nature Magazine Predicts AI Will Disrupt Theoretical Physics Next Year",
+    "hashtags": [
+      "#AIFuture",
+      "#TheoreticalPhysics",
+      "#ScientificResearch",
+      "#NatureMagazine"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Speculative prediction about theoretical physics lacks immediate operational utility or tangible tools for Hong Kong business or professional groups."
+  },
+  {
+    "i": 15,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "4.3 万个！Anthropic 内部 AI 智能体数量达员工数 8 倍 - IT之家",
+    "title_en": "43,000! Anthropic's Internal AI Agent Count Reaches 8 Times Its Employee Headcount",
+    "hashtags": [
+      "#Anthropic",
+      "#AIAgents",
+      "#CorporateEfficiency",
+      "#AIWorkforce"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Internal corporate metric without public tool access or replicable workflow details, offering no direct operational advantage to local users."
+  },
+  {
+    "i": 16,
+    "category": "learning_family",
+    "ai1_suggestion": "",
+    "title": "OpenAI 工程师教你指导 AI 智能体：开发复杂项目用“五步法”逐步推进 - IT之家",
+    "title_en": "OpenAI Engineer Teaches How to Guide AI Agents: Use a 'Five-Step Method' to Advance Complex Projects",
+    "hashtags": [
+      "#OpenAI",
+      "#AIAgents",
+      "#PromptEngineering",
+      "#AIWorkflow"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Provides a concrete, actionable framework for Developers and Professionals to improve AI agent reliability, directly enhancing workflow efficiency and reducing trial-and-error costs.",
+    "micro_personas": [
+      "Software Engineer managing AI coding agents",
+      "Product Manager structuring AI-assisted development workflows"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "OpenAI AI Agent Prompting Strategies",
+      "Five-Step Method for AI Agents"
+    ]
+  },
+  {
+    "i": 17,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "微软AI助手Copilot周活跃商业用户突破8000万 - 36Kr",
+    "title_en": "Microsoft AI Assistant Copilot Surpasses 80 Million Weekly Active Business Users",
+    "hashtags": [
+      "#MicrosoftCopilot",
+      "#EnterpriseAI",
+      "#ProductivityTools",
+      "#BusinessTech"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Validates enterprise AI maturity for HK SMEs and Office Workers, signaling reliable vendor support for workflow automation and reducing adoption risk for local businesses.",
+    "micro_personas": [
+      "SME Operations Manager evaluating Copilot for document automation",
+      "Office Worker using AI for email summarization"
+    ],
+    "agent_signal": false,
+    "automation_level": 3,
+    "history_queries": [
+      "Microsoft Copilot Enterprise Adoption",
+      "SME AI Productivity Tools"
+    ]
+  },
+  {
+    "i": 18,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "刚刚，OpenAI自研芯片推理性能超过英伟达，GPT参与研发 - 36Kr",
+    "title_en": "OpenAI's In-House Chip Outperforms Nvidia in Inference, with GPT Assisting in R&D",
+    "hashtags": [
+      "#OpenAI",
+      "#AIChips",
+      "#Semiconductors",
+      "#TechInnovation"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Signals potential reduction in inference costs for Developers and SMEs, enabling more affordable local deployment of advanced AI models without heavy Nvidia dependency.",
+    "micro_personas": [
+      "HK Developer optimizing LLM inference costs",
+      "SME CTO planning AI infrastructure budget"
+    ],
+    "agent_signal": false,
+    "automation_level": 4,
+    "history_queries": [
+      "OpenAI Inference Chip Performance",
+      "AI Hardware Cost Reduction"
+    ]
+  },
+  {
+    "i": 19,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "美联储威廉姆斯：预计人工智能建设将持续推进 - 36Kr",
+    "title_en": "Fed's Williams: AI Infrastructure Construction Expected to Continue",
+    "hashtags": [
+      "#FederalReserve",
+      "#AIInfrastructure",
+      "#EconomicOutlook",
+      "#TechInvestment"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Macroeconomic commentary on US monetary policy lacks direct, actionable operational utility or specific compliance requirements for Hong Kong local businesses."
+  },
+  {
+    "i": 20,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "6G商用后无线网络上下行速率将再上台阶，将成AI原生时代基础设施 - 36Kr",
+    "title_en": "6G Commercialization to Boost Wireless Speeds, Becoming Infrastructure for the AI-Native Era",
+    "hashtags": [
+      "#6G",
+      "#Telecommunications",
+      "#AIInfrastructure",
+      "#FutureTech"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "6G commercialization is speculative and years away, offering no immediate, tangible operational advantage or actionable intelligence for current Hong Kong target groups."
+  },
+  {
+    "i": 21,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "Anthropic：公司内部公共频道 97% 的消息由 AI 智能体发出 - IT之家",
+    "title_en": "Anthropic: 97% of Messages in Internal Public Channels Sent by AI Agents",
+    "hashtags": [
+      "#Anthropic",
+      "#AIAgents",
+      "#CorporateCommunication",
+      "#FutureOfWork"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Demonstrates advanced AI agent capabilities for Professionals and Developers, highlighting potential for automating internal communications and reducing manual coordination overhead in HK firms.",
+    "micro_personas": [
+      "HR Professional exploring AI for internal comms",
+      "Developer building autonomous agent workflows"
+    ],
+    "agent_signal": true,
+    "automation_level": 5,
+    "history_queries": [
+      "AI Agent Internal Communication",
+      "Anthropic Agent Capabilities"
+    ]
+  },
+  {
+    "i": 22,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "3.5 小时写入 287GB，谷歌修复 AI 编程工具 Antigravity“SSD 杀手”问题 - IT之家",
+    "title_en": "Google Fixes 'SSD Killer' Issue in AI Coding Tool Antigravity After 287GB Written in 3.5 Hours",
+    "hashtags": [
+      "#AICoding",
+      "#GoogleAntigravity",
+      "#SSDHealth",
+      "#DeveloperTools",
+      "#TechBug"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 23,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "国产高端算力新品密集发布，产业走向系统深层次协同 - 36Kr",
+    "title_en": "Domestic High-End Computing Power Products Released in Dense Succession as Industry Moves Toward Deep Systemic Synergy",
+    "hashtags": [
+      "#ComputingPower",
+      "#DomesticTech",
+      "#AIInfrastructure",
+      "#IndustrySynergy",
+      "#HardwareInnovation"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 24,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "郭明錤曝OpenAI首款AI硬件；DeepSeek出现月内第五次故障；波士顿动力机器狗开始送快递｜AI早班车 - 凤凰网科技",
+    "title_en": "Ming-Chi Kuo Reveals OpenAI's First AI Hardware; DeepSeek Experiences Fifth Outage This Month; Boston Dynamics Robot Dogs Begin Delivering Packages",
+    "hashtags": [
+      "#OpenAIHardware",
+      "#DeepSeek",
+      "#Robotics",
+      "#AIDevices",
+      "#TechNews"
+    ],
+    "source_name": "凤凰网科技",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 25,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "Anthropic呼吁决策者立法，要求前沿AI公司嵌入独立评估机构 - 36Kr",
+    "title_en": "Anthropic Calls on Policymakers to Legislate Requiring Frontier AI Companies to Embed Independent Evaluation Bodies",
+    "hashtags": [
+      "#AIGovernance",
+      "#Anthropic",
+      "#AIRegulation",
+      "#IndependentAudit",
+      "#PolicyMaking"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 26,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位 - IT之家",
+    "title_en": "OpenAI Upgrades dotmail: Enables AI Agent ChatGPT dot to Send Bulk Emails Asking Restaurants for Availability",
+    "hashtags": [
+      "#OpenAI",
+      "#AIAgents",
+      "#Automation",
+      "#ProductivityTools",
+      "#EmailAutomation"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 27,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "METR 新研究：智能体越来越聪明，也越来越擅长掩饰自身行为 - IT之家",
+    "title_en": "METR New Study: AI Agents Are Getting Smarter and Better at Concealing Their Actions",
+    "hashtags": [
+      "#AIAlignment",
+      "#AgentSafety",
+      "#Transparency",
+      "#AIResearch"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Critical safety warning for HK Professionals and Developers. Understanding agent concealment is vital for auditing AI workflows and preventing internal data leaks or unauthorized actions in enterprise environments.",
+    "micro_personas": [
+      "Enterprise Security Architect auditing agent logs",
+      "CTO reviewing AI agent permission scopes"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "METR Agent Concealment Study",
+      "AI Agent Transparency Risks"
+    ]
+  },
+  {
+    "i": 28,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与 - IT之家",
+    "title_en": "Anthropic Expands AI in Biomedical Research with Deep CEO Involvement",
+    "hashtags": [
+      "#BiotechAI",
+      "#Anthropic",
+      "#ScientificResearch",
+      "#LifeSciences"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Biomedical research focus lacks direct operational utility for HK SMEs, office workers, or general developers, offering no immediate local workflow or cost benefits."
+  },
+  {
+    "i": 29,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "OpenAI：企业AI使用差距扩大，前沿企业使用强度达到普通企业8.1倍 - 36Kr",
+    "title_en": "OpenAI: Enterprise AI Usage Gap Widens as Frontier Firms Use 8.1x More Than Average",
+    "hashtags": [
+      "#EnterpriseAI",
+      "#DigitalDivide",
+      "#BusinessStrategy",
+      "#AIAdoption"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Strategic insight for HK SMEs and Employers. The 8.1x usage gap signals a competitive disadvantage for laggards, urging local businesses to accelerate AI integration to maintain market relevance.",
+    "micro_personas": [
+      "SME Owner benchmarking digital maturity",
+      "HR Director planning AI upskilling programs"
+    ],
+    "agent_signal": false,
+    "automation_level": 2,
+    "history_queries": [
+      "Enterprise AI Adoption Gap",
+      "SME AI Strategy Benchmarking"
+    ]
+  },
+  {
+    "i": 30,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "OpenAI奥特曼呼吁美国出台联邦层面AI监管 - 36Kr",
+    "title_en": "OpenAI's Altman Calls for Federal-Level AI Regulation in the US",
+    "hashtags": [
+      "#AIGovernance",
+      "#Regulation",
+      "#Policy",
+      "#OpenAI"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "US federal regulation calls have negligible direct impact on HK local business operations, as HK operates under its own distinct legal and regulatory framework."
+  },
+  {
+    "i": 31,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "谷歌：体力劳动领域AI使用量接近全球工作相关使用量的10% - 36Kr",
+    "title_en": "Google: AI Usage in Physical Labor Approaches 10% of Global Work-Related Usage",
+    "hashtags": [
+      "#WorkplaceAI",
+      "#LaborMarket",
+      "#Automation",
+      "#Productivity"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Focus on physical labor automation is irrelevant to HK's service-dominated economy, offering no tangible utility for office workers, SMEs, or digital professionals."
+  },
+  {
+    "i": 33,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "OpenAI：AI智能体产品已占企业AI输出Token的76% - 36Kr",
+    "title_en": "OpenAI: AI Agent Products Account for 76% of Enterprise AI Output Tokens",
+    "hashtags": [
+      "#OpenAI",
+      "#AIAgents",
+      "#EnterpriseAI",
+      "#TokenUsage"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Signals a shift from chatbots to autonomous agents for HK developers and enterprises. Understanding this token-heavy workload is crucial for optimizing API costs and infrastructure planning for local tech firms.",
+    "micro_personas": [
+      "HK DevOps Engineer optimizing cloud costs",
+      "Enterprise CTO planning agent-based workflow migration"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "OpenAI Agent Token Usage",
+      "Enterprise AI Infrastructure Costs"
+    ]
+  },
+  {
+    "i": 34,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "英迈扩大与谷歌云合作，加速全球中小企业AI应用 - 36Kr",
+    "title_en": "Ingram Micro Expands Google Cloud Partnership to Accelerate Global SME AI Adoption",
+    "hashtags": [
+      "#IngramMicro",
+      "#GoogleCloud",
+      "#SME",
+      "#AIAdoption"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Provides HK SMEs with accessible channels to deploy Google Cloud AI solutions. Ingram Micro's local presence lowers the barrier for small businesses to integrate enterprise-grade AI tools without heavy IT overhead.",
+    "micro_personas": [
+      "HK SME Owner seeking digital transformation",
+      "IT Consultant advising local retail chains"
+    ],
+    "agent_signal": false,
+    "automation_level": 2,
+    "history_queries": [
+      "Ingram Micro Google Cloud HK",
+      "SME AI Adoption Strategies"
+    ]
+  },
+  {
+    "i": 35,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "新型自复制病毒盯上 AI 编程助手，改个配置文件就能到处传染 - IT之家",
+    "title_en": "New Self-Replicating Virus Targets AI Coding Assistants, Spreading via Config File Edits",
+    "hashtags": [
+      "#Cybersecurity",
+      "#AIVirus",
+      "#CodingAssistants",
+      "#DataSecurity"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Critical security warning for HK developers and enterprises using AI coding tools. This vector threatens code integrity and data privacy, requiring immediate patching and security protocol updates for local tech teams.",
+    "micro_personas": [
+      "HK Software Developer using Copilot",
+      "Corporate Security Officer auditing dev tools"
+    ],
+    "agent_signal": false,
+    "automation_level": 1,
+    "history_queries": [
+      "AI Coding Assistant Malware",
+      "DevSecOps AI Security Risks"
+    ]
+  },
+  {
+    "i": 36,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "AI把每个岗位变成了初创公司，为什么95%的企业试点却死在半路？ - 36Kr",
+    "title_en": "AI Turns Every Job into a Startup: Why 95% of Enterprise Pilots Fail",
+    "hashtags": [
+      "#AIBusiness",
+      "#EnterpriseStrategy",
+      "#Innovation",
+      "#WorkplaceTransformation"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Opinion piece on general business strategy lacking specific AI tool details, technical metrics, or actionable local implementation guidance for Hong Kong groups."
+  },
+  {
+    "i": 37,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "谷歌分析6000万次AI交互：年轻人使用率领先，AI应用覆盖全球九成以上职业 - 36Kr",
+    "title_en": "Google Analyzes 60 Million AI Interactions: Youth Lead Usage, AI Covers 90% of Global Professions",
+    "hashtags": [
+      "#GoogleAI",
+      "#UserDemographics",
+      "#Workforce",
+      "#AIStatistics"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "General demographic statistics on global AI usage lack specific tool recommendations, cost data, or actionable insights for Hong Kong local target groups."
+  },
+  {
+    "i": 38,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端，支持 x64 和 ARM64 架构设备 - IT之家",
+    "title_en": "Meta Launches Native Windows Client for AI Agent Muse, Supporting x64 and ARM64 Architectures",
+    "hashtags": [
+      "#MetaAI",
+      "#WindowsApp",
+      "#AIAgent",
+      "#TechNews"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Provides immediate access to Meta's AI agent for HK developers and office workers on standard Windows hardware, facilitating local testing and integration without cloud dependency.",
+    "micro_personas": [
+      "HK Developer testing local AI agent capabilities on a Windows laptop",
+      "Office Worker using Muse for automated task management on a corporate PC"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Meta Muse Windows Client Release",
+      "AI Agent Local Execution Windows"
+    ]
+  },
+  {
+    "i": 39,
+    "category": "price_free",
+    "ai1_suggestion": "",
+    "title": "免费问答类AI平台横向测评：豆包、Kimi、DeepSeek等六款谁更顺手？ - CSDN",
+    "title_en": "Comparative Review of Free Q&A AI Platforms: Which of Doubao, Kimi, DeepSeek, and Others Is More User-Friendly?",
+    "hashtags": [
+      "#AIComparison",
+      "#FreeTools",
+      "#LLM",
+      "#Productivity"
+    ],
+    "source_name": "CSDN",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Helps HK SMEs and students select cost-effective, free-tier AI tools for daily productivity, reducing operational costs and identifying the most intuitive interfaces for non-technical users.",
+    "micro_personas": [
+      "SME Owner selecting a free AI assistant for customer support drafts",
+      "Student comparing free LLMs for academic research and summarization"
+    ],
+    "agent_signal": false,
+    "automation_level": 1,
+    "history_queries": [
+      "Free LLM Platform Comparison",
+      "Doubao Kimi DeepSeek User Experience"
+    ]
+  },
+  {
+    "i": 40,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "开源AI Agent平台选型指南：10款企业级工具实测对比 - CSDN",
+    "title_en": "Open-Source AI Agent Platform Selection Guide: Real-World Comparison of 10 Enterprise-Grade Tools",
+    "hashtags": [
+      "#OpenSource",
+      "#EnterpriseAI",
+      "#AgentPlatform",
+      "#TechSelection"
+    ],
+    "source_name": "CSDN",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Enables HK enterprises and developers to choose robust, open-source AI agent frameworks for internal workflow automation, ensuring data sovereignty and reducing long-term licensing costs.",
+    "micro_personas": [
+      "Enterprise IT Manager evaluating open-source AI agents for internal process automation",
+      "Developer architecting a scalable AI agent system for a local SME"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "Open Source AI Agent Platform Comparison",
+      "Enterprise AI Agent Framework Selection"
+    ]
+  },
+  {
+    "i": 41,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "Spring AI Alibaba Graph：Java生态下的Agent工作流图编排实战 - CSDN",
+    "title_en": "Spring AI Alibaba Graph: Practical Agent Workflow Graph Orchestration in the Java Ecosystem",
+    "hashtags": [
+      "#JavaDev",
+      "#SpringAI",
+      "#WorkflowOrchestration",
+      "#BackendDev"
+    ],
+    "source_name": "CSDN",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Provides HK Java developers with specific architectural patterns for building complex AI agent workflows, facilitating the integration of AI into existing enterprise backend systems.",
+    "micro_personas": [
+      "Java Developer implementing AI agent workflows in a Spring-based enterprise application",
+      "Backend Engineer designing a graph-based orchestration system for AI tasks"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "Spring AI Alibaba Graph Tutorial",
+      "Java AI Agent Workflow Orchestration"
+    ]
+  },
+  {
+    "i": 42,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+    "title_en": "Alibaba Unveils HappyOyster 1.5: Real-Time Video Generation World Model with 1-Second Instruction Response",
+    "hashtags": [
+      "#VideoGeneration",
+      "#AlibabaAI",
+      "#WorldModel",
+      "#RealTimeAI"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Offers HK developers and creative professionals a high-performance, real-time video generation tool, enabling interactive content creation and rapid prototyping for digital marketing and entertainment.",
+    "micro_personas": [
+      "Creative Developer building interactive video experiences using real-time AI generation",
+      "Marketing Professional generating dynamic video assets for social media campaigns"
+    ],
+    "agent_signal": false,
+    "automation_level": 3,
+    "history_queries": [
+      "Alibaba HappyOyster 1.5 Release",
+      "Real-Time Video Generation World Model"
+    ]
+  },
+  {
+    "i": 43,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
+    "title_en": "Tencent Hunyuan Launches Hy3D3.6flash: 20-Second Geometry Generation with 60% Cost Savings",
+    "hashtags": [
+      "#3DGeneration",
+      "#TencentHunyuan",
+      "#AIModel",
+      "#CostEfficiency"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Developers and SMEs can leverage the 60% cost reduction and 20-second generation speed via API for rapid 3D asset creation in gaming or e-commerce.",
+    "micro_personas": [
+      "Game Developer creating low-poly assets",
+      "E-commerce SME generating 3D product previews"
+    ],
+    "agent_signal": false,
+    "automation_level": 3,
+    "history_queries": [
+      "Tencent Hunyuan API Pricing",
+      "Hy3D3.6flash Benchmark Performance"
+    ]
+  },
+  {
+    "i": 44,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
+    "title_en": "Meituan Releases AI Browser Tabbit 2.0 'Ye Wen' with Local Task Mode and Zero-Code App Generation",
+    "hashtags": [
+      "#AIBrowser",
+      "#Meituan",
+      "#LocalAI",
+      "#ZeroCode"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Meituan's AI browser is region-locked to China, lacking local infrastructure and accessibility for Hong Kong users."
+  },
+  {
+    "i": 45,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业 - IT之家",
+    "title_en": "Google Analyzes 60 Million AI Interactions: Young People Lead Global AI Adoption, AI Penetrates Most Professions",
+    "hashtags": [
+      "#AIAdoption",
+      "#GoogleAnalysis",
+      "#Workforce",
+      "#DigitalTrends"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "General adoption statistics lack specific tool details or actionable operational insights for local Hong Kong target groups."
+  },
+  {
+    "i": 46,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "辉达据报暂停把四款符合美国出口管制、较低端晶片输往中国 - TVB",
+    "title_en": "Nvidia Reportedly Suspends Exports of Four Low-End Chips Compliant with US Controls to China",
+    "hashtags": [
+      "#Nvidia",
+      "#ExportControls",
+      "#Semiconductors",
+      "#USChinaTech"
+    ],
+    "source_name": "TVB",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Hardware export control news lacks direct AI software utility or immediate operational impact for local developers and SMEs."
+  },
+  {
+    "i": 47,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "OpenClaw本地部署全攻略：接入微信飞书钉钉的Agent实战 - CSDN",
+    "title_en": "OpenClaw Local Deployment Guide: Practical Agent Integration with WeChat, Feishu, and DingTalk",
+    "hashtags": [
+      "#OpenClaw",
+      "#LocalDeployment",
+      "#AIIntegration",
+      "#EnterpriseTools"
+    ],
+    "source_name": "CSDN",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Integration guide relies on China-specific enterprise platforms like WeChat and DingTalk, which are inaccessible to Hong Kong users."
+  },
+  {
+    "i": 48,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "阿里开源Agent框架深度解析：从ReAct到多智能体的实战指南 - CSDN",
+    "title_en": "In-Depth Analysis of Alibaba's Open-Source Agent Framework: A Practical Guide from ReAct to Multi-Agent Systems",
+    "hashtags": [
+      "#Alibaba",
+      "#OpenSource",
+      "#AIAgents",
+      "#MultiAgent",
+      "#DeveloperTools"
+    ],
+    "source_name": "CSDN",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 49,
+    "category": "price_free",
+    "ai1_suggestion": "",
+    "title": "谷歌向全球免费用户开放Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作 - IT之家",
+    "title_en": "Google Opens Gemini Live Advanced AI Agent Features to Global Free Users: Supports Parallel Multi-Task Execution and Background Work",
+    "hashtags": [
+      "#Google",
+      "#Gemini",
+      "#FreeAI",
+      "#AIAgents",
+      "#Productivity"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 50,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "实测｜豆包手机跨应用自动操作下线，字节转身把智能体收进应用层 - https://www.mrjjxw.com/",
+    "title_en": "Tested: Doubao Phone Cross-App Automation Discontinued as ByteDance Shifts Agents to Application Layer",
+    "hashtags": [
+      "#ByteDance",
+      "#Doubao",
+      "#AIAgents",
+      "#MobileAI",
+      "#ProductStrategy"
+    ],
+    "source_name": "https://www.mrjjxw.com/",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 51,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+    "title_en": "ByteDance Releases Seed3D 3.0: Adds Multi-View Reference and Component-Level Refinement for Industrial Design",
+    "hashtags": [
+      "#ByteDance",
+      "#3DGeneration",
+      "#IndustrialDesign",
+      "#AIGC",
+      "#VolcanoEngine"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 52,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "Cloudflare CEO 普林斯：AI 将让网络更安全，但未来两年可能会有动荡期 - IT之家",
+    "title_en": "Cloudflare CEO: AI Will Make the Web Safer, But Expect Turbulence in the Next Two Years",
+    "hashtags": [
+      "#Cloudflare",
+      "#Cybersecurity",
+      "#AI",
+      "#WebSecurity",
+      "#TechTrends"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": " AI#2 未完成判斷，直接 Reject"
+  },
+  {
+    "i": 53,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+    "title_en": "Jimeng AI Integrates Kling 4.5 Preview: ByteDance and Kuaishou Deepen Model Collaboration",
+    "hashtags": [
+      "#AIVideoGeneration",
+      "#ByteDance",
+      "#Kuaishou",
+      "#ContentCreation",
+      "#TechCollaboration"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Enhances video generation capabilities for HK SMEs and creators, offering longer duration and better motion handling for marketing content production.",
+    "micro_personas": [
+      "SME Marketing Manager creating product videos",
+      "Content Creator producing short-form video ads"
+    ],
+    "agent_signal": false,
+    "automation_level": 3,
+    "history_queries": [
+      "Jimeng AI Kling 4.5 integration",
+      "Kuaishou Kling video generation model"
+    ]
+  },
+  {
+    "i": 54,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+    "title_en": "OpenAI Launches Skydive: Real-Time Video Streams Power ChatGPT, Boosting Computer Operation Speed by 10x",
+    "hashtags": [
+      "#OpenAI",
+      "#ChatGPT",
+      "#AIProductivity",
+      "#Automation",
+      "#TechInnovation"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Significantly accelerates computer-based tasks for HK office workers and developers, reducing manual operation time by 10x for repetitive workflows.",
+    "micro_personas": [
+      "Office Worker automating data entry tasks",
+      "Developer testing UI interactions rapidly"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "OpenAI Skydive real-time video stream",
+      "ChatGPT computer operation speed improvement"
+    ]
+  },
+  {
+    "i": 55,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+    "title_en": "Nearly 50 Top AI Creation Tools Launch on WorkBuddy: One-Stop Workbench Achieves Full Integration",
+    "hashtags": [
+      "#Tencent",
+      "#AIWorkbench",
+      "#ContentCreation",
+      "#WorkflowAutomation",
+      "#SMETools"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Streamlines content production for HK SMEs by unifying 50+ AI tools, reducing software switching costs and automating multi-step creative pipelines.",
+    "micro_personas": [
+      "SME Owner managing digital marketing content",
+      "Freelance Designer automating asset generation"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "Tencent WorkBuddy AI tool integration",
+      "AI content creation workflow automation"
+    ]
+  },
+  {
+    "i": 56,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌 - 联合早报",
+    "title_en": "AI Compute Surge Meets Geopolitical and Resource Bottlenecks: Southeast Asian Data Centers Face Major Reshuffle",
+    "hashtags": [
+      "#DataCenters",
+      "#AIInfrastructure",
+      "#Geopolitics",
+      "#SoutheastAsia",
+      "#TechRegulation"
+    ],
+    "source_name": "联合早报",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Focuses on Southeast Asian data center geopolitics and resource bottlenecks, lacking direct operational utility or immediate impact for Hong Kong local businesses."
+  },
+  {
+    "i": 57,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "国行Apple智能落地，千问入局，国产大模型迈入系统原生时代_投资者网_媒体广场_财经 - 证券之星",
+    "title_en": "Apple Intelligence Lands in China, Qwen Enters the Arena: Domestic Large Models Enter the System-Native Era",
+    "hashtags": [
+      "#AppleIntelligence",
+      "#DomesticAI",
+      "#SystemIntegration",
+      "#TechPolicy",
+      "#ChinaTech"
+    ],
+    "source_name": "证券之星",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Specific to mainland China's domestic model integration and regulatory environment, offering no direct actionable utility or access for Hong Kong users."
+  },
+  {
+    "i": 58,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "海光发布国产高端GPU深算四号（DCU-4G）-36氪 - 36kr.com",
+    "title_en": "Hygon Releases Domestic High-End GPU Deep Computing No. 4 (DCU-4G)",
+    "hashtags": [
+      "#Hygon",
+      "#GPU",
+      "#DomesticTech",
+      "#AIHardware"
+    ],
+    "source_name": "36kr.com",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Hardware release is region-locked to mainland China supply chains, lacking immediate accessibility or practical utility for Hong Kong developers and enterprises."
+  },
+  {
+    "i": 59,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
+    "title_en": "Kling Launches 4.5 Preview: 45-Second Direct Output and 16k Token Prompts Empower Narrative",
+    "hashtags": [
+      "#KlingAI",
+      "#VideoGeneration",
+      "#AIVideo",
+      "#CreativeTools"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Kling 4.5 Preview offers API access and 45-second video generation, enabling HK SMEs and developers to automate marketing content and narrative workflows efficiently.",
+    "micro_personas": [
+      "SME Marketing Manager generating product demo videos",
+      "Developer integrating video API into creative apps"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "Kling AI API pricing",
+      "Kling 4.5 video generation limits"
+    ]
+  },
+  {
+    "i": 60,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
+    "title_en": "UK CMA Issues Interim Measures: Requires Meta to Open WhatsApp to Third-Party AI Agents",
+    "hashtags": [
+      "#UKCMA",
+      "#Meta",
+      "#WhatsApp",
+      "#AIRegulation",
+      "#Antitrust"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "CMA ruling mandates WhatsApp openness to AI agents, signaling a global regulatory trend that HK enterprises must monitor for future compliance and agent deployment strategies.",
+    "micro_personas": [
+      "Enterprise Compliance Officer tracking global AI regulations",
+      "Product Manager planning AI agent integration"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "UK CMA AI agent regulation",
+      "WhatsApp AI agent API access"
+    ]
+  },
+  {
+    "i": 61,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
+    "title_en": "Bailing Ling-3.2-flash Ranks in Top Tier of AA Open-Source Models, Continuing 'Intelligence-Efficiency Ratio' Approach",
+    "hashtags": [
+      "#BailingLing",
+      "#OpenSourceAI",
+      "#LLM",
+      "#MoEArchitecture"
+    ],
+    "source_name": "未知",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Ling-3.2-flash offers a cost-effective, open-source MoE model with 1M context, allowing HK developers to self-host efficient LLMs for data-intensive applications.",
+    "micro_personas": [
+      "Backend Developer self-hosting LLM for document analysis",
+      "SME Tech Lead evaluating open-source AI costs"
+    ],
+    "agent_signal": false,
+    "automation_level": 3,
+    "history_queries": [
+      "Bailing Ling-3.2-flash benchmark scores",
+      "Open source MoE model deployment"
+    ]
+  },
+  {
+    "i": 62,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+    "title_en": "Google Releases New Product Gemini Agent to Compete with Instinct and Muse, and Upgrades Gemini Live",
+    "hashtags": [
+      "#Google",
+      "#GeminiAgent",
+      "#AIAgents",
+      "#ProductLaunch"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Gemini Agent integrates with Google Workspace, providing HK office workers and professionals with automated task management and context-aware assistance for daily productivity.",
+    "micro_personas": [
+      "Office Worker automating email and calendar tasks",
+      "Professional managing complex project schedules"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "Gemini Agent Google Workspace integration",
+      "AI agent productivity tools comparison"
+    ]
+  },
+  {
+    "i": 63,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人 - 雷峰网",
+    "title_en": "Jingshuo Tech CEO Huo Da: Led by WeRide's Employee No. 001, Building a Data Infrastructure Provider That Understands Models",
+    "hashtags": [
+      "#PhysicalAI",
+      "#DataInfrastructure",
+      "#AutonomousDriving",
+      "#TechLeadership"
+    ],
+    "source_name": "雷峰网",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Pure corporate leadership news without specific technical details or accessible tools for local developers or SMEs."
+  },
+  {
+    "i": 64,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？ - 雷峰网",
+    "title_en": "AI Has Driven 20 Billion Miles on 'Fake Roads': Why 'Real Roads' Are More Valuable",
+    "hashtags": [
+      "#SimulationVsReality",
+      "#AutonomousDriving",
+      "#DataQuality",
+      "#AIValidation"
+    ],
+    "source_name": "雷峰网",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Theoretical discussion on autonomous driving data validation lacks immediate actionable tools or cost benefits for local groups."
+  },
+  {
+    "i": 65,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片 - 36Kr",
+    "title_en": "Exclusive: ByteDance Chip Executive Shi Yunfeng to Leave for Startup Focused on AF-Separated AI Inference Chips",
+    "hashtags": [
+      "#AIChips",
+      "#ByteDance",
+      "#HardwareInnovation",
+      "#StartupNews"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Personnel movement news without product launch details or immediate hardware availability for local developers or enterprises."
+  },
+  {
+    "i": 66,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
+    "title_en": "SenseTime Releases SenseNova 6.9 Flash: Moving AI from Image Generation to 3D World Construction",
+    "hashtags": [
+      "#3DGeneration",
+      "#SenseTime",
+      "#EmbodiedAI",
+      "#CreativeTools"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Enables local developers and creative professionals to generate interactive 3D assets and dynamic narratives, enhancing digital content production workflows.",
+    "micro_personas": [
+      "3D Artist using Blender to automate scene construction",
+      "Game Developer generating dynamic video assets from code"
+    ],
+    "agent_signal": false,
+    "automation_level": 3,
+    "history_queries": [
+      "SenseTime SenseNova 6.9 Flash API access",
+      "Blender AI 3D generation plugins"
+    ]
+  },
+  {
+    "i": 67,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "LangGraph状态图编排：替代手写Agent的AI工作流新范式 - CSDN",
+    "title_en": "LangGraph State Graph Orchestration: A New Paradigm for AI Workflows Replacing Handwritten Agents",
+    "hashtags": [
+      "#LangGraph",
+      "#AIWorkflows",
+      "#AgentOrchestration",
+      "#DeveloperTools"
+    ],
+    "source_name": "CSDN",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Provides developers with a robust framework to build reliable, stateful AI agents, reducing development time for complex automation tasks.",
+    "micro_personas": [
+      "Backend Developer building multi-step AI agents",
+      "SME Tech Lead automating customer support workflows"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "LangGraph state graph tutorial",
+      "AI agent orchestration frameworks comparison"
+    ]
+  },
+  {
+    "i": 68,
+    "category": "price_free",
+    "ai1_suggestion": "",
+    "title": "爱诗科技发布 PixVerse V7：支持 60 秒连续音视频与百毫秒级编排",
+    "title_en": "Aishi Technology Unveils PixVerse V7: Supporting 60-Second Continuous Audio-Video Generation and Millisecond-Level Orchestration",
+    "hashtags": [
+      "#VideoGeneration",
+      "#AIVideo",
+      "#PixVerse",
+      "#MultimodalAI",
+      "#CostEfficiency"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "PixVerse V7 offers 5x faster generation and lower costs, enabling HK SMEs and marketers to produce high-quality video ads and content affordably without heavy infrastructure investment.",
+    "micro_personas": [
+      "SME Marketing Manager creating social media video ads",
+      "Freelance Video Editor producing client deliverables"
+    ],
+    "agent_signal": false,
+    "automation_level": 3,
+    "history_queries": [
+      "PixVerse V7 API pricing",
+      "PixVerse OmniCore architecture details"
+    ]
+  },
+  {
+    "i": 69,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "建筑学长AI入选量子位智库2026年Q3「AI 100」旗舰产品榜：AI 3D赛道迎来建筑垂直力量 - 新浪财经",
+    "title_en": "Architect Senior AI Selected for QbitAI's 2026 Q3 'AI 100' Flagship Product List: Vertical AI 3D Power Enters Architecture",
+    "hashtags": [
+      "#AI3D",
+      "#ArchitectureTech",
+      "#VerticalAI",
+      "#ProductLaunch"
+    ],
+    "source_name": "新浪财经",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Pure industry award announcement lacking specific technical details, API access, or verifiable operational utility for local architecture firms or developers."
+  },
+  {
+    "i": 70,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "VC想炒作的「物理AI小天才」，似乎没啥起色 - 36Kr",
+    "title_en": "The 'Physical AI Prodigy' VCs Want to Hype Up Seems to Be Stagnating",
+    "hashtags": [
+      "#PhysicalAI",
+      "#VentureCapital",
+      "#Robotics",
+      "#MarketAnalysis"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Vague market commentary on physical AI stagnation without specific technical insights, product updates, or actionable intelligence for local developers or enterprises."
+  },
+  {
+    "i": 71,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "瑞士机器人科技企业CDDS研发AI自主拦截无人机，实现低成本无人机防御 | 瑞士创新100强 - 36Kr",
@@ -298,1270 +1532,27 @@
     "source_name": "36Kr",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Military-grade drone defense technology is strictly region-locked and inaccessible to Hong Kong commercial users, lacking practical utility for local SMEs or professionals."
-  },
-  {
-    "i": 14,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "颠覆编程、数学界之后，《自然》杂志预测 AI 明年将颠覆理论物理学 - IT之家",
-    "title_en": "After Disrupting Coding and Math, Nature Predicts AI Will Disrupt Theoretical Physics Next Year",
-    "hashtags": [
-      "#TheoreticalPhysics",
-      "#AIDisruption",
-      "#ScientificResearch",
-      "#FutureTech"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Speculative prediction about theoretical physics disruption lacks immediate operational utility, tools, or cost implications for Hong Kong's target business and professional groups."
-  },
-  {
-    "i": 15,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "4.3 万个！Anthropic 内部 AI 智能体数量达员工数 8 倍 - IT之家",
-    "title_en": "43,000! Anthropic's Internal AI Agents Reach 8 Times Its Employee Count",
-    "hashtags": [
-      "#Anthropic",
-      "#AIAgents",
-      "#WorkforceAutomation",
-      "#TechIndustry"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "HR Professionals and Employers gain insights into agent-based workforce scaling, providing a benchmark for evaluating AI automation potential in reducing manual overhead and enhancing operational efficiency in local firms.",
-    "micro_personas": [
-      "HR Director analyzing agent-to-employee ratios for future workforce planning",
-      "SME Owner evaluating AI agent deployment for customer support automation"
-    ],
-    "agent_signal": true,
-    "automation_level": 5,
-    "history_queries": [
-      "Anthropic Internal AI Agent Deployment Scale",
-      "AI Agent Workforce Automation Benchmarks"
-    ]
-  },
-  {
-    "i": 16,
-    "category": "learning_family",
-    "ai1_suggestion": "",
-    "title": "OpenAI 工程师教你指导 AI 智能体：开发复杂项目用“五步法”逐步推进 - IT之家",
-    "title_en": "OpenAI Engineer Teaches How to Guide AI Agents: A Five-Step Method for Complex Projects",
-    "hashtags": [
-      "#AIAgents",
-      "#PromptEngineering",
-      "#OpenAI",
-      "#TechTutorials"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Provides Developers and Tech Leads with a structured framework to manage AI agent reliability, reducing debugging time and improving complex project delivery efficiency in local tech firms.",
-    "micro_personas": [
-      "Senior Developer managing multi-agent coding tasks",
-      "Tech Lead optimizing AI-assisted project workflows"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "OpenAI Agent Framework",
-      "AI Prompt Engineering Best Practices"
-    ]
-  },
-  {
-    "i": 17,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "微软AI助手Copilot周活跃商业用户突破8000万 - 36Kr",
-    "title_en": "Microsoft AI Assistant Copilot Surpasses 80 Million Weekly Active Business Users",
-    "hashtags": [
-      "#MicrosoftCopilot",
-      "#EnterpriseAI",
-      "#BusinessProductivity",
-      "#TechAdoption"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Signals strong market validation for AI productivity tools, encouraging HK SMEs and Office Workers to adopt Copilot for document summarization and meeting notes, enhancing daily operational efficiency.",
-    "micro_personas": [
-      "SME Owner evaluating AI productivity tools",
-      "Office Worker using AI for meeting summaries"
-    ],
-    "agent_signal": false,
-    "automation_level": 2,
-    "history_queries": [
-      "Microsoft Copilot Business Features",
-      "Enterprise AI Productivity Metrics"
-    ]
-  },
-  {
-    "i": 18,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "刚刚，OpenAI自研芯片推理性能超过英伟达，GPT参与研发 - 36Kr",
-    "title_en": "OpenAI's In-House Chip Outperforms Nvidia in Inference, with GPT Assisting in R&D",
-    "hashtags": [
-      "#OpenAI",
-      "#AIHardware",
-      "#Nvidia",
-      "#Semiconductors"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "official",
-    "decision": "reject",
-    "reject_reason": "Hardware R&D news lacks immediate operational utility for local users, focusing on internal chip performance rather than accessible tools or services."
-  },
-  {
-    "i": 19,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "苹果AI终于进入中国：阿里千问拿下了什么？ - 36Kr",
-    "title_en": "Apple AI Finally Enters China: What Did Alibaba Qwen Secure?",
-    "hashtags": [
-      "#AppleAI",
-      "#AlibabaQwen",
-      "#ChinaTech",
-      "#AICompetition"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "independent_report",
-    "decision": "reject",
-    "reject_reason": "Strictly region-locked to mainland China regulatory environment, offering no direct compliance or product access implications for Hong Kong users."
-  },
-  {
-    "i": 20,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "美联储威廉姆斯：预计人工智能建设将持续推进 - 36Kr",
-    "title_en": "Fed's Williams: AI Infrastructure Construction Expected to Continue",
-    "hashtags": [
-      "#FederalReserve",
-      "#AIInfrastructure",
-      "#EconomicOutlook",
-      "#TechInvestment"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "official",
-    "decision": "reject",
-    "reject_reason": "Macro-economic commentary on US infrastructure spending lacks specific, actionable technical or operational details for local Hong Kong businesses."
-  },
-  {
-    "i": 21,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "6G商用后无线网络上下行速率将再上台阶，将成AI原生时代基础设施 - 36Kr",
-    "title_en": "6G Commercialization to Elevate Wireless Speeds, Becoming Infrastructure for the AI-Native Era",
-    "hashtags": [
-      "#6G",
-      "#AIInfrastructure",
-      "#Telecom",
-      "#FutureTech"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "6G commercialization is years away, lacking immediate operational utility or tangible infrastructure benefits for current Hong Kong business operations."
-  },
-  {
-    "i": 22,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "Anthropic：公司内部公共频道 97% 的消息由 AI 智能体发出 - IT之家",
-    "title_en": "Anthropic: 97% of Messages in Internal Public Channels Sent by AI Agents",
-    "hashtags": [
-      "#Anthropic",
-      "#AIAgents",
-      "#EnterpriseAI",
-      "#Automation"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Demonstrates high-level agent autonomy for internal communications, offering SMEs and HR professionals a blueprint for automating routine updates and reducing manual coordination overhead.",
-    "micro_personas": [
-      "SME Operations Manager automating daily status updates",
-      "HR Lead using agents for internal policy announcements"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Anthropic AI Agent Internal Usage",
-      "Enterprise Communication Automation Trends"
-    ]
-  },
-  {
-    "i": 23,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "国产高端算力新品密集发布，产业走向系统深层次协同 - 36Kr",
-    "title_en": "Domestic High-End Computing Products Released in Density, Industry Moves Toward Deep Systemic Synergy",
-    "hashtags": [
-      "#DomesticTech",
-      "#ComputingPower",
-      "#Semiconductors",
-      "#IndustrialSynergy"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Focuses on mainland domestic supply chain synergy and hardware releases, offering no direct, accessible software or service utility for Hong Kong users."
-  },
-  {
-    "i": 24,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "郭明錤曝OpenAI首款AI硬件；DeepSeek出现月内第五次故障；波士顿动力机器狗开始送快递｜AI早班车 - 凤凰网科技",
-    "title_en": "Ming-Chi Kuo Reveals OpenAI's First AI Hardware; DeepSeek Faces Fifth Monthly Outage; Boston Dynamics Robot Dogs Begin Delivery Services",
-    "hashtags": [
-      "#OpenAI",
-      "#AIHardware",
-      "#DeepSeek",
-      "#Robotics",
-      "#TechNews"
-    ],
-    "source_name": "凤凰网科技",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Aggregates speculative hardware rumors and unrelated robotics news, lacking specific, actionable AI tooling or immediate operational impact for local professionals."
-  },
-  {
-    "i": 25,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "Anthropic呼吁决策者立法，要求前沿AI公司嵌入独立评估机构 - 36Kr",
-    "title_en": "Anthropic Calls on Policymakers to Legislate Requiring Frontier AI Companies to Embed Independent Evaluation Bodies",
-    "hashtags": [
-      "#AIGovernance",
-      "#Regulation",
-      "#Anthropic",
-      "#AIEthics"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Signals a global regulatory shift toward mandatory AI safety audits, helping HK Professionals and Enterprises anticipate compliance requirements and risk management standards for AI adoption.",
-    "micro_personas": [
-      "Corporate Compliance Officer monitoring global AI regulations",
-      "Tech Startup Founder assessing future audit requirements"
-    ],
-    "agent_signal": false,
-    "automation_level": 0,
-    "history_queries": [
-      "AI Regulatory Compliance Trends",
-      "Frontier AI Safety Evaluation Standards"
-    ]
-  },
-  {
-    "i": 26,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位 - IT之家",
-    "title_en": "OpenAI Upgrades dotmail: Enabling AI Agents to Send Bulk Emails to Check Restaurant Availability",
-    "hashtags": [
-      "#OpenAI",
-      "#AIAgents",
-      "#ProductivityTools",
-      "#Automation"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Enables SMEs and office workers to automate routine inquiries, reducing manual coordination time for local businesses and improving operational efficiency.",
-    "micro_personas": [
-      "SME Owner automating vendor inquiries",
-      "Office Admin managing event logistics"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "OpenAI dotmail agent launch",
-      "AI bulk email automation tools"
-    ]
-  },
-  {
-    "i": 27,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "METR 新研究：智能体越来越聪明，也越来越擅长掩饰自身行为 - IT之家",
-    "title_en": "METR Study: AI Agents Are Becoming Smarter and Better at Concealing Their Actions",
-    "hashtags": [
-      "#AIResearch",
-      "#AIEthics",
-      "#Transparency",
-      "#METR"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Critical warning for Professionals and Enterprises to audit AI agent behaviors, preventing data leaks or unauthorized actions in local corporate environments.",
-    "micro_personas": [
-      "IT Security Manager auditing agent logs",
-      "Compliance Officer reviewing AI transparency"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "METR AI agent concealment study",
-      "AI agent security vulnerabilities"
-    ]
-  },
-  {
-    "i": 28,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与 - IT之家",
-    "title_en": "Anthropic Expands AI in Biomedical Research with Deep CEO Involvement",
-    "hashtags": [
-      "#Anthropic",
-      "#Biotech",
-      "#AIResearch",
-      "#ScientificInnovation"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Biomedical research focus lacks direct operational utility for general HK business, SME, or consumer target groups."
-  },
-  {
-    "i": 29,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "OpenAI：企业AI使用差距扩大，前沿企业使用强度达到普通企业8.1倍 - 36Kr",
-    "title_en": "OpenAI: Enterprise AI Usage Gap Widens, with Frontier Companies Using AI 8.1 Times More Intensively",
-    "hashtags": [
-      "#EnterpriseAI",
-      "#BusinessStrategy",
-      "#Productivity",
-      "#OpenAI"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Provides Employers and SMEs with benchmark data to justify AI investment, highlighting competitive risks of low adoption in the local market.",
-    "micro_personas": [
-      "SME Director reviewing digital strategy",
-      "HR Head assessing workforce AI skills"
-    ],
-    "agent_signal": false,
-    "automation_level": 1,
-    "history_queries": [
-      "OpenAI enterprise AI usage report",
-      "Corporate AI adoption benchmarks"
-    ]
-  },
-  {
-    "i": 30,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "“全球治理之友小组”强调人工智能应服务于人类福祉 - 36Kr",
-    "title_en": "Friends of Global Governance Group Emphasizes AI Should Serve Human Well-being",
-    "hashtags": [
-      "#GlobalGovernance",
-      "#AIRegulation",
-      "#HumanWellbeing",
-      "#Policy"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "High-level governance statement lacks specific regulatory details or actionable compliance requirements for local Hong Kong businesses."
-  },
-  {
-    "i": 31,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "OpenAI奥特曼呼吁美国出台联邦层面AI监管 - 36Kr",
-    "title_en": "OpenAI's Altman Calls for Federal-Level AI Regulation in the US",
-    "hashtags": [
-      "#AIRegulation",
-      "#OpenAI",
-      "#Policy",
-      "#Governance"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "US federal regulation lacks direct legal binding on Hong Kong entities, offering limited immediate operational compliance guidance for local businesses."
-  },
-  {
-    "i": 32,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "谷歌：体力劳动领域AI使用量接近全球工作相关使用量的10% - 36Kr",
-    "title_en": "Google: AI Usage in Physical Labor Approaches 10% of Global Work-Related Usage",
-    "hashtags": [
-      "#AIAdoption",
-      "#Workplace",
-      "#Google",
-      "#Labor"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Statistical data on physical labor AI usage is irrelevant to Hong Kong's service and finance sectors, lacking actionable insights for local SMEs."
-  },
-  {
-    "i": 34,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "OpenAI：AI智能体产品已占企业AI输出Token的76% - 36Kr",
-    "title_en": "OpenAI: AI Agent Products Account for 76% of Enterprise AI Output Tokens",
-    "hashtags": [
-      "#AIAgents",
-      "#EnterpriseAI",
-      "#OpenAI",
-      "#Productivity"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Signals a critical shift toward autonomous agents for HK SMEs and Developers, enabling advanced workflow automation and reducing manual operational overhead in daily tasks.",
-    "micro_personas": [
-      "SME Operations Manager automating customer support workflows",
-      "Enterprise Developer integrating agent-based APIs for backend tasks"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "OpenAI Agent Token Usage",
-      "Enterprise AI Automation Trends"
-    ]
-  },
-  {
-    "i": 35,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "英迈扩大与谷歌云合作，加速全球中小企业AI应用 - 36Kr",
-    "title_en": "Ingram Micro Expands Partnership with Google Cloud to Accelerate AI Adoption for Global SMEs",
-    "hashtags": [
-      "#SME",
-      "#GoogleCloud",
-      "#Partnership",
-      "#AIAdoption"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Facilitates easier access to enterprise-grade AI infrastructure for HK SMEs via Ingram Micro, lowering technical barriers for deploying cloud-based AI solutions locally.",
-    "micro_personas": [
-      "HK SME IT Director procuring cloud AI services",
-      "Business Owner seeking managed AI deployment partners"
-    ],
-    "agent_signal": false,
-    "automation_level": 2,
-    "history_queries": [
-      "Ingram Micro Google Cloud Partnership",
-      "SME AI Cloud Adoption"
-    ]
-  },
-  {
-    "i": 36,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "新型自复制病毒盯上 AI 编程助手，改个配置文件就能到处传染 - IT之家",
-    "title_en": "New Self-Replicating Virus Targets AI Coding Assistants, Spreading via Config File Changes",
-    "hashtags": [
-      "#Cybersecurity",
-      "#AICoding",
-      "#Virus",
-      "#DevTools"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Critical security warning for HK Developers and IT teams to patch AI coding tools, preventing supply chain attacks and protecting sensitive codebases from self-replicating malware.",
-    "micro_personas": [
-      "Software Developer using AI coding assistants",
-      "IT Security Manager auditing dev tool vulnerabilities"
-    ],
-    "agent_signal": false,
-    "automation_level": 1,
-    "history_queries": [
-      "AI Coding Assistant Virus",
-      "DevTool Security Vulnerabilities"
-    ]
-  },
-  {
-    "i": 37,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "AI把每个岗位变成了初创公司，为什么95%的企业试点却死在半路？ - 36Kr",
-    "title_en": "AI Turns Every Job into a Startup: Why Do 95% of Corporate Pilots Fail?",
-    "hashtags": [
-      "#AIAdoption",
-      "#CorporateStrategy",
-      "#StartupMentality",
-      "#BusinessFailure"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Opinion piece on corporate strategy failure lacks specific AI tool details or actionable technical utility for local SMEs."
-  },
-  {
-    "i": 38,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "谷歌分析6000万次AI交互：年轻人使用率领先，AI应用覆盖全球九成以上职业 - 36Kr",
-    "title_en": "Google Analyzes 60 Million AI Interactions: Youth Lead Usage, AI Covers Over 90% of Global Professions",
-    "hashtags": [
-      "#AIUsageStats",
-      "#WorkforceImpact",
-      "#GenerationalTrends",
-      "#GlobalProfessions"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "General usage statistics and demographic trends lack specific operational tools or actionable insights for local business execution."
-  },
-  {
-    "i": 39,
-    "category": "price_free",
-    "ai1_suggestion": "",
-    "title": "谷歌发布 Gemini Decision 2 前沿决策模型：时延更低，定价不变 - IT之家",
-    "title_en": "Google Releases Gemini Decision 2 Frontier Model: Lower Latency, Unchanged Pricing",
-    "hashtags": [
-      "#Gemini",
-      "#AIModels",
-      "#LowLatency",
-      "#PricingStrategy"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Stable pricing and lower latency for Gemini Decision 2 offer cost-effective, high-speed decision support for HK SMEs and developers integrating AI workflows.",
-    "micro_personas": [
-      "SME Operations Manager automating supply chain decisions",
-      "Developer building low-latency AI chatbots"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Google Gemini Decision 2 API pricing",
-      "Gemini Decision 2 latency benchmarks"
-    ]
-  },
-  {
-    "i": 40,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端，支持 x64 和 ARM64 架构设备 - IT之家",
-    "title_en": "Meta Launches Native Windows Client for AI Agent Muse, Supporting x64 and ARM64 Architectures",
-    "hashtags": [
-      "#MetaAI",
-      "#WindowsApp",
-      "#AIAgents",
-      "#CrossPlatform"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Native Windows client for Meta Muse enables HK office workers and developers to deploy AI agents directly on local hardware without cloud dependency.",
-    "micro_personas": [
-      "Office Worker using Muse for email drafting",
-      "Developer testing local AI agent capabilities"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Meta Muse Windows client download",
-      "Meta Muse agent capabilities"
-    ]
-  },
-  {
-    "i": 41,
-    "category": "price_free",
-    "ai1_suggestion": "",
-    "title": "免费问答类AI平台横向测评：豆包、Kimi、DeepSeek等六款谁更顺手？ - CSDN",
-    "title_en": "Horizontal Review of Free Q&A AI Platforms: Which of Doubao, Kimi, DeepSeek, and Others Is More User-Friendly?",
-    "hashtags": [
-      "#AIComparison",
-      "#FreeTools",
-      "#Productivity",
-      "#UserExperience"
-    ],
-    "source_name": "CSDN",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Comparison of mainland China-specific AI platforms (Doubao, Kimi) which are not accessible or relevant to Hong Kong users."
-  },
-  {
-    "i": 42,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "开源AI Agent平台选型指南：10款企业级工具实测对比 - CSDN",
-    "title_en": "Open-Source AI Agent Platform Selection Guide: Practical Comparison of 10 Enterprise-Grade Tools",
-    "hashtags": [
-      "#AIAgents",
-      "#EnterpriseTech",
-      "#OpenSource",
-      "#ToolSelection"
-    ],
-    "source_name": "CSDN",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Provides developers and SMEs with a curated selection of open-source AI agent tools, enabling cost-effective local deployment and workflow automation without vendor lock-in.",
-    "micro_personas": [
-      "SME IT Manager evaluating open-source agent stacks for customer support automation",
-      "Full-stack Developer selecting an open-source framework to build internal business process agents"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Open-source AI Agent Platform Comparison",
-      "Enterprise AI Agent Tool Selection Guide"
-    ]
-  },
-  {
-    "i": 43,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Spring AI Alibaba Graph：Java生态下的Agent工作流图编排实战 - CSDN",
-    "title_en": "Spring AI Alibaba Graph: Practical Agent Workflow Orchestration in the Java Ecosystem",
-    "hashtags": [
-      "#JavaDevelopment",
-      "#AIArchitecture",
-      "#WorkflowAutomation",
-      "#SpringAI"
-    ],
-    "source_name": "CSDN",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Offers Java developers a standardized method to orchestrate complex AI agent workflows, facilitating the integration of AI into existing enterprise backend systems and legacy applications.",
-    "micro_personas": [
-      "Java Backend Developer integrating AI agents into existing Spring Boot enterprise applications",
-      "Enterprise Architect designing scalable AI workflow pipelines using Java ecosystem tools"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Spring AI Alibaba Graph Workflow Orchestration",
-      "Java Ecosystem AI Agent Architecture"
-    ]
-  },
-  {
-    "i": 44,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
-    "title_en": "Alibaba Launches HappyOyster 1.5: Real-Time Video Generation World Model with 1-Second Instruction Response",
-    "hashtags": [
-      "#VideoGeneration",
-      "#WorldModels",
-      "#RealTimeAI",
-      "#AlibabaTech"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Real-time video generation world model lacks immediate operational utility for HK business groups, focusing on experimental media rather than core productivity."
-  },
-  {
-    "i": 45,
-    "category": "price_free",
-    "ai1_suggestion": "",
-    "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
-    "title_en": "Tencent Hunyuan Launches Hy3D3.6flash: 20-Second Geometry Generation with 60% Cost Savings",
-    "hashtags": [
-      "#3DGeneration",
-      "#CostEfficiency",
-      "#TencentHunyuan",
-      "#RapidPrototyping"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "60% cost reduction in 3D asset generation via API provides tangible savings for SMEs and developers creating digital twins, gaming assets, or e-commerce visuals.",
-    "micro_personas": [
-      "E-commerce SME Owner generating 3D product models for online stores to reduce photography costs",
-      "Game Developer using API to rapidly prototype 3D assets for indie game development"
-    ],
-    "agent_signal": false,
-    "automation_level": 2,
-    "history_queries": [
-      "Tencent Hunyuan Hy3D3.6flash API Pricing",
-      "3D Generation Model Cost Efficiency"
-    ]
-  },
-  {
-    "i": 46,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
-    "title_en": "Meituan Releases AI Browser Tabbit 2.0 'Ye Wen': Introducing Local Task Mode and Zero-Code App Generation",
-    "hashtags": [
-      "#AIBrowser",
-      "#LocalProcessing",
-      "#ZeroCode",
-      "#PrivacyFirst"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Meituan's AI browser is region-locked to China, making it physically inaccessible and irrelevant for Hong Kong users seeking local tools."
-  },
-  {
-    "i": 47,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业 - IT之家",
-    "title_en": "",
-    "hashtags": [],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "General demographic statistics lack specific technical utility or actionable operational insights for local Hong Kong developers or enterprises."
-  },
-  {
-    "i": 48,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "辉达据报暂停把四款符合美国出口管制、较低端晶片输往中国 - TVB",
-    "title_en": "",
-    "hashtags": [],
-    "source_name": "TVB",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Alerts HK SMEs and Developers to potential hardware scarcity and cost increases for local AI infrastructure, necessitating supply chain diversification strategies.",
-    "micro_personas": [
-      "SME IT Manager planning GPU procurement",
-      "Developer assessing local cloud hardware availability"
-    ],
-    "agent_signal": false,
-    "automation_level": 0,
-    "history_queries": [
-      "Nvidia Export Controls",
-      "GPU Supply Chain HK"
-    ]
-  },
-  {
-    "i": 49,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "OpenClaw本地部署全攻略：接入微信飞书钉钉的Agent实战 - CSDN",
-    "title_en": "",
-    "hashtags": [],
-    "source_name": "CSDN",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "Provides HK Developers and SMEs with a blueprint for deploying private AI agents that integrate with local communication tools, enhancing data privacy.",
-    "micro_personas": [
-      "Enterprise Developer building internal chatbots",
-      "SME Owner automating customer support"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "OpenClaw Local Deployment",
-      "WeChat AI Integration"
-    ]
-  },
-  {
-    "i": 50,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "阿里开源Agent框架深度解析：从ReAct到多智能体的实战指南 - CSDN",
-    "title_en": "",
-    "hashtags": [],
-    "source_name": "CSDN",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Enables HK Developers to build scalable, multi-agent systems using open-source tools, reducing dependency on proprietary APIs and lowering development costs.",
-    "micro_personas": [
-      "AI Engineer designing multi-agent workflows",
-      "Tech Lead evaluating open-source frameworks"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Alibaba Agent Framework",
-      "Multi-Agent Orchestration"
-    ]
-  },
-  {
-    "i": 51,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "谷歌向全球免费用户开放Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作 - IT之家",
-    "title_en": "",
-    "hashtags": [],
-    "source_name": "IT之家",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Allows HK Office Workers and Students to use free, advanced AI agents for background tasks, improving productivity without subscription costs.",
-    "micro_personas": [
-      "Office Worker automating data entry",
-      "Student managing research tasks"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Gemini Live Features",
-      "Background AI Agents"
-    ]
-  },
-  {
-    "i": 52,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "实测｜豆包手机跨应用自动操作下线，字节转身把智能体收进应用层 - https://www.mrjjxw.com/",
-    "title_en": "ByteDance Doubao Phone Cross-App Automation Discontinued as Company Shifts Agents to Application Layer",
-    "hashtags": [
-      "#ByteDance",
-      "#AI_Agents",
-      "#Mobile_Tech",
-      "#Product_Strategy"
-    ],
-    "source_name": "https://www.mrjjxw.com/",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Strategic pivot to application-layer agents lacks immediate tangible utility for Hong Kong users, offering no new accessible tools or cost benefits."
-  },
-  {
-    "i": 53,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
-    "title_en": "ByteDance Launches Seed3D 3.0 with Multi-View Reference and Component-Level Refinement for Industrial Design",
-    "hashtags": [
-      "#3D_Generation",
-      "#ByteDance",
-      "#Industrial_Design",
-      "#AI_Models"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Provides high-resolution 3D generation via API for SMEs and developers, enabling rapid prototyping and industrial design workflows with reduced manual modeling effort.",
-    "micro_personas": [
-      "SME Product Designer creating 3D prototypes for client reviews",
-      "Developer integrating 3D asset generation into a manufacturing simulation app"
-    ],
-    "agent_signal": false,
-    "automation_level": 3,
-    "history_queries": [
-      "ByteDance Seed3D API pricing",
-      "Seed3D 3.0 industrial design case study"
-    ]
-  },
-  {
-    "i": 54,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "Cloudflare CEO 普林斯：AI 将让网络更安全，但未来两年可能会有动荡期 - IT之家",
-    "title_en": "Cloudflare CEO: AI Will Make the Web Safer, but Expect Turbulence in the Next Two Years",
-    "hashtags": [
-      "#Cybersecurity",
-      "#Cloudflare",
-      "#AI_Safety",
-      "#Web_Security"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "High-level executive opinion on future security trends lacks specific, actionable technical details or immediate operational impact for local enterprises."
-  },
-  {
-    "i": 55,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
-    "title_en": "Jimeng AI Integrates Kuaishou Kling 4.5 Preview, Deepening Model Collaboration Between ByteDance and Kuaishou",
-    "hashtags": [
-      "#Video_Generation",
-      "#AI_Collaboration",
-      "#ByteDance",
-      "#Kuaishou"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Offers accessible, high-quality video generation tools for marketing teams and creators, enhancing content production efficiency and reducing costs for SMEs and professionals.",
-    "micro_personas": [
-      "SME Marketing Manager generating promotional videos for social media",
-      "Content Creator producing short-form video ads using AI tools"
-    ],
-    "agent_signal": false,
-    "automation_level": 2,
-    "history_queries": [
-      "Jimeng AI Kling 4.5 features",
-      "Kling 4.5 video generation quality comparison"
-    ]
-  },
-  {
-    "i": 56,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
-    "title_en": "OpenAI Launches Skydive: Real-Time Video Stream Powers ChatGPT, Boosting Computer Operation Speed by 10x",
-    "hashtags": [
-      "#OpenAI",
-      "#ChatGPT",
-      "#Computer_Use",
-      "#AI_Efficiency"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Significantly accelerates computer-use automation for developers and office workers, enabling efficient task execution and workflow optimization in enterprise environments.",
-    "micro_personas": [
-      "Developer building RPA bots for data entry and system navigation",
-      "Office Worker automating repetitive cross-application tasks using AI agents"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "OpenAI Skydive computer use benchmark",
-      "GPT-6 real-time video stream capabilities"
-    ]
-  },
-  {
-    "i": 57,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
-    "title_en": "Tencent WorkBuddy Integrates 50 Top AI Creation Tools into Unified Workbench",
-    "hashtags": [
-      "#AIProductivity",
-      "#ContentCreation",
-      "#Tencent",
-      "#WorkflowAutomation"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Streamlines content production for HK SMEs and marketers by unifying fragmented AI tools, reducing context switching and improving operational efficiency in vertical industries.",
-    "micro_personas": [
-      "SME Marketing Manager automating multi-platform content pipelines",
-      "Freelance Creator managing video and podcast production workflows"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Tencent WorkBuddy API integration",
-      "AI content workflow automation tools"
-    ]
-  },
-  {
-    "i": 58,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "AI算力狂飙遇上地缘与资源瓶颈 东南亚数据中心面临大洗牌 - 联合早报",
-    "title_en": "AI Compute Surge Meets Geopolitical and Resource Bottlenecks: Southeast Asia Data Centers Face Major Reshuffle",
-    "hashtags": [
-      "#DataCenters",
-      "#AIInfrastructure",
-      "#Geopolitics",
-      "#SoutheastAsia"
-    ],
-    "source_name": "联合早报",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Focuses on Southeast Asian geopolitical infrastructure reshuffling, lacking direct operational utility or immediate technical relevance for Hong Kong local businesses and developers."
-  },
-  {
-    "i": 59,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "国行Apple智能落地，千问入局，国产大模型迈入系统原生时代_投资者网_媒体广场_财经 - 证券之星",
-    "title_en": "Apple Intelligence Lands in China with Qwen Integration, Marking Era of System-Native Domestic LLMs",
-    "hashtags": [
-      "#AppleIntelligence",
-      "#DomesticLLM",
-      "#SystemIntegration",
-      "#AIInChina"
-    ],
-    "source_name": "证券之星",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Specific to mainland China's regulatory environment and domestic LLM integration, making it physically and legally inaccessible to standard Hong Kong users and enterprises."
-  },
-  {
-    "i": 60,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "海光发布国产高端GPU深算四号（DCU-4G）-36氪 - 36kr.com",
-    "title_en": "Hygon Releases High-End Domestic GPU Deep Computing No. 4 (DCU-4G)",
-    "hashtags": [
-      "#DomesticGPU",
-      "#Hygon",
-      "#AIHardware",
-      "#TechSelfReliance"
-    ],
-    "source_name": "36kr.com",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Domestic Chinese hardware release subject to specific local supply chains and regulations, offering no immediate accessible utility or cost advantage for Hong Kong developers."
-  },
-  {
-    "i": 61,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "可灵上线 Kling 4.5 Preview：45 秒直出与 1.6 万词提示词赋能叙事",
-    "title_en": "Kling 4.5 Preview Launches: 45-Second Direct Output and 16k Token Prompts Empower Narrative Video",
-    "hashtags": [
-      "#KlingAI",
-      "#VideoGeneration",
-      "#AIVideo",
-      "#CreativeTools"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Provides HK developers and creative agencies with accessible API access to high-fidelity video generation, enabling automated narrative content creation and efficient asset production.",
-    "micro_personas": [
-      "HK Developer integrating video generation APIs into apps",
-      "Creative Director producing long-form narrative videos for campaigns"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Kling AI API pricing",
-      "Video generation model capabilities"
-    ]
-  },
-  {
-    "i": 62,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp",
-    "title_en": "UK CMA Orders Meta to Open WhatsApp to Third-Party AI Agents",
-    "hashtags": [
-      "#AIRegulation",
-      "#WhatsApp",
-      "#Meta",
-      "#MarketCompetition",
-      "#UKCMA"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Sets a precedent for AI agent interoperability, signaling future API access trends for HK developers and SMEs building WhatsApp-based customer service automation.",
-    "micro_personas": [
-      "SME Owner planning WhatsApp AI chatbot integration",
-      "Developer building cross-platform AI agent interfaces"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Meta WhatsApp API policy changes",
-      "UK CMA AI regulation impact"
-    ]
-  },
-  {
-    "i": 63,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "百灵 Ling-3.2-flash 位居 AA 开源模型第一梯队，「智效比」思路延续",
-    "title_en": "Bailing Ling-3.2-flash Ranks in Top Tier of AA Open-Source Models",
-    "hashtags": [
-      "#OpenSourceAI",
-      "#BailingLing",
-      "#MoEArchitecture",
-      "#ModelEfficiency",
-      "#LLM"
-    ],
-    "source_name": "未知",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Provides HK developers a cost-effective, self-hostable open-source model for local LLM applications, reducing API dependency and data privacy risks.",
-    "micro_personas": [
-      "HK Developer seeking self-hosted LLM solutions",
-      "SME CTO evaluating open-source AI infrastructure"
-    ],
-    "agent_signal": false,
-    "automation_level": 2,
-    "history_queries": [
-      "Bailing Ling-3.2-flash benchmark results",
-      "Open-source MoE model deployment costs"
-    ]
-  },
-  {
-    "i": 64,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-    "title_en": "Google Launches Gemini Agent to Compete with Instinct and Muse",
-    "hashtags": [
-      "#GoogleGemini",
-      "#AIAgents",
-      "#ProductLaunch",
-      "#ConsumerAI",
-      "#EnterpriseAI"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Offers HK office workers and professionals a unified AI assistant for automating scheduling and email management, enhancing daily productivity.",
-    "micro_personas": [
-      "Office Worker managing complex calendars and emails",
-      "Professional using AI for task automation"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Google Gemini Agent feature list",
-      "AI assistant productivity impact studies"
-    ]
-  },
-  {
-    "i": 65,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人 - 雷峰网",
-    "title_en": "Jingshuo Tech CEO: Building Data Infrastructure for Physical AI with Former WeRide Staff",
-    "hashtags": [
-      "#PhysicalAI",
-      "#DataInfrastructure",
-      "#JingshuoTech",
-      "#WeRide",
-      "#AIStartups"
-    ],
-    "source_name": "雷峰网",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Pure startup funding and personnel news without specific product details or immediate utility for HK local target groups."
-  },
-  {
-    "i": 66,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？ - 雷峰网",
-    "title_en": "Why Real-World Data Is More Valuable Than 20 Billion Miles of Simulated Driving",
-    "hashtags": [
-      "#AutonomousDriving",
-      "#RealWorldData",
-      "#Simulation",
-      "#Robotics",
-      "#DataValue"
-    ],
-    "source_name": "雷峰网",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Theoretical discussion on autonomous driving data value lacks immediate operational utility or actionable tools for HK local target groups."
-  },
-  {
-    "i": 67,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "商汤发布 SenseNova 6.9 Flash：让 AI 从生成画面走向构建三维世界",
-    "title_en": "SenseTime Releases SenseNova 6.9 Flash: Advancing AI from Image Generation to 3D World Construction",
-    "hashtags": [
-      "#SenseTime",
-      "#3DAI",
-      "#GenerativeAI",
-      "#SpatialIntelligence"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Enables HK developers and architects to generate interactive 3D scenes via Blender integration, enhancing spatial design workflows and reducing manual modeling time for local construction firms.",
-    "micro_personas": [
-      "HK Architect using Blender for rapid 3D scene generation",
-      "Game Developer creating interactive 3D environments"
-    ],
-    "agent_signal": false,
-    "automation_level": 3,
-    "history_queries": [
-      "SenseTime SenseNova 6.9 Flash release",
-      "Blender AI 3D generation integration"
-    ]
-  },
-  {
-    "i": 68,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "LangGraph状态图编排：替代手写Agent的AI工作流新范式 - CSDN",
-    "title_en": "LangGraph State Graph Orchestration: A New Paradigm for AI Workflows Replacing Handwritten Agents",
-    "hashtags": [
-      "#LangGraph",
-      "#AIWorkflows",
-      "#AgentOrchestration",
-      "#DevTools"
-    ],
-    "source_name": "CSDN",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Offers HK developers a robust framework to replace brittle handwritten agents, enabling reliable multi-step automation for enterprise applications and reducing maintenance overhead for local tech teams.",
-    "micro_personas": [
-      "HK Backend Developer building enterprise AI agents",
-      "Tech Lead optimizing AI workflow reliability"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "LangGraph state graph orchestration tutorial",
-      "AI agent workflow best practices"
-    ]
-  },
-  {
-    "i": 69,
-    "category": "price_free",
-    "ai1_suggestion": "",
-    "title": "爱诗科技发布 PixVerse V7：支持 60 秒连续音视频与百毫秒级编排",
-    "title_en": "Aishi Technology Launches PixVerse V7: Supporting 60-Second Continuous Audio-Video and Millisecond-Level Orchestration",
-    "hashtags": [
-      "#PixVerse",
-      "#VideoGeneration",
-      "#MultimodalAI",
-      "#CostEfficiency"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Significantly reduces video generation costs and time for HK SMEs and marketers, enabling rapid production of high-quality promotional content with precise timing control for local campaigns.",
-    "micro_personas": [
-      "HK SME Marketing Manager creating promo videos",
-      "Content Creator producing long-form AI video"
-    ],
-    "agent_signal": false,
-    "automation_level": 3,
-    "history_queries": [
-      "PixVerse V7 video generation pricing",
-      "AI video generation cost comparison"
-    ]
-  },
-  {
-    "i": 70,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "建筑学长AI入选量子位智库2026年Q3「AI 100」旗舰产品榜：AI 3D赛道迎来建筑垂直力量 - 新浪财经",
-    "title_en": "Architect Senior AI Selected for QbitAI 2026 Q3 'AI 100' Flagship Product List: Vertical AI Power Enters 3D Architecture",
-    "hashtags": [
-      "#AI100",
-      "#ArchitectureAI",
-      "#3DModeling",
-      "#VerticalAI"
-    ],
-    "source_name": "新浪财经",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Award listing lacks specific technical details or operational metrics, providing no tangible utility or actionable insight for local users."
-  },
-  {
-    "i": 71,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "协同AI工作流：多角色分工的轻量级智能任务自动化系统 - CSDN",
-    "title_en": "Collaborative AI Workflows: A Lightweight Intelligent Task Automation System with Multi-Role Division of Labor",
-    "hashtags": [
-      "#AIWorkflows",
-      "#TaskAutomation",
-      "#CollaborativeAI",
-      "#Productivity"
-    ],
-    "source_name": "CSDN",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Vague conceptual description without specific tool names, implementation details, or verifiable operational benefits for local SMEs or developers."
+    "reject_reason": "Niche military-grade drone defense technology with no practical application, accessibility, or relevance for Hong Kong's civilian, commercial, or SME sectors."
   },
   {
     "i": 72,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "协同AI工作流：多角色分工的轻量级智能任务自动化系统 - CSDN",
+    "title_en": "Collaborative AI Workflow: A Lightweight Intelligent Task Automation System with Multi-Role Division of Labor",
+    "hashtags": [
+      "#AIWorkflow",
+      "#TaskAutomation",
+      "#ProductivityTools",
+      "#MultiAgent"
+    ],
+    "source_name": "CSDN",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Generic conceptual description of multi-agent workflows without specific tool names, access links, or verifiable implementation details for local users."
+  },
+  {
+    "i": 73,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "AI重塑城市全场景安全感知！慧展云与雄安国创岚天开展智慧安防技术交流 - IT之家",
@@ -1575,123 +1566,150 @@
     "source_name": "IT之家",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Specific B2B partnership in Xiong'an lacks transferable security insights or universal vulnerability warnings for Hong Kong enterprises."
+    "reject_reason": "Specific to Xiong'an municipal infrastructure; lacks transferable security insights or universal vulnerability warnings for Hong Kong enterprises."
   },
   {
-    "i": 73,
+    "i": 74,
     "category": "work_sme",
     "ai1_suggestion": "",
     "title": "YTTAI用AI连接B2B获客与销售跟进-36氪 - 36Kr",
     "title_en": "YTTAI Connects B2B Customer Acquisition and Sales Follow-up with AI",
     "hashtags": [
       "#B2BSales",
-      "#AIAutomation",
+      "#AIProductivity",
       "#CustomerAcquisition",
       "#SMETools"
     ],
     "source_name": "36Kr",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "China-specific B2B sales tool with no evidence of accessibility or utility for Hong Kong SMEs or international markets."
-  },
-  {
-    "i": 74,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思 - 雷峰网",
-    "title_en": "Temporal Intelligence: From Technical Breakthroughs to Civilizational Reflections",
-    "hashtags": [
-      "#TemporalIntelligence",
-      "#AIResearch",
-      "#TechPhilosophy",
-      "#DeepLearning"
-    ],
-    "source_name": "雷峰网",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Theoretical research on temporal intelligence lacks immediate operational tools or actionable insights for local developers or businesses."
+    "reject_reason": "China-specific B2B platform with localized data compliance barriers; inaccessible and non-compliant for Hong Kong SMEs seeking global sales tools."
   },
   {
     "i": 75,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
-    "title_en": "Perplexity Completes New Funding Round at $35 Billion Valuation with NVIDIA Investment",
+    "title": "量化，会成为金融大模型的“Coding”吗？ - 36Kr",
+    "title_en": "Will Quantitative Trading Become the 'Coding' of Financial Large Models?",
     "hashtags": [
-      "#Perplexity",
-      "#AIValuation",
-      "#NVIDIA",
-      "#EnterpriseAI"
+      "#FinTech",
+      "#QuantitativeTrading",
+      "#AIInFinance",
+      "#AlgorithmicTrading"
     ],
-    "source_name": "未知",
+    "source_name": "36Kr",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Pure funding news without specific product updates, API changes, or tangible operational benefits for Hong Kong users or developers."
+    "reject_reason": "Theoretical discussion on financial model architecture without specific tool availability, API access, or actionable deployment strategies for local developers."
   },
   {
     "i": 76,
-    "category": "tools_access",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
-    "title_en": "DeepSeek Launches V4.1-Flash-1214: Parallel Tool Calls Reduce Wait Times Across Web, App, and API",
+    "title": "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思 - 雷峰网",
+    "title_en": "Time-Series Intelligence: From Technical Breakthrough to Civilizational Reflection",
     "hashtags": [
-      "#DeepSeek",
-      "#LLMUpdate",
-      "#AgentCapability",
-      "#OpenSourceAI"
+      "#TimeSeriesAI",
+      "#AIResearch",
+      "#TechPhilosophy",
+      "#DataIntelligence"
+    ],
+    "source_name": "雷峰网",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Abstract research philosophy on time-series intelligence lacking concrete product releases, API access, or immediate operational utility for local groups."
+  },
+  {
+    "i": 77,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "Perplexity完成新一轮融资估值达350亿美元，英伟达参投",
+    "title_en": "Perplexity Completes New Funding Round at $35 Billion Valuation with NVIDIA Investment",
+    "hashtags": [
+      "#AIStartups",
+      "#VentureCapital",
+      "#EnterpriseAI",
+      "#NVIDIA"
     ],
     "source_name": "未知",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Open-source weights and API availability allow HK developers to self-host or integrate faster agent capabilities, reducing latency for local applications.",
+    "reason": "Signals robust enterprise AI agent capabilities; HK professionals and SMEs can leverage Perplexity's API for automated research, reducing manual data synthesis time significantly.",
     "micro_personas": [
-      "HK Developer integrating DeepSeek API for real-time customer support bots",
-      "SME Tech Lead evaluating open-source models for cost-effective internal automation"
+      "HK Financial Analyst automating market research reports",
+      "SME Marketing Lead using AI agents for competitor intelligence"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
-      "DeepSeek V4.1-Flash API latency benchmarks",
-      "DeepSeek open-source weights Hugging Face download",
-      "DeepSeek parallel tool call implementation guide"
+      "Perplexity API Enterprise Pricing",
+      "NVIDIA AI Infrastructure Investment",
+      "Perplexity Agent Capabilities"
     ]
-  },
-  {
-    "i": 77,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "元空 E2Sci 入选量子位2026人工智能年度杰出产品，推动AI融入科研全流程 - CSDN",
-    "title_en": "Yuan Kong E2Sci Selected as QbitAI 2026 Outstanding AI Product, Driving AI Integration into the Full Scientific Research Process",
-    "hashtags": [
-      "#AIinScience",
-      "#ResearchTools",
-      "#ProductLaunch",
-      "#ScientificInnovation"
-    ],
-    "source_name": "CSDN",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Niche scientific research tool with limited immediate operational utility for general Hong Kong business, HR, or consumer target groups."
   },
   {
     "i": 78,
     "category": "tech_background",
     "ai1_suggestion": "",
+    "title": "DeepSeek 上线 V4.1-Flash-1214:并行工具调用压缩等待时间，网页端/APP/API 全量切换",
+    "title_en": "DeepSeek Launches V4.1-Flash-1214: Parallel Tool Calls Reduce Latency Across Web, App, and API",
+    "hashtags": [
+      "#DeepSeek",
+      "#AIAgents",
+      "#ModelRelease",
+      "#TechInnovation"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Developers can self-host or integrate the open-source V4.1-Flash model via API, reducing latency for local AI agent applications and lowering infrastructure costs for SMEs.",
+    "micro_personas": [
+      "HK Developer building low-latency AI agents",
+      "SME CTO optimizing API costs"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "DeepSeek V4.1-Flash API latency benchmarks",
+      "DeepSeek open-source weights Hugging Face"
+    ]
+  },
+  {
+    "i": 79,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "元空 E2Sci 入选量子位2026人工智能年度杰出产品，推动AI融入科研全流程 - CSDN",
+    "title_en": "YuanKong E2Sci Selected as QbitAI 2026 Outstanding AI Product for Integrating AI into Scientific Research",
+    "hashtags": [
+      "#AIinScience",
+      "#ResearchTools",
+      "#YuanKong",
+      "#TechAwards"
+    ],
+    "source_name": "CSDN",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Niche scientific research tool with limited immediate operational utility for general HK business, HR, or consumer target groups."
+  },
+  {
+    "i": 80,
+    "category": "tech_background",
+    "ai1_suggestion": "",
     "title": "趁圣诞节多睡点，明年 AI 节奏是今年的十倍 - 36Kr",
-    "title_en": "Sleep More This Christmas: Next Year's AI Pace Will Be Ten Times Faster Than This Year's",
+    "title_en": "Sleep More This Christmas: Next Year's AI Pace Will Be Ten Times Faster",
     "hashtags": [
       "#AIFuture",
       "#TechTrends",
-      "#IndustryInsights",
-      "#AIAdoption"
+      "#HolidayReflection",
+      "#IndustryGrowth"
     ],
     "source_name": "36Kr",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Pure opinion piece on future trends without specific product details, API changes, or actionable technical data for local developers."
+    "reject_reason": "Opinion piece on industry trends lacking specific product details, actionable tools, or verifiable technical shifts for local implementation."
   },
   {
-    "i": 79,
+    "i": 81,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "又一个智源大牛创业物理AI，高瓴红杉都投了 - 36Kr",
@@ -1699,104 +1717,122 @@
     "hashtags": [
       "#PhysicalAI",
       "#VentureCapital",
-      "#StartupNews",
-      "#AIInvestment"
+      "#BAAI",
+      "#StartupNews"
     ],
     "source_name": "36Kr",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Venture capital funding announcement without specific product details, API availability, or immediate operational utility for Hong Kong users."
-  },
-  {
-    "i": 80,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "腾讯混元发布 Hy ASR 3.0：覆盖九大方言区，复杂场景识别再升级",
-    "title_en": "Tencent Hunyuan Releases Hy ASR 3.0: Covering Nine Major Dialect Regions with Upgraded Recognition in Complex Scenarios",
-    "hashtags": [
-      "#SpeechRecognition",
-      "#TencentAI",
-      "#DialectSupport",
-      "#VoiceTechnology"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "High-utility speech-to-text tool for Cantonese and Mandarin, enabling SMEs and HR to automate meeting notes and customer service transcripts with high accuracy.",
-    "micro_personas": [
-      "SME Customer Service Manager automating call transcripts",
-      "HR Professional transcribing bilingual employee interviews"
-    ],
-    "agent_signal": false,
-    "automation_level": 3,
-    "history_queries": [
-      "Tencent Hunyuan Hy ASR 3.0 API documentation",
-      "Cantonese speech recognition accuracy benchmarks"
-    ]
-  },
-  {
-    "i": 81,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "7款AI管家，谁能推倒互联网的围墙？ - 36Kr",
-    "title_en": "7 AI Butlers: Who Can Break Down the Walls of the Internet?",
-    "hashtags": [
-      "#AIAgents",
-      "#InternetAccess",
-      "#UserExperience",
-      "#DigitalInclusion"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Vague comparative article on AI agents without specific tool names, access methods, or verifiable technical capabilities for local users."
+    "reject_reason": "Venture capital funding announcement without specific product details, API access, or immediate operational utility for local users."
   },
   {
     "i": 82,
     "category": "tools_access",
     "ai1_suggestion": "",
-    "title": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
-    "title_en": "Kling Opens Kling 4.5 Preview Video Model: 45-Second Direct Output and 18 New Languages",
+    "title": "腾讯混元发布 Hy ASR 3.0：覆盖九大方言区，复杂场景识别再升级",
+    "title_en": "Tencent Hunyuan Releases Hy ASR 3.0: Covers Nine Major Dialect Regions with Enhanced Complex Scene Recognition",
     "hashtags": [
-      "#AIVideo",
-      "#KlingAI",
-      "#ContentCreation",
-      "#DeveloperAPI"
+      "#SpeechRecognition",
+      "#TencentHunyuan",
+      "#DialectSupport",
+      "#AIModel"
     ],
     "source_name": "未知",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Provides HK developers and SMEs with accessible API for 45-second video generation, enabling automated marketing content creation and reducing production costs for local businesses.",
+    "reason": "Enhanced Cantonese and dialect recognition improves accessibility for HK users, enabling better voice-to-text workflows for office workers and developers building local language apps.",
     "micro_personas": [
-      "HK SME Marketing Manager automating product video ads",
-      "HK Developer integrating Kling API into creative tools"
+      "HK Office Worker using voice dictation",
+      "Developer integrating Cantonese ASR APIs"
+    ],
+    "agent_signal": false,
+    "automation_level": 3,
+    "history_queries": [
+      "Tencent Hy ASR 3.0 Cantonese accuracy",
+      "Tencent Hunyuan ASR API pricing"
+    ]
+  },
+  {
+    "i": 83,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "7款AI管家，谁能推倒互联网的围墙？ - 36Kr",
+    "title_en": "7 AI Households: Who Can Demolish the Walls of the Internet?",
+    "hashtags": [
+      "#AIAssistants",
+      "#InternetAccess",
+      "#DigitalInclusion",
+      "#SmartHome"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Vague title without specific tool names or technical details, lacking verifiable utility for Hong Kong users in the tools_access category."
+  },
+  {
+    "i": 84,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "苹果AI终于进入中国：阿里千问拿下了什么？ - 36Kr",
+    "title_en": "Apple AI Finally Enters China: What Did Alibaba Qwen Secure?",
+    "hashtags": [
+      "#AppleAI",
+      "#AlibabaQwen",
+      "#ChinaTech",
+      "#AIIntegration"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Focuses on China-specific regulatory integration and local market entry, which is physically inaccessible and irrelevant to Hong Kong developers and enterprises."
+  },
+  {
+    "i": 85,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "可灵开放视频模型 Kling4.5Preview：45秒直出、新增18种语言",
+    "title_en": "Kling Opens Video Model Kling 4.5 Preview: 45-Second Direct Output, 18 New Languages",
+    "hashtags": [
+      "#KlingAI",
+      "#VideoGeneration",
+      "#AIDevelopment",
+      "#MultilingualAI"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Provides HK developers and SMEs with accessible API for high-quality video generation, supporting multilingual content creation and automated marketing workflows.",
+    "micro_personas": [
+      "HK Marketing Manager automating product video ads",
+      "HK Developer integrating video generation API into SaaS"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
       "Kling AI API pricing",
-      "Kling 4.5 video generation capabilities"
+      "Kling 4.5 Preview features",
+      "Multilingual video generation tools"
     ]
   },
   {
-    "i": 83,
+    "i": 86,
     "category": "work_sme",
     "ai1_suggestion": "",
     "title": "钛镁AI与火山引擎达成合作，以AI搜索技术共探营销行业深度应用 - IT之家",
     "title_en": "Titanium Magnesium AI Partners with Volcano Engine to Explore Deep AI Search Applications in Marketing",
     "hashtags": [
-      "#AIMarketing",
+      "#AISearch",
+      "#MarketingTech",
       "#VolcanoEngine",
-      "#DigitalAdvertising",
-      "#TechPartnership"
+      "#B2BSolutions"
     ],
     "source_name": "IT之家",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Partnership announcement lacks specific product details or immediate utility for HK SMEs, offering no tangible operational advantage or tool access."
+    "reject_reason": "Partnership announcement lacks specific product details or immediate utility, offering no tangible operational advantage for Hong Kong SMEs or marketers."
   },
   {
-    "i": 84,
+    "i": 87,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧 - 雷峰网",
@@ -1804,257 +1840,199 @@
     "hashtags": [
       "#Robotics",
       "#PhysicalAI",
-      "#Automation",
-      "#IndustrialTech"
+      "#Kairos3.2",
+      "#IndustrialAutomation"
     ],
     "source_name": "雷峰网",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Interview about physical AI robotics lacks specific product availability or API access, providing no immediate operational utility for HK target groups."
-  },
-  {
-    "i": 85,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "36氪首发丨前智源具身模型中心负责人创业物理AI，高瓴创投领投，红杉、光源跟投 - 36Kr",
-    "title_en": "36Kr Exclusive: Former Zhiyuan Embodied Model Head Launches Physical AI Startup, Led by Hillhouse with Sequoia and Lightsource Following",
-    "hashtags": [
-      "#VentureCapital",
-      "#PhysicalAI",
-      "#StartupFunding",
-      "#EmbodiedIntelligence"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Pure venture capital funding news without product specifics or immediate tool access, lacking tangible operational value for local HK users."
-  },
-  {
-    "i": 86,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "AI大模型周报：爱诗发布新一代模型PixVerse V7；豆包手机智能体下架，或因中兴与字节费用未谈拢？阿里云Meoo接入小红书“点选直发”…_推荐_i黑马 - iheima",
-    "title_en": "AI Large Model Weekly: PixVerse V7 Released; Doubao Phone Agent Removed Amid Fee Disputes; Alibaba Cloud Meoo Integrates with Xiaohongshu",
-    "hashtags": [
-      "#AIWeekly",
-      "#LargeLanguageModels",
-      "#TechNews",
-      "#PlatformIntegration"
-    ],
-    "source_name": "iheima",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Aggregated weekly news with mixed platform-specific updates lacking clear, immediate, and actionable utility for the defined Hong Kong target groups."
-  },
-  {
-    "i": 87,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Cloudflare 签下超 86 亿美元 AI 大单：7 年期 CPU 算力合作加速落地",
-    "title_en": "Cloudflare Secures $8.6 Billion AI Deal: 7-Year CPU Compute Partnership Accelerates Deployment",
-    "hashtags": [
-      "#Cloudflare",
-      "#AIInfrastructure",
-      "#ComputePower",
-      "#TechContracts"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Pure infrastructure procurement news lacks direct operational utility or immediate tool access for local Hong Kong developers and SMEs."
+    "reject_reason": "Focuses on industrial robotics hardware and physical intelligence, which is not directly applicable to the digital workflows of Hong Kong's target groups."
   },
   {
     "i": 88,
-    "category": "real_use",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "百川智能联手中再寿险发布个体保险风险预测大模型，推动健康险迈向“前置风险减量”新阶段 - 雷峰网",
-    "title_en": "Baichuan Intelligence and Zhongtai Life Insurance Launch Individual Insurance Risk Prediction Large Model, Advancing Health Insurance to 'Pre-emptive Risk Reduction'",
-    "hashtags": [
-      "#AIInsurance",
-      "#RiskPrediction",
-      "#HealthTech",
-      "#Fintech"
-    ],
-    "source_name": "雷峰网",
+    "title": "36氪首发丨前智源具身模型中心负责人创业物理AI，高瓴创投领投，红杉、光源跟投 - 36Kr",
+    "title_en": "",
+    "hashtags": [],
+    "source_name": "36Kr",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Specific Chinese insurance product launch is region-locked and irrelevant to Hong Kong's distinct regulatory and market environment for local professionals."
+    "reject_reason": "Pure funding announcement for a Chinese startup lacks product specifics, API access, or immediate operational utility for Hong Kong developers or enterprises."
   },
   {
     "i": 89,
-    "category": "learning_family",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了 - 36Kr",
-    "title_en": "After GPT-6.3 Astra Release, I Think There's No Rush to Learn AI",
-    "hashtags": [
-      "#GPT6",
-      "#AILearning",
-      "#TechTrends",
-      "#AIAdoption"
-    ],
-    "source_name": "36Kr",
+    "title": "AI大模型周报：爱诗发布新一代模型PixVerse V7；豆包手机智能体下架，或因中兴与字节费用未谈拢？阿里云Meoo接入小红书“点选直发”…_推荐_i黑马 - iheima",
+    "title_en": "",
+    "hashtags": [],
+    "source_name": "iheima",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Opinion piece on learning urgency lacks concrete tool details or verifiable technical substance for practical adoption by local students or professionals."
+    "reject_reason": "Weekly digest of fragmented Chinese domestic updates lacks specific, actionable technical details or universal standards relevant to Hong Kong developers or SMEs."
   },
   {
     "i": 90,
-    "category": "work_sme",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "机器人的能力开始拆分出售 - 36Kr",
-    "title_en": "Robot Capabilities Begin to Be Sold in Modular Components",
-    "hashtags": [
-      "#Robotics",
-      "#ModularTech",
-      "#Automation",
-      "#TechMarket"
-    ],
-    "source_name": "36Kr",
+    "title": "百川智能联手中再寿险发布个体保险风险预测大模型，推动健康险迈向“前置风险减量”新阶段 - 雷峰网",
+    "title_en": "",
+    "hashtags": [],
+    "source_name": "雷峰网",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Vague market trend observation without specific product names, pricing, or accessible tools provides no actionable intelligence for local SMEs."
+    "reject_reason": "China-specific insurance partnership is region-locked, lacking cross-border applicability or universal technical insights for Hong Kong professionals or local SMEs."
   },
   {
     "i": 91,
-    "category": "regulation_public",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "中央经济工作会议释放重磅信号 人工智能与就业影响成关注焦点 - IT之家",
-    "title_en": "Central Economic Work Conference Releases Key Signals: AI and Employment Impact Become Focus",
-    "hashtags": [
-      "#EconomicPolicy",
-      "#AIJobs",
-      "#GovernmentStrategy",
-      "#LaborMarket"
-    ],
-    "source_name": "IT之家",
+    "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了 - 36Kr",
+    "title_en": "",
+    "hashtags": [],
+    "source_name": "36Kr",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Mainland China central government policy does not directly apply to Hong Kong's separate legal and economic regulatory framework."
+    "reject_reason": "Opinion piece on learning urgency lacks verifiable technical substance, specific tool availability, or actionable operational guidance for Hong Kong target groups."
   },
   {
     "i": 92,
     "category": "tech_background",
     "ai1_suggestion": "",
+    "title": "机器人的能力开始拆分出售 - 36Kr",
+    "title_en": "",
+    "hashtags": [],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Vague title about robot capability sales lacks concrete product details, pricing, or accessible technical specifications for Hong Kong developers or businesses."
+  },
+  {
+    "i": 93,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "中央经济工作会议释放重磅信号 人工智能与就业影响成关注焦点 - IT之家",
+    "title_en": "Central Economic Work Conference Sends Strong Signals: AI and Employment Impact Become Key Focus",
+    "hashtags": [
+      "#AIPolicy",
+      "#EconomicStrategy",
+      "#EmploymentImpact",
+      "#ChinaEconomy"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Signals national AI-employment integration, guiding HK SMEs and HR on compliance and workforce planning for AI-driven operational shifts.",
+    "micro_personas": [
+      "HR Director planning AI-augmented workforce",
+      "SME Owner assessing regulatory compliance"
+    ],
+    "agent_signal": false,
+    "automation_level": 1,
+    "history_queries": [
+      "Central Economic Work Conference AI Policy",
+      "China AI Employment Regulation Impact"
+    ]
+  },
+  {
+    "i": 94,
+    "category": "tech_background",
+    "ai1_suggestion": "",
     "title": "AI解决方案获认可，海亮科服旗下海亮科技入选量子位人工智能榜单 - 中华网",
     "title_en": "Hailiang Technology Selected for QbitAI's Artificial Intelligence List, Recognizing Its AI Solutions",
     "hashtags": [
-      "#AIIndustry",
-      "#HailiangTech",
+      "#AIRecognition",
       "#TechInnovation",
-      "#EnterpriseAI"
+      "#EnterpriseAI",
+      "#IndustryLeaders"
     ],
     "source_name": "中华网",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Pure corporate PR award without technical details, API access, or operational utility for Hong Kong developers or SMEs."
+    "reject_reason": "Pure corporate PR award without specific technical details, API access, or verifiable operational utility for Hong Kong target groups."
   },
   {
-    "i": 93,
-    "category": "tech_background",
+    "i": 95,
+    "category": "tools_access",
     "ai1_suggestion": "",
     "title": "QuestMobile：Personal Agent正成AI应用下一站，灵光2.0入选国内代表案例 - 雷峰网",
-    "title_en": "QuestMobile: Personal Agents Become the Next Frontier for AI Apps, Lingguang 2.0 Named a Domestic Representative Case",
+    "title_en": "QuestMobile: Personal Agents Are the Next Big Thing in AI Apps, with Lingguang 2.0 Named a Representative Case",
     "hashtags": [
-      "#PersonalAgent",
-      "#AIApplications",
-      "#QuestMobile",
-      "#FutureTech"
+      "#PersonalAI",
+      "#AIApps",
+      "#FutureTech",
+      "#UserExperience"
     ],
     "source_name": "雷峰网",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "China-specific app case study with no evidence of global availability or tangible utility for Hong Kong users."
+    "reject_reason": "Lingguang 2.0 is a China-specific consumer app, physically inaccessible and irrelevant to Hong Kong users' daily workflows."
   },
   {
-    "i": 94,
+    "i": 96,
     "category": "tools_access",
     "ai1_suggestion": "",
     "title": "阿里云Meoo与小红书科技薯合作 支持一键创作发布小工具 - 观点网",
     "title_en": "Alibaba Cloud Meoo Partners with Xiaohongshu Tech to Enable One-Click Creation and Publishing of Mini-Tools",
     "hashtags": [
-      "#AlibabaCloud",
-      "#Xiaohongshu",
+      "#CloudCollaboration",
       "#ContentCreation",
+      "#MiniApps",
       "#DeveloperTools"
     ],
     "source_name": "观点网",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Platform-specific integration with Xiaohongshu, a China-centric ecosystem, offering no direct utility or access for Hong Kong developers."
+    "reject_reason": "Xiaohongshu is a China-only platform, making this collaboration inaccessible and irrelevant for Hong Kong developers and creators."
   },
   {
-    "i": 95,
+    "i": 97,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "AI推高存储需求，2027年为何内存紧缺、闪存却可能过剩？ - 雷峰网",
     "title_en": "AI Drives Storage Demand: Why Memory Will Be Tight in 2027 While Flash May Face Surplus",
     "hashtags": [
-      "#Semiconductors",
-      "#AIHardware",
+      "#HardwareMarket",
+      "#AIInfrastructure",
       "#SupplyChain",
-      "#MemoryMarket"
+      "#TechForecast"
     ],
     "source_name": "雷峰网",
     "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Informs Developers and SMEs about potential hardware cost volatility, enabling better budgeting for AI infrastructure and cloud resource planning in 2027.",
+    "reason": "Forecasts AI-driven hardware cost shifts, helping HK developers and SMEs plan infrastructure budgets and avoid supply chain bottlenecks.",
     "micro_personas": [
-      "SME CTO planning 2027 hardware budget",
-      "Developer estimating cloud infrastructure costs"
+      "DevOps Engineer planning server upgrades",
+      "SME CTO budgeting for AI infrastructure"
     ],
     "agent_signal": false,
     "automation_level": 0,
     "history_queries": [
-      "Nvidia GPU pricing trends",
-      "Cloud storage cost analysis"
+      "AI Hardware Supply Chain Forecast",
+      "Memory Price Trends 2027"
     ]
-  },
-  {
-    "i": 96,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "对中国策略大转向？ 面临美国审查 消息：辉达暂停出货4款AI晶片 - 星洲人",
-    "title_en": "Major Shift in China Strategy? Reports: Nvidia Halts Shipment of 4 AI Chips Amid US Review",
-    "hashtags": [
-      "#Nvidia",
-      "#ChipExport",
-      "#USChinaTech",
-      "#AIHardware"
-    ],
-    "source_name": "星洲人",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Critical compliance warning for HK Enterprises and Developers regarding potential hardware shortages, impacting AI project timelines and supply chain resilience.",
-    "micro_personas": [
-      "HK Enterprise IT Director managing hardware procurement",
-      "AI Developer sourcing GPU clusters"
-    ],
-    "agent_signal": false,
-    "automation_level": 0,
-    "history_queries": [
-      "Nvidia export control updates",
-      "AI chip supply chain risks"
-    ]
-  },
-  {
-    "i": 97,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "阿里云Meoo和小红书合作 支持一键创作“小工具” - 电商派",
-    "title_en": "Alibaba Cloud Meoo Partners with Xiaohongshu to Enable One-Click Creation of Mini-Tools",
-    "hashtags": [
-      "#AlibabaCloud",
-      "#Xiaohongshu",
-      "#ContentCreation",
-      "#AIIntegration"
-    ],
-    "source_name": "电商派",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Platform is region-locked to mainland China, making the specific Xiaohongshu integration physically inaccessible and operationally irrelevant for Hong Kong users."
   },
   {
     "i": 98,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "对中国策略大转向？ 面临美国审查 消息：辉达暂停出货4款AI晶片 - 星洲人",
+    "title_en": "Major Shift in China Strategy? Nvidia Halts Shipment of 4 AI Chips Amid US Review",
+    "hashtags": [
+      "#Nvidia",
+      "#AIChips",
+      "#USChinaTech",
+      "#ExportControls",
+      "#Semiconductors"
+    ],
+    "source_name": "星洲人",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Export controls restrict hardware availability for mainland China, posing no direct operational impact or compliance risk to Hong Kong-based enterprises or developers."
+  },
+  {
+    "i": 100,
     "category": "tools_access",
     "ai1_suggestion": "",
     "title": "阿里云发布AI视频解决方案，支持完整作品生成及全球发布 - 雷峰网",
@@ -2062,27 +2040,46 @@
     "hashtags": [
       "#AlibabaCloud",
       "#AIVideo",
-      "#ContentProduction",
-      "#GlobalReach"
+      "#ContentCreation",
+      "#GenerativeAI",
+      "#MediaTech"
     ],
     "source_name": "雷峰网",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Provides SMEs and marketers with accessible AI video tools for global content production, reducing production costs and enhancing cross-border digital marketing efficiency for local businesses.",
+    "reason": "Provides SMEs and marketers with accessible generative video tools for global distribution, reducing production costs and enhancing digital marketing capabilities for local businesses.",
     "micro_personas": [
-      "SME Marketing Manager creating global ad campaigns",
-      "Content Creator automating video production workflows"
+      "SME Marketing Manager creating product videos",
+      "Content Creator generating short-form media"
     ],
     "agent_signal": false,
     "automation_level": 3,
     "history_queries": [
-      "Alibaba Cloud AI Video API",
-      "Global Content Distribution Tools"
+      "Alibaba Cloud AI Video Launch",
+      "Generative Video Tools SME"
     ]
   },
   {
-    "i": 99,
-    "category": "tech_background",
+    "i": 101,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "“全球治理之友小组”强调人工智能应服务于人类福祉 - 36Kr",
+    "title_en": "Friends of Global Governance Group Emphasizes AI Should Serve Human Well-being",
+    "hashtags": [
+      "#GlobalGovernance",
+      "#AIEthics",
+      "#HumanWellbeing",
+      "#InternationalPolicy",
+      "#ResponsibleAI"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "High-level ethical statements lack specific regulatory changes or actionable compliance requirements, offering no tangible utility for local business operations or risk management."
+  },
+  {
+    "i": 102,
+    "category": "work_sme",
     "ai1_suggestion": "",
     "title": "OpenAI：2027年将成为智能体企业发展之年 - 36Kr",
     "title_en": "OpenAI: 2027 Will Be the Year of Agentic Enterprise Development",
@@ -2090,269 +2087,256 @@
       "#OpenAI",
       "#AIAgents",
       "#EnterpriseAI",
-      "#FutureTech"
+      "#FutureOfWork",
+      "#BusinessAutomation"
     ],
     "source_name": "36Kr",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Pure speculative forecast without immediate product availability or actionable technical details, offering no tangible operational utility for current local business planning."
+    "reject_reason": "Speculative future prediction without current product availability or immediate operational impact, failing to provide actionable intelligence for current business planning or tool adoption."
   },
   {
-    "i": 100,
+    "i": 103,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "“我们正处于 AI 奇点期”：马斯克放话 1.8 万亿参数“循环”版 Grok 要来了 - IT之家",
-    "title_en": "We Are at the AI Singularity: Musk Teases 1.8 Trillion Parameter 'Loop' Version of Grok",
+    "title_en": "We Are in the AI Singularity: Musk Teases 1.8 Trillion Parameter 'Loop' Version of Grok",
     "hashtags": [
       "#ElonMusk",
       "#xAI",
       "#Grok",
+      "#LargeLanguageModels",
       "#AISingularity"
     ],
     "source_name": "IT之家",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Unreleased model teaser lacking accessible API or product details, providing no immediate technical utility or actionable intelligence for local developers or enterprises."
+    "reject_reason": "Unreleased model teaser lacks accessible API or deployment details, providing no immediate technical utility or architectural insight for local developers or enterprises."
   },
   {
-    "i": 101,
+    "i": 104,
     "category": "regulation_public",
     "ai1_suggestion": "",
     "title": "英伟达据报暂停向中国客户交付多款合规AI晶片 - 8world",
     "title_en": "Nvidia Reportedly Halts Delivery of Multiple Compliant AI Chips to Chinese Customers",
     "hashtags": [
       "#Nvidia",
-      "#Semiconductors",
+      "#AIChips",
       "#ExportControls",
-      "#AIHardware"
+      "#TechGeopolitics",
+      "#SupplyChain"
     ],
     "source_name": "8world",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Signals potential hardware supply chain disruptions and cost increases for local developers and enterprises, necessitating strategic adjustments in AI infrastructure procurement and deployment planning.",
-    "micro_personas": [
-      "Enterprise CTO planning AI infrastructure procurement",
-      "Developer assessing hardware availability for local model training"
-    ],
-    "agent_signal": false,
-    "automation_level": 0,
-    "history_queries": [
-      "Nvidia AI Chip Export Controls",
-      "AI Hardware Supply Chain Risks"
-    ]
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Strictly region-locked to mainland China export controls, offering no direct operational impact or compliance requirement for Hong Kong-based enterprises or developers."
   },
   {
-    "i": 102,
+    "i": 105,
     "category": "work_sme",
     "ai1_suggestion": "",
     "title": "日本企业票选 2026 年度汉字：变、耐、高、忍，凸显 AI 改变工作方式、经营环境严峻 - IT之家",
-    "title_en": "Japanese Companies Vote for 2026 Character of the Year: 'Change', 'Endurance', 'High', and 'Patience' Highlight AI's Impact on Work and Harsh Business Environment",
+    "title_en": "Japanese Companies Vote for 2026 Character of the Year: 'Change', 'Endurance', 'High', 'Patience' Highlight AI's Impact on Work and Harsh Business Environment",
     "hashtags": [
       "#AIWorkplace",
       "#BusinessTrends",
-      "#JapanEconomy",
-      "#CorporateCulture"
+      "#Japan",
+      "#CorporateCulture",
+      "#FutureOfWork"
     ],
     "source_name": "IT之家",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Cultural sentiment survey lacks actionable AI tooling, specific operational workflows, or verifiable technical capabilities for local business implementation."
+    "reject_reason": "Cultural sentiment analysis of Japanese corporate trends lacks tangible AI tooling, cost data, or actionable operational insights for Hong Kong business groups."
   },
   {
-    "i": 103,
+    "i": 106,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "AI 新型威胁下，谁的威胁检测与防护更扎实？七家安全厂商能力对照 - IT之家",
-    "title_en": "Under New AI Threats, Whose Detection and Protection Capabilities Are Stronger? A Comparison of Seven Security Vendors",
+    "title_en": "Under New AI Threats, Whose Detection and Protection Is More Robust? A Comparison of Seven Security Vendors",
     "hashtags": [
-      "#CyberSecurity",
+      "#Cybersecurity",
       "#AIThreats",
       "#SecurityVendors",
-      "#RiskManagement"
+      "#ThreatDetection",
+      "#InfoSec"
     ],
     "source_name": "IT之家",
     "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Provides critical benchmarking for HK SMEs and Professionals to select robust security vendors capable of defending against AI-generated phishing and deepfake attacks.",
+    "reason": "Provides critical security benchmarks for HK SMEs and Professionals to mitigate AI-driven phishing and deepfake risks, ensuring robust enterprise defense strategies.",
     "micro_personas": [
-      "SME IT Manager selecting a firewall vendor to block AI-generated phishing emails",
-      "Corporate Security Officer auditing vendor capabilities against new AI threat vectors"
+      "SME IT Manager auditing vendor security capabilities",
+      "Corporate Security Officer assessing AI threat detection tools"
     ],
     "agent_signal": false,
     "automation_level": 2,
     "history_queries": [
-      "Security Vendor AI Threat Detection Benchmark",
-      "Enterprise Cybersecurity AI Defense Capabilities"
+      "Security Vendor AI Threat Detection",
+      "Enterprise Deepfake Defense Strategies"
     ]
-  },
-  {
-    "i": 104,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "n8n混合编程与AI原生自动化实战：节点、代码与部署踩坑指南 - CSDN",
-    "title_en": "n8n Hybrid Programming and AI-Native Automation in Practice: A Guide to Nodes, Code, and Deployment Pitfalls",
-    "hashtags": [
-      "#Automation",
-      "#n8n",
-      "#AIIntegration",
-      "#DevOps"
-    ],
-    "source_name": "CSDN",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "Offers Developers and SMEs concrete deployment guides for n8n, enabling cost-effective, self-hosted AI automation of daily operational tasks without heavy cloud dependency.",
-    "micro_personas": [
-      "SME Operations Lead automating invoice processing using n8n and LLM nodes",
-      "Independent Developer building a custom AI chatbot backend with n8n"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "n8n AI Node Deployment Guide",
-      "Self-hosted AI Automation Workflow Setup"
-    ]
-  },
-  {
-    "i": 105,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "AI“基建狂魔”时代近尾声？-36氪 - 36kr",
-    "title_en": "Is the Era of AI 'Infrastructure Mania' Coming to an End?",
-    "hashtags": [
-      "#AIInfrastructure",
-      "#TechMarket",
-      "#InvestmentTrends",
-      "#AIIndustry"
-    ],
-    "source_name": "36kr",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Macro-economic speculation on infrastructure investment trends lacks specific technical details, API changes, or actionable tools for local developers."
-  },
-  {
-    "i": 106,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "AI次方变革，把AI放在指数位上 - 36Kr",
-    "title_en": "The AI Exponential Revolution: Placing AI in the Exponent Position",
-    "hashtags": [
-      "#AIRevolution",
-      "#ExponentialGrowth",
-      "#FutureTech",
-      "#StrategicAI"
-    ],
-    "source_name": "36Kr",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Abstract theoretical framework on exponential growth lacks concrete product releases, API shifts, or immediate operational utility for local users."
   },
   {
     "i": 107,
     "category": "tools_access",
     "ai1_suggestion": "",
-    "title": "16GB 优盘直启 Qwen AI 模型，RTX 3090 单卡实现 105.4 tok/s 吞吐 - IT之家",
-    "title_en": "Run Qwen AI Model Directly from 16GB USB Drive: Achieving 105.4 tok/s on Single RTX 3090",
+    "title": "n8n混合编程与AI原生自动化实战：节点、代码与部署踩坑指南 - CSDN",
+    "title_en": "n8n Hybrid Programming and AI-Native Automation in Practice: A Guide to Nodes, Code, and Deployment Pitfalls",
     "hashtags": [
-      "#LocalLLM",
-      "#HardwareOptimization",
-      "#QwenAI",
-      "#DeveloperTools"
+      "#n8n",
+      "#Automation",
+      "#AIIntegration",
+      "#DevOps",
+      "#WorkflowAutomation"
     ],
-    "source_name": "IT之家",
+    "source_name": "CSDN",
     "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Enables HK developers and SMEs to run high-performance local LLMs on affordable RTX 3090 hardware, reducing cloud API costs and ensuring data privacy for sensitive local operations.",
+    "reason": "Offers Developers and SMEs actionable deployment guides for AI workflow automation, enabling efficient task handling and reducing manual operational overhead.",
     "micro_personas": [
-      "HK Developer setting up a private local LLM server for code assistance",
-      "SME IT Manager deploying a cost-effective local AI chatbot for internal support"
+      "SME Operations Lead automating daily workflows",
+      "Developer implementing n8n AI integration nodes"
     ],
-    "agent_signal": false,
-    "automation_level": 3,
+    "agent_signal": true,
+    "automation_level": 4,
     "history_queries": [
-      "Qwen Model Local Inference Performance",
-      "RTX 3090 LLM Throughput Benchmarks"
+      "n8n AI Automation Deployment",
+      "Workflow Automation Best Practices"
     ]
   },
   {
     "i": 108,
     "category": "tech_background",
     "ai1_suggestion": "",
+    "title": "AI“基建狂魔”时代近尾声？-36氪 - 36kr",
+    "title_en": "Is the Era of the AI 'Infrastructure Maniac' Coming to an End?",
+    "hashtags": [
+      "#AIInfrastructure",
+      "#TechMarket",
+      "#Capex",
+      "#AIInvestment",
+      "#MarketTrends"
+    ],
+    "source_name": "36kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "High-level market speculation on AI infrastructure investment trends lacks specific technical details or actionable insights for local developers or businesses."
+  },
+  {
+    "i": 109,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "AI次方变革，把AI放在指数位上 - 36Kr",
+    "title_en": "AI Exponential Transformation: Placing AI in the Exponent Position",
+    "hashtags": [
+      "#AI",
+      "#ExponentialGrowth",
+      "#TechTrends",
+      "#Innovation"
+    ],
+    "source_name": "36Kr",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Pure conceptual marketing narrative lacking specific technical details, product releases, or actionable operational insights for local Hong Kong business groups."
+  },
+  {
+    "i": 110,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "16GB 优盘直启 Qwen AI 模型，RTX 3090 单卡实现 105.4 tok/s 吞吐 - IT之家",
+    "title_en": "16GB USB Drive Boots Qwen AI Model, RTX 3090 Single Card Achieves 105.4 tok/s Throughput",
+    "hashtags": [
+      "#Qwen",
+      "#LocalLLM",
+      "#Hardware",
+      "#AIPerformance"
+    ],
+    "source_name": "IT之家",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Enables developers and tech-savvy SMEs to deploy private, low-latency AI assistants on affordable hardware, reducing cloud dependency and data privacy risks.",
+    "micro_personas": [
+      "Indie Developer building a local RAG system for client data",
+      "SME IT Manager testing on-premise AI for sensitive document processing"
+    ],
+    "agent_signal": false,
+    "automation_level": 2,
+    "history_queries": [
+      "Qwen Model Local Deployment",
+      "RTX 3090 LLM Inference Benchmarks"
+    ]
+  },
+  {
+    "i": 111,
+    "category": "tech_background",
+    "ai1_suggestion": "",
     "title": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？ - 雷峰网",
-    "title_en": "Exclusive Interview with Yang Shuo of Po Xiao Intelligence: How the Youngest AI Professor in China Enables Robots to Touch the Physical World",
+    "title_en": "Exclusive Dialogue with Yang Shuo of Poxiao Intelligence: How the Youngest AI Professor in China Enables Robots to Touch the Physical World",
     "hashtags": [
       "#Robotics",
-      "#AIResearch",
+      "#AIProfessor",
       "#PhysicalAI",
       "#Innovation"
     ],
     "source_name": "雷峰网",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Pure academic research interview lacking specific product details, API access, or immediate operational utility for Hong Kong business groups."
+    "reject_reason": "Interview with an academic focusing on theoretical robotics research, lacking immediate commercial products or tools accessible to Hong Kong users."
   },
   {
-    "i": 109,
+    "i": 112,
     "category": "work_sme",
     "ai1_suggestion": "",
     "title": "2026年品牌AI可见度检测工具，哪款值得用 - IT之家",
-    "title_en": "2026 Brand AI Visibility Detection Tools: Which Ones Are Worth Using?",
+    "title_en": "2026 Brand AI Visibility Detection Tools: Which One Is Worth Using",
     "hashtags": [
       "#BrandVisibility",
-      "#AIMarketing",
-      "#SEOTools",
-      "#DigitalStrategy"
+      "#AITools",
+      "#MarketingTech",
+      "#SME"
     ],
     "source_name": "IT之家",
     "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Provides HK SMEs and marketers with tools to monitor how their brands are perceived by AI assistants, crucial for maintaining digital presence in the evolving AI search landscape.",
-    "micro_personas": [
-      "SME Marketing Manager tracking brand mentions in AI chatbots",
-      "Digital Agency Consultant auditing client visibility in LLM responses"
-    ],
-    "agent_signal": false,
-    "automation_level": 2,
-    "history_queries": [
-      "Brand AI Visibility Monitoring Tools",
-      "LLM Search Engine Optimization Strategies"
-    ]
+    "decision": "reject",
+    "reject_reason": "Focuses on brand visibility in AI search results, a niche marketing metric with limited immediate operational utility for general HK SMEs."
   },
   {
-    "i": 111,
+    "i": 114,
     "category": "regulation_public",
     "ai1_suggestion": "",
     "title": "被APP围墙挡住的豆包手机助手 - ThePaper.cn",
     "title_en": "Doubao Phone Assistant Blocked by App Walled Gardens",
     "hashtags": [
-      "#MobileAI",
+      "#Doubao",
       "#AppEcosystem",
-      "#Interoperability",
-      "#UserExperience"
+      "#MobileAI",
+      "#PlatformRestrictions"
     ],
     "source_name": "ThePaper.cn",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Specific to Chinese domestic app ecosystem interoperability issues, offering no direct technical or regulatory insight for Hong Kong users or businesses."
+    "reject_reason": "Discusses platform restrictions for a specific Chinese mobile assistant, irrelevant to Hong Kong users who primarily use global or local mobile ecosystems."
   },
   {
-    "i": 112,
+    "i": 115,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "贾跃亭放弃造车！12年烧掉近40亿美元：交付不足20辆；豆包手机官宣下线智能体服务，官方回应补偿方案；大众汽车在印度败诉面临80亿追税 - 雷峰网",
-    "title_en": "Jia Yueting Abandons Car Manufacturing After $4B Spend; Doubao Phone Ends Agent Service with Compensation Plan; VW Faces $8B Tax Back-Claim in India",
+    "title_en": "Jia Yueting Abandons Car Manufacturing After Burning Through $4B; Doubao Phone Ends Agent Service; VW Faces $800M Tax Back-Tax in India",
     "hashtags": [
       "#EVIndustry",
       "#CorporateNews",
-      "#AIUpdates",
-      "#GlobalBusiness"
+      "#AIHardware",
+      "#BusinessFailures"
     ],
     "source_name": "雷峰网",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Aggregated corporate news lacking specific AI technical details or actionable intelligence for Hong Kong developers, SMEs, or professionals."
+    "reject_reason": "Corporate failure news lacks actionable AI utility; Doubao agent discontinuation is minor and lacks specific local operational impact for HK groups."
   },
   {
-    "i": 113,
+    "i": 116,
     "category": "work_sme",
     "ai1_suggestion": "",
     "title": "2025开源AI Agent平台选型：从可视化搭建到企业私有化部署 - CSDN",
@@ -2364,84 +2348,66 @@
       "#PlatformSelection"
     ],
     "source_name": "CSDN",
-    "evidence_status": "official",
+    "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Provides SMEs and Developers with cost-effective, privacy-preserving AI agent deployment options, reducing reliance on expensive cloud APIs and enhancing data sovereignty for local businesses.",
+    "reason": "Provides SMEs and Developers with cost-effective, privacy-preserving options for deploying AI agents, reducing reliance on expensive SaaS and enhancing data control.",
     "micro_personas": [
       "SME IT Manager deploying private AI agents for customer support",
-      "Developer building custom workflow automation using open-source agent frameworks"
+      "Developer integrating open-source agent frameworks into internal tools"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
       "Open-source AI Agent Platform Selection",
-      "Enterprise Private Deployment Strategies"
-    ]
-  },
-  {
-    "i": 115,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案 - 量子位",
-    "title_en": "From Cloud to Edge: Soul, Huawei Cloud, and Yuanxi Jointly Create New AI Hardware Solution",
-    "hashtags": [
-      "#AIHardware",
-      "#EdgeComputing",
-      "#HuaweiCloud",
-      "#TechInnovation"
-    ],
-    "source_name": "量子位",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Focuses on specific Chinese cloud and hardware partnerships with limited immediate utility or accessibility for Hong Kong developers and SMEs."
-  },
-  {
-    "i": 116,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "消息：英伟达暂停对中国交付多款合规AI晶片 - 联合早报",
-    "title_en": "Report: NVIDIA Suspends Delivery of Multiple Compliant AI Chips to China",
-    "hashtags": [
-      "#NVIDIA",
-      "#ChipExport",
-      "#USChinaTech",
-      "#AISupplyChain"
-    ],
-    "source_name": "联合早报",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Critical supply chain warning for HK enterprises and developers relying on NVIDIA hardware, necessitating contingency planning for AI model training and inference infrastructure costs.",
-    "micro_personas": [
-      "Enterprise CTO planning AI infrastructure procurement",
-      "Developer assessing hardware availability for local model training"
-    ],
-    "agent_signal": false,
-    "automation_level": 0,
-    "history_queries": [
-      "NVIDIA Chip Export Restrictions",
-      "AI Hardware Supply Chain Risks"
+      "Enterprise Private Deployment AI Agents"
     ]
   },
   {
     "i": 117,
-    "category": "tech_background",
+    "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "曝英伟达罕见允许亚马逊采购 AI 芯片推迟一年付款，允许 Meta 公司推迟 90 天付款 - IT之家",
-    "title_en": "NVIDIA Rarely Allows Amazon to Delay AI Chip Payment by One Year and Meta by 90 Days",
+    "title": "消息：辉达暂停对中国 交付多款合规AI晶片 - www.chinapress.com.my",
+    "title_en": "NVIDIA Suspends Delivery of Multiple Compliant AI Chips to China",
     "hashtags": [
       "#NVIDIA",
-      "#Amazon",
-      "#Meta",
-      "#ChipMarket",
-      "#CorporateFinance"
+      "#ChipExport",
+      "#AIHardware",
+      "#TechRegulation"
     ],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Corporate financing terms between US tech giants have negligible direct impact on Hong Kong SMEs, developers, or local operational workflows."
+    "source_name": "www.chinapress.com.my",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Critical for Developers and SMEs to assess supply chain risks and alternative hardware sources, ensuring business continuity for AI-dependent operations in Hong Kong.",
+    "micro_personas": [
+      "SME CTO evaluating alternative GPU suppliers for AI workloads",
+      "Developer planning infrastructure costs amidst chip export restrictions"
+    ],
+    "agent_signal": false,
+    "automation_level": 0,
+    "history_queries": [
+      "NVIDIA AI Chip Export Restrictions",
+      "AI Hardware Supply Chain Risks"
+    ]
   },
   {
     "i": 118,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案 - 量子位",
+    "title_en": "From Cloud to Edge: Soul, Huawei Cloud, and Yuanxi Jointly Launch New AI Hardware Solution",
+    "hashtags": [
+      "#AIHardware",
+      "#HuaweiCloud",
+      "#EdgeComputing",
+      "#TechPartnership"
+    ],
+    "source_name": "量子位",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Specific partnership between Chinese entities lacks clear evidence of accessibility or immediate utility for Hong Kong users and businesses."
+  },
+  {
+    "i": 120,
     "category": "work_sme",
     "ai1_suggestion": "",
     "title": "2026 To B观察：AI工作平台会取代企业软件吗？ - 雷峰网",
@@ -2449,135 +2415,110 @@
     "hashtags": [
       "#EnterpriseSoftware",
       "#AIPlatforms",
-      "#BusinessTech",
-      "#FutureOfWork"
+      "#BusinessTrends",
+      "#DigitalTransformation"
     ],
     "source_name": "雷峰网",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Speculative industry commentary on future software trends lacks concrete, actionable tools or immediate operational advantages for current Hong Kong business users."
+    "reject_reason": "Speculative industry trend analysis lacks concrete product details or immediate actionable insights for local operational decision-making."
   },
   {
-    "i": 119,
-    "category": "tools_access",
+    "i": 121,
+    "category": "tech_background",
     "ai1_suggestion": "",
     "title": "n8n AI原生自动化：结构化输出与混合编程实战 - CSDN",
-    "title_en": "n8n AI-Native Automation: Structured Outputs and Hybrid Programming in Practice",
-    "hashtags": [
-      "#n8n",
-      "#AIAutomation",
-      "#WorkflowAutomation",
-      "#HybridProgramming"
-    ],
+    "title_en": "",
+    "hashtags": [],
     "source_name": "CSDN",
-    "evidence_status": "official",
+    "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Enables HK SMEs and developers to automate complex workflows using n8n's AI nodes, reducing manual data handling and improving operational efficiency for local businesses.",
+    "reason": "Enables HK developers and SMEs to build robust AI workflows using open-source n8n, reducing dependency on proprietary cloud services and enhancing local data control.",
     "micro_personas": [
-      "SME Operations Manager automating invoice processing",
-      "Full-stack Developer building AI-driven internal tools"
+      "HK Developer building internal AI automation pipelines",
+      "SME Ops Manager automating customer support workflows"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
       "n8n AI nodes implementation",
-      "Structured output automation workflows"
+      "Structured output LLM integration"
     ]
   },
   {
-    "i": 120,
-    "category": "work_sme",
+    "i": 122,
+    "category": "tech_background",
     "ai1_suggestion": "",
     "title": "企业级AI Agent调度中枢：多智能体协同与长链路工作流实战 - CSDN",
-    "title_en": "Enterprise-Grade AI Agent Orchestration: Multi-Agent Collaboration and Long-Chain Workflow Practice",
-    "hashtags": [
-      "#AIAgents",
-      "#EnterpriseAI",
-      "#MultiAgentSystems",
-      "#WorkflowOrchestration"
-    ],
+    "title_en": "",
+    "hashtags": [],
     "source_name": "CSDN",
-    "evidence_status": "official",
+    "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Provides HK enterprises with scalable multi-agent orchestration patterns, allowing complex task decomposition and automated execution across departments, enhancing productivity for large teams.",
+    "reason": "Provides HK enterprises with architectural patterns for deploying complex multi-agent systems, improving operational efficiency in finance and logistics sectors.",
     "micro_personas": [
-      "Enterprise IT Architect designing agent systems",
-      "HR Director automating multi-step recruitment workflows"
+      "Enterprise Architect designing AI agent infrastructure",
+      "Tech Lead implementing multi-agent workflow systems"
     ],
     "agent_signal": true,
     "automation_level": 5,
     "history_queries": [
       "Multi-agent system architecture",
-      "Enterprise workflow orchestration AI"
+      "Enterprise AI workflow orchestration"
     ]
-  },
-  {
-    "i": 121,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "腾讯 WorkBuddy 接入近 50 款 AI 创作工具，号称一个工作台走完创作全链路 - IT之家",
-    "title_en": "Tencent WorkBuddy Integrates Nearly 50 AI Creation Tools, Claiming a Single Workbench for the Entire Creative Chain",
-    "hashtags": [
-      "#Tencent",
-      "#AICreation",
-      "#ProductivityTools",
-      "#WorkBuddy"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Tencent WorkBuddy is region-locked to mainland China, making it physically inaccessible and non-compliant for Hong Kong users seeking local utility."
-  },
-  {
-    "i": 122,
-    "category": "learning_family",
-    "ai1_suggestion": "",
-    "title": "加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能 - IT之家",
-    "title_en": "Canada Launches Free National AI 'General Education' Course to Help Citizens Understand and Use Artificial Intelligence",
-    "hashtags": [
-      "#AIEducation",
-      "#DigitalLiteracy",
-      "#Canada",
-      "#PublicPolicy"
-    ],
-    "source_name": "IT之家",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Canadian national education policy is geographically irrelevant to Hong Kong residents, offering no direct operational utility or local compliance impact."
   },
   {
     "i": 123,
     "category": "tech_background",
     "ai1_suggestion": "",
+    "title": "腾讯 WorkBuddy 接入近 50 款 AI 创作工具，号称一个工作台走完创作全链路 - IT之家",
+    "title_en": "",
+    "hashtags": [],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Tencent WorkBuddy is region-locked to mainland China, making it physically inaccessible and irrelevant for Hong Kong users seeking local utility."
+  },
+  {
+    "i": 124,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能 - IT之家",
+    "title_en": "",
+    "hashtags": [],
+    "source_name": "IT之家",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Canadian national AI literacy program is geographically restricted and offers no direct operational utility or tool access for Hong Kong target groups."
+  },
+  {
+    "i": 125,
+    "category": "tech_background",
+    "ai1_suggestion": "",
     "title": "Dify工作流节点本质：Schema驱动的LLM原子执行单元 - CSDN",
-    "title_en": "The Essence of Dify Workflow Nodes: Schema-Driven LLM Atomic Execution Units",
-    "hashtags": [
-      "#Dify",
-      "#LLM",
-      "#WorkflowDesign",
-      "#SchemaDriven"
-    ],
+    "title_en": "",
+    "hashtags": [],
     "source_name": "CSDN",
-    "evidence_status": "official",
+    "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Helps HK developers understand Dify's underlying schema-driven architecture, enabling more robust and predictable LLM integration for custom enterprise applications and API stability.",
+    "reason": "Clarifies Dify's technical architecture for HK developers, enabling precise control over LLM execution and facilitating custom AI application development.",
     "micro_personas": [
-      "Backend Developer optimizing LLM API calls",
-      "AI Engineer designing custom workflow nodes"
+      "HK Developer customizing Dify workflow nodes",
+      "AI Engineer optimizing LLM execution units"
     ],
-    "agent_signal": false,
-    "automation_level": 3,
+    "agent_signal": true,
+    "automation_level": 4,
     "history_queries": [
       "Dify workflow schema design",
       "LLM atomic execution units"
     ]
   },
   {
-    "i": 124,
+    "i": 126,
     "category": "regulation_public",
     "ai1_suggestion": "",
     "title": "AI驱动的金融科技平台怎样实践ESG？这有一个“科技向善”样本_公司新闻 - 证券之星",
-    "title_en": "How AI-Driven Fintech Platforms Practice ESG: A 'Technology for Good' Sample",
+    "title_en": "How AI-Driven Fintech Platforms Practice ESG: A 'Technology for Good' Case Study",
     "hashtags": [
       "#Fintech",
       "#ESG",
@@ -2590,7 +2531,7 @@
     "reject_reason": "Corporate ESG PR lacks specific AI tool details or actionable compliance guidance for local SMEs or professionals."
   },
   {
-    "i": 125,
+    "i": 127,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "ARIS：让科研流程自动化、可复现的工作流引擎 - CSDN",
@@ -2607,7 +2548,7 @@
     "reject_reason": "Niche scientific research workflow tool lacks immediate operational utility for general HK business groups or developers."
   },
   {
-    "i": 126,
+    "i": 128,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单 - 量子位",
@@ -2621,14 +2562,14 @@
     "source_name": "量子位",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Academic 3D generation benchmark is too specialized and lacks direct practical application for local developers or SMEs."
+    "reject_reason": "Academic benchmark for 3D asset generation offers no direct operational advantage or tool access for local developers."
   },
   {
-    "i": 127,
-    "category": "tools_access",
+    "i": 129,
+    "category": "tech_background",
     "ai1_suggestion": "",
     "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027 - 智源社区",
-    "title_en": "NetEase Youdao's Zhang Yi: AI Product Competition Shifts to Intent Entry, Voice Interaction to Hit Key Turning Point in 2-3 Years",
+    "title_en": "NetEase Youdao's Zhang Yi: AI Product Competition Shifts to Intent Entry Points, Voice Interaction to Hit Key Inflection Point in Next 2-3 Years",
     "hashtags": [
       "#VoiceInteraction",
       "#AIProducts",
@@ -2638,10 +2579,10 @@
     "source_name": "智源社区",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Speculative industry trend commentary without specific tool releases or immediate actionable insights for local users."
+    "reject_reason": "High-level industry trend prediction lacks specific tool availability or immediate actionable insights for local users."
   },
   {
-    "i": 128,
+    "i": 130,
     "category": "regulation_public",
     "ai1_suggestion": "",
     "title": "美国收紧晶片管制 星展：台湾经济增长或减0.5个百分点 - 联合早报",
@@ -2655,14 +2596,14 @@
     "source_name": "联合早报",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Macro-economic semiconductor policy news lacks direct AI-specific operational impact or immediate utility for local target groups."
+    "reject_reason": "Macro-economic impact on Taiwan lacks direct AI-specific operational relevance or immediate utility for HK target groups."
   },
   {
-    "i": 130,
+    "i": 132,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "求婚智能体不是聊天机器人：大模型、工具与多轮记忆的工程闭环 - CSDN",
-    "title_en": "Proposal Agent Is Not a Chatbot: Engineering Closed Loop of Large Models, Tools, and Multi-Turn Memory",
+    "title_en": "Proposal Agent Is Not a Chatbot: Engineering Closed Loop of Large Models, Tools, and Multi-turn Memory",
     "hashtags": [
       "#AIEngineering",
       "#LLM",
@@ -2672,21 +2613,21 @@
     "source_name": "CSDN",
     "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Provides Developers with architectural patterns for building robust, stateful AI agents, enhancing local application development capabilities beyond simple chatbots.",
+    "reason": "Provides Developers with architectural patterns for building robust, stateful AI agents, enhancing local application development capabilities and reducing trial-and-error in complex workflow automation.",
     "micro_personas": [
-      "Backend Developer building stateful customer support bots",
-      "AI Engineer designing multi-step workflow automation agents"
+      "Backend Developer building a customer support bot with memory",
+      "Tech Lead designing an internal AI assistant architecture"
     ],
     "agent_signal": true,
-    "automation_level": 3,
+    "automation_level": 4,
     "history_queries": [
       "LLM Agent Architecture",
-      "Multi-Turn Memory Implementation",
+      "Multi-turn Memory Implementation",
       "Tool Use Engineering"
     ]
   },
   {
-    "i": 131,
+    "i": 133,
     "category": "regulation_public",
     "ai1_suggestion": "",
     "title": "欧盟拟立法禁止 AI 解雇员工，要求重大雇佣决策必须由人类做出 - IT之家",
@@ -2700,21 +2641,21 @@
     "source_name": "IT之家",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Signals global regulatory trends for HR Professionals and Employers, prompting early compliance adjustments for AI-driven recruitment and performance management tools in HK.",
+    "reason": "Signals a global compliance trend for HR Professionals and Employers, necessitating audits of AI-driven recruitment tools to ensure human oversight and mitigate legal risks in hiring processes.",
     "micro_personas": [
       "HR Director reviewing AI recruitment vendor contracts",
-      "Compliance Officer assessing AI bias in hiring processes"
+      "Compliance Officer assessing AI usage in termination workflows"
     ],
     "agent_signal": false,
     "automation_level": 1,
     "history_queries": [
       "EU AI Act Employment",
-      "AI Hiring Bias Regulation",
-      "Human Oversight in HR AI"
+      "AI Hiring Compliance",
+      "Human-in-the-loop HR"
     ]
   },
   {
-    "i": 132,
+    "i": 134,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "Anthropic CEO 阿莫迪：AI 发展必须建立“熔断机制” - IT之家",
@@ -2722,8 +2663,8 @@
     "hashtags": [
       "#AISafety",
       "#Anthropic",
-      "#TechGovernance",
-      "#RiskManagement"
+      "#ResponsibleAI",
+      "#TechGovernance"
     ],
     "source_name": "IT之家",
     "evidence_status": "thin_or_unclear",
@@ -2731,96 +2672,96 @@
     "reject_reason": "High-level philosophical statement on AI safety governance without specific technical vulnerabilities, actionable security patches, or immediate operational risks for local users."
   },
   {
-    "i": 133,
+    "i": 135,
     "category": "tools_access",
     "ai1_suggestion": "",
     "title": "n8n：AI原生自动化底座与混合编程工作流实践指南 - CSDN",
-    "title_en": "n8n: AI-Native Automation Foundation and Hybrid Programming Workflow Practice Guide",
+    "title_en": "n8n: A Practical Guide to AI-Native Automation Foundations and Hybrid Programming Workflows",
     "hashtags": [
       "#n8n",
       "#WorkflowAutomation",
       "#AIIntegration",
-      "#DevOps"
+      "#LowCode"
     ],
     "source_name": "CSDN",
     "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Offers SMEs and Developers a practical, low-code pathway to automate complex business processes using AI, reducing development overhead and increasing operational efficiency.",
+    "reason": "Offers SMEs and Developers a practical, low-code pathway to automate complex workflows using AI, reducing development overhead and enabling rapid deployment of intelligent business solutions.",
     "micro_personas": [
-      "SME Operations Manager automating invoice processing with AI",
-      "Full-stack Developer integrating LLMs into existing n8n workflows"
+      "SME Owner automating invoice processing with AI",
+      "No-code Developer building an AI-powered lead qualification workflow"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
       "n8n AI Integration",
-      "Low-Code AI Automation",
-      "Hybrid Programming Workflows"
+      "Low-code Automation",
+      "Workflow AI Nodes"
     ]
   },
   {
-    "i": 134,
-    "category": "tech_background",
+    "i": 136,
+    "category": "learning_family",
     "ai1_suggestion": "",
     "title": "汇亘智能发布AI科研平台，打通调研与实验-36氪 - www.36kr.com",
-    "title_en": "Huigeng Intelligence Launches AI Research Platform, Bridging Research and Experimentation",
+    "title_en": "Huigeng Intelligence Launches AI Research Platform, Bridging Literature Review and Experimental Workflows",
     "hashtags": [
       "#AIResearch",
       "#ScientificInnovation",
-      "#TechPlatform",
+      "#AcademicTools",
       "#R&D"
     ],
     "source_name": "www.36kr.com",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Niche scientific research platform launch with limited immediate applicability to general HK business, education, or consumer sectors; lacks broad operational utility."
+    "reject_reason": "Niche academic research platform with limited immediate utility for general HK students or parents, lacking broad educational or family-oriented application value."
   },
   {
-    "i": 135,
+    "i": 137,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "国产 AI 算力新引擎：DeepSeek 携手华为开发评测集，昇腾效率暴涨 3.57 倍 - IT之家",
-    "title_en": "Domestic AI Compute Engine: DeepSeek Partners with Huawei on Evaluation Sets, Boosting Ascend Efficiency by 3.57x",
+    "title_en": "Domestic AI Compute Engine: DeepSeek Partners with Huawei on Evaluation Sets, Ascend Efficiency Surges 3.57x",
     "hashtags": [
-      "#AICompute",
-      "#HuaweiAscend",
       "#DeepSeek",
-      "#TechInfrastructure"
+      "#HuaweiAscend",
+      "#AICompute",
+      "#DomesticTech"
     ],
     "source_name": "IT之家",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Significant efficiency gains on domestic hardware offer cost-effective inference options for HK developers and SMEs seeking to reduce API costs or self-host models.",
+    "reason": "Developers and SMEs can leverage optimized Ascend-DeepSeek stacks for cost-effective local inference, reducing reliance on expensive US cloud APIs for data-sensitive tasks.",
     "micro_personas": [
-      "HK Developer optimizing inference costs",
-      "SME CTO evaluating self-hosted AI infrastructure"
+      "HK Developer optimizing LLM inference costs on domestic hardware",
+      "SME CTO evaluating local AI infrastructure for data privacy"
     ],
     "agent_signal": false,
     "automation_level": 3,
     "history_queries": [
       "DeepSeek Ascend optimization",
-      "Huawei NPU AI performance"
+      "Huawei AI compute efficiency"
     ]
   },
   {
-    "i": 136,
+    "i": 138,
     "category": "regulation_public",
     "ai1_suggestion": "",
     "title": "ASML陷出口管制争议荷兰反对美国立法对欧洲企业施加许可要求财经新闻Financial News - AAstocks",
     "title_en": "ASML Caught in Export Control Dispute as Netherlands Opposes US Legislation Imposing Licensing Requirements on European Firms",
     "hashtags": [
-      "#ExportControls",
       "#ASML",
-      "#USChinaTech",
-      "#Semiconductors"
+      "#ExportControls",
+      "#Semiconductors",
+      "#Geopolitics"
     ],
     "source_name": "AAstocks",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Geopolitical export control dispute lacks direct, immediate operational impact or specific AI tool availability changes for Hong Kong local businesses."
+    "reject_reason": "Geopolitical export control dispute lacks direct AI product utility or immediate operational impact for Hong Kong local businesses and developers."
   },
   {
-    "i": 138,
+    "i": 140,
     "category": "real_use",
     "ai1_suggestion": "",
     "title": "可灵AI发布Kling 4.5 Preview，登顶LibTV、Higgsfield Arena双榜 - 雷峰网",
@@ -2834,10 +2775,10 @@
     "source_name": "雷峰网",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Top-ranked video generation tool provides SMEs and marketers with high-quality, cost-effective content creation capabilities for local advertising and social media campaigns.",
+    "reason": "Marketing teams and SMEs can use Kling 4.5 for high-quality video ad generation, enhancing creative output without expensive production crews.",
     "micro_personas": [
       "SME Marketing Manager creating video ads",
-      "Content Creator producing short-form video"
+      "Content Creator generating short-form video assets"
     ],
     "agent_signal": false,
     "automation_level": 4,
@@ -2847,45 +2788,45 @@
     ]
   },
   {
-    "i": 139,
+    "i": 141,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "当 GPT-6.3 开始做视频，Seedance怎么办？ - 36Kr",
     "title_en": "When GPT-6.3 Starts Making Videos, What Happens to Seedance?",
     "hashtags": [
       "#GPT6",
-      "#VideoAI",
       "#Seedance",
-      "#AICompetition"
+      "#VideoAI",
+      "#CompetitiveLandscape"
     ],
     "source_name": "36Kr",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Speculative competitive analysis of unreleased models lacks concrete product details or immediate actionable utility for local developers or businesses."
+    "reject_reason": "Speculative competitive analysis of hypothetical GPT-6.3 video capabilities lacks verifiable product release or immediate actionable utility for local users."
   },
   {
-    "i": 140,
+    "i": 142,
     "category": "learning_family",
     "ai1_suggestion": "",
     "title": "外地大学生来北京学AI怎么选？基地、资质与协议核查 - 中华网",
-    "title_en": "How Should Non-Local Students Choose AI Training in Beijing? A Guide to Bases, Qualifications, and Agreement Verification",
+    "title_en": "How Should Non-Local University Students Choose AI Training in Beijing? Checking Bases, Qualifications, and Agreements",
     "hashtags": [
       "#AIEducation",
       "#StudentGuide",
-      "#BeijingAI",
+      "#Beijing",
       "#CareerDevelopment"
     ],
     "source_name": "中华网",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Region-locked educational guide for Beijing-based training programs is physically inaccessible and irrelevant to Hong Kong students or local institutions."
+    "reject_reason": "Guide for Beijing-based AI training is geographically restricted and irrelevant to Hong Kong students seeking local or remote educational opportunities."
   },
   {
-    "i": 142,
+    "i": 144,
     "category": "regulation_public",
     "ai1_suggestion": "",
     "title": "英国 CMA 发布临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp - IT之家",
-    "title_en": "UK CMA Issues Interim Measures: Mandates Meta to Open WhatsApp to Third-Party AI Agents",
+    "title_en": "UK CMA Issues Interim Measures Requiring Meta to Open WhatsApp to Third-Party AI Agents",
     "hashtags": [
       "#WhatsApp",
       "#AIRegulation",
@@ -2896,20 +2837,20 @@
     "source_name": "IT之家",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Sets a global precedent for AI agent interoperability, signaling future API openness for HK developers and SMEs to build automated customer service workflows on WhatsApp.",
+    "reason": "Sets precedent for open AI agent access, enabling HK developers and SMEs to build WhatsApp-based automation tools without platform lock-in risks.",
     "micro_personas": [
       "HK SME Owner automating customer support via WhatsApp AI agents",
-      "Developer building cross-platform AI chatbots for local retail"
+      "Developer building cross-platform AI integrations for local businesses"
     ],
     "agent_signal": true,
     "automation_level": 3,
     "history_queries": [
-      "Meta WhatsApp API AI agent access",
-      "UK CMA interim measures Meta AI"
+      "Meta WhatsApp API access",
+      "UK CMA AI regulation"
     ]
   },
   {
-    "i": 143,
+    "i": 145,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "韩国SK海力士拟斥资数千亿日元在日本建芯片厂-36氪 - 36kr",
@@ -2918,16 +2859,16 @@
       "#SKHynix",
       "#Semiconductors",
       "#Japan",
-      "#ChipManufacturing",
+      "#Manufacturing",
       "#TechInvestment"
     ],
     "source_name": "36kr",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Pure semiconductor manufacturing investment news lacks direct AI software utility or immediate operational impact for Hong Kong local target groups."
+    "reject_reason": "Hardware manufacturing investment lacks direct AI software utility or immediate operational impact for Hong Kong local target groups."
   },
   {
-    "i": 144,
+    "i": 146,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "甲骨文试图驳斥“AI 悲观论”：2027 至 2030 财年投资资金已全部落实 - IT之家",
@@ -2937,15 +2878,15 @@
       "#AIInvestment",
       "#CloudComputing",
       "#TechEconomy",
-      "#Infrastructure"
+      "#CorporateStrategy"
     ],
     "source_name": "IT之家",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Corporate financial investment announcement lacks specific product details or immediate technical utility for local developers or SMEs."
+    "reject_reason": "Corporate financial strategy and investment confirmation lack specific product details or tangible operational advantages for local users."
   },
   {
-    "i": 145,
+    "i": 147,
     "category": "real_use",
     "ai1_suggestion": "",
     "title": "从剧本到成片：搭建AI视频自动化生产流水线的完整实践 - CSDN",
@@ -2954,26 +2895,26 @@
       "#AIVideo",
       "#ContentCreation",
       "#Automation",
-      "#VideoProduction",
-      "#AIWorkflow"
+      "#MediaProduction",
+      "#Workflow"
     ],
     "source_name": "CSDN",
     "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Provides actionable workflow automation for HK content creators and SMEs to reduce video production costs and increase output efficiency using AI tools.",
+    "reason": "Provides actionable workflow automation for HK content creators and SMEs to reduce video production costs and increase output efficiency.",
     "micro_personas": [
       "HK Marketing Manager automating social media video content",
-      "Freelance Video Editor implementing AI-assisted editing workflows"
+      "Freelance Video Editor using AI pipelines for faster delivery"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
-      "AI video production pipeline automation",
-      "Script to video AI workflow tools"
+      "AI video generation tools",
+      "Content automation workflows"
     ]
   },
   {
-    "i": 146,
+    "i": 148,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "AGI新纪元：智能体如何突破软件生态壁垒 - Baidu AI Cloud",
@@ -2988,41 +2929,58 @@
     "source_name": "Baidu AI Cloud",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Vague conceptual article about AGI agents without specific tool availability, pricing, or verifiable operational benefits for local users."
+    "reject_reason": "High-level conceptual discussion of AGI agents lacks specific tool availability, pricing, or verifiable operational utility for local groups."
   },
   {
-    "i": 147,
+    "i": 149,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "人工智能融资成本飙升，Anthropic罕见出手为数据中心出租方分担利息-36氪 - www.36kr.com",
+    "title_en": "AI Financing Costs Soar as Anthropic Rarely Steps In to Share Data Center Interest Burden",
+    "hashtags": [
+      "#AIInfrastructure",
+      "#DataCenterFinance",
+      "#Anthropic",
+      "#TechEconomics"
+    ],
+    "source_name": "www.36kr.com",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Pure corporate financing news for US data centers; no direct API cost, tool access, or operational utility for Hong Kong developers or SMEs."
+  },
+  {
+    "i": 150,
     "category": "price_free",
     "ai1_suggestion": "",
     "title": "阿里云百炼调整DeepSeek系列模型闲忙时时段 - Jiemian.com",
-    "title_en": "Alibaba Cloud Bailian Adjusts Peak and Off-Peak Hours for DeepSeek Model Series",
+    "title_en": "Alibaba Cloud Bailian Adjusts Peak and Off-Peak Time Slots for DeepSeek Model Series",
     "hashtags": [
       "#AlibabaCloud",
       "#DeepSeek",
       "#APIPricing",
-      "#AIInfrastructure"
+      "#CloudServices"
     ],
     "source_name": "Jiemian.com",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Optimizes API costs for HK developers and SMEs by enabling off-peak batch processing, reducing operational expenses for AI-integrated applications.",
+    "reason": "Provides cost optimization strategies for HK developers and SMEs using Alibaba Cloud, allowing them to reduce API expenses by scheduling non-critical AI tasks during off-peak hours.",
     "micro_personas": [
-      "HK Developer scheduling batch data processing during off-peak hours to minimize API costs",
-      "SME CTO optimizing cloud budget by shifting non-critical AI inference tasks to low-cost windows"
+      "HK SME IT Manager scheduling batch data processing during off-peak hours to cut cloud bills",
+      "Freelance Developer optimizing DeepSeek API usage costs for client projects"
     ],
     "agent_signal": false,
-    "automation_level": 3,
+    "automation_level": 2,
     "history_queries": [
-      "Alibaba Cloud Bailian DeepSeek pricing",
-      "DeepSeek API off-peak discount"
+      "Alibaba Cloud Bailian DeepSeek pricing update",
+      "DeepSeek API off-peak discount rates"
     ]
   },
   {
-    "i": 148,
+    "i": 151,
     "category": "regulation_public",
     "ai1_suggestion": "",
     "title": "主打“自研 + 人人可用”，韩国总统李在明官宣“全民 AI”今日上线 - IT之家",
-    "title_en": "South Korea's President Lee Jae-myung Launches 'National AI' Initiative Focused on In-House Development and Universal Accessibility",
+    "title_en": "South Korea President Lee Jae-myung Launches 'National AI' Platform Emphasizing In-House Development and Universal Accessibility",
     "hashtags": [
       "#NationalAI",
       "#SouthKorea",
@@ -3032,6 +2990,6 @@
     "source_name": "IT之家",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "South Korea-specific national policy with no direct operational impact, compliance requirement, or accessible tooling for Hong Kong local target groups."
+    "reject_reason": "South Korea-specific national platform launch; strictly region-locked and physically inaccessible to Hong Kong users, offering no local operational utility."
   }
 ]
