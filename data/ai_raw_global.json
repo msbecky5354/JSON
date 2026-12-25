@@ -3,31 +3,454 @@
     "i": 1,
     "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "Trump confirms he will sign AI chip export bill as China threatens retaliation - Cryptopolitan",
-    "title_en": "Trump Confirms He Will Sign AI Chip Export Bill as China Threatens Retaliation",
+    "title": "China urges Trump to block US chip bill, warns of 'resolute' countermeasures - The Economic Times",
+    "title_en": "China Urges Trump to Block U.S. Chip Bill, Warns of 'Resolute' Countermeasures",
     "hashtags": [
-      "#AIRegulation",
-      "#ExportControls",
-      "#USChinaRelations"
+      "#USChinaRelations",
+      "#SemiconductorPolicy",
+      "#TechRegulation"
     ],
-    "source_name": "Cryptopolitan",
-    "evidence_status": "official",
+    "source_name": "The Economic Times",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Lacks AI content; focuses solely on geopolitical chip policy without AI relevance for Hong Kong audiences."
+  },
+  {
+    "i": 2,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "Supermicro Servers Smuggled Nvidia AI Chips to China - 조선일보",
+    "title_en": "Supermicro Servers Smuggled Nvidia AI Chips to China",
+    "hashtags": [
+      "#SupplyChainSecurity",
+      "#AIHardware",
+      "#ExportControl"
+    ],
+    "source_name": "조선일보",
+    "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "Hong Kong hardware importers, SMEs and developers must monitor US export restrictions, as limited AI chip supply could raise costs and delay projects, impacting operational continuity.",
+    "reason": "Highlights illegal AI chip smuggling risk, prompting Hong Kong enterprises and IT security teams to tighten supply‑chain checks, protecting professionals and elderly users from compromised AI devices.",
     "micro_personas": [
-      "SME hardware procurement manager",
-      "AI developer sourcing GPUs"
+      "IT Security Manager reviewing hardware procurement",
+      "Compliance Officer overseeing import regulations"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Supermicro + Smuggle",
+      "Nvidia + ExportControl"
+    ]
+  },
+  {
+    "i": 3,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "AI Coding: Even With Tied Benchmark Scores, 'Ease of Use' Differs — Cognition Analyzes Real-World Usage Data - BigGo Finance",
+    "title_en": "AI Coding: Even With Similar Benchmark Scores, 'Ease of Use' Differs — Cognition Analyzes Real-World Usage Data",
+    "hashtags": [
+      "#AICoding",
+      "#Usability",
+      "#DeveloperTools",
+      "#RealWorldData"
+    ],
+    "source_name": "BigGo Finance",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Shows that AI coding assistants with similar benchmark scores differ in ease of use, guiding Hong Kong developers and office workers to select tools that boost coding speed and reduce errors.",
+    "micro_personas": [
+      "Software Developer integrating AI code suggestions",
+      "Project Manager evaluating productivity tools"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "AI Coding Tool + Usability Study",
+      "Developer + Productivity"
+    ]
+  },
+  {
+    "i": 4,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "Morningstar Sees Capex for Six Tech Giants Including Google, Microsoft Reaching $1.2 Trillion in 2027 - TradingKey",
+    "title_en": "Morningstar Projects Capex for Six Tech Giants Including Google and Microsoft to Reach $1.2 Trillion by 2027",
+    "hashtags": [
+      "#TechInvestment",
+      "#Capex2027",
+      "#BigTech",
+      "#MarketForecast"
+    ],
+    "source_name": "TradingKey",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "No AI element; discusses generic tech capex forecasts, offering no actionable AI insight for local target groups."
+  },
+  {
+    "i": 5,
+    "category": "price_free",
+    "ai1_suggestion": "",
+    "title": "Claude AI Pricing India (2027): Pro ₹1,999, Plans & Comparison - TechMitra",
+    "title_en": "Claude AI Pricing in India (2027): ₹1,999, Plans & Comparison",
+    "hashtags": [
+      "#AIPricing",
+      "#ClaudeAI",
+      "#IndiaTech",
+      "#CostComparison"
+    ],
+    "source_name": "TechMitra",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Provides updated Claude AI pricing, enabling Hong Kong startups and freelance developers to evaluate affordable subscription tiers, potentially lowering AI service costs and expanding access for SMEs.",
+    "micro_personas": [
+      "Freelance Developer budgeting AI tool costs",
+      "Startup Founder selecting AI service plan"
     ],
     "agent_signal": true,
     "automation_level": 1,
     "history_queries": [
-      "AI Chip Export Bill + Impact",
-      "Regulation + Procurement"
+      "Claude AI + Pricing",
+      "SME + CostEvaluation"
     ]
   },
   {
-    "i": 2,
+    "i": 6,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "Google DeepMind benchmark: top AI agents still fail nearly a third of everyday tasks - Arageek",
+    "title_en": "Google DeepMind benchmark: top AI agents still fail nearly a third of everyday tasks",
+    "hashtags": [
+      "#AIPerformance",
+      "#Benchmark",
+      "#EverydayTasks",
+      "#DeepMind"
+    ],
+    "source_name": "Arageek",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Office workers and SME managers can gauge AI tool reliability, avoiding costly mis‑adoptions, and adjust workflows based on demonstrated failure rates in everyday tasks, improving productivity and risk management.",
+    "micro_personas": [
+      "Office worker using AI for email drafting",
+      "SME manager evaluating AI chatbot"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "AI Agents + Benchmark",
+      "Office Workers + Tool Evaluation"
+    ]
+  },
+  {
+    "i": 7,
     "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "Asian markets mixed as US-China trade truce offsets chip tensions - Yahoo Finance Singapore",
+    "title_en": "Asian markets mixed as US-China trade truce offsets chip tensions",
+    "hashtags": [
+      "#AsianMarkets",
+      "#USChinaTrade",
+      "#ChipIndustry",
+      "#MarketAnalysis"
+    ],
+    "source_name": "Yahoo Finance Singapore",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article focuses on market and chip trade dynamics without any AI content, offering no AI utility for Hong Kong audiences."
+  },
+  {
+    "i": 8,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "Trump says will not veto US chip export control bill - Arab News",
+    "title_en": "Trump says will not veto US chip export control bill",
+    "hashtags": [
+      "#USPolicy",
+      "#ChipExport",
+      "#Regulation",
+      "#TradeControl"
+    ],
+    "source_name": "Arab News",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Content deals solely with US chip export policy and lacks any AI element relevant to Hong Kong target groups."
+  },
+  {
+    "i": 10,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "Japan’s Cabinet Approves Five-Year AI and Chip Investment Plan - Unite.AI",
+    "title_en": "Japan’s Cabinet Approves Five-Year AI and Chip Investment Plan",
+    "hashtags": [
+      "#JapanAI",
+      "#ChipInvestment",
+      "#TechPolicy",
+      "#FiveYearPlan"
+    ],
+    "source_name": "Unite.AI",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Developers and entrepreneurs gain insight into Japan’s AI‑chip funding roadmap, enabling cross‑border collaborations, talent recruitment, and strategic planning for Hong Kong startups seeking regional investment and technology partnerships.",
+    "micro_personas": [
+      "Software developer seeking AI hardware partners",
+      "Startup founder planning AI product launch"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "AI Investment + Policy",
+      "Developers + Hardware Partnerships"
+    ]
+  },
+  {
+    "i": 13,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "Gemini Alternatives: 10 AI Apps Like Gemini, Matched to Why You Are Leaving - Fello AI",
+    "title_en": "Gemini Alternatives: 10 AI Apps Like Gemini, Matched to Why You Are Leaving",
+    "hashtags": [
+      "#AIApps",
+      "#GeminiAlternatives",
+      "#Productivity",
+      "#ToolComparison"
+    ],
+    "source_name": "Fello AI",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Office workers and students receive a ready list of comparable AI apps, allowing immediate trial, cost‑effective selection, and integration into daily tasks such as drafting, summarising, and data analysis.",
+    "micro_personas": [
+      "Student using AI for research summarisation",
+      "Office employee automating weekly report generation"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "AI Apps + Comparison",
+      "Students + Productivity Tools"
+    ]
+  },
+  {
+    "i": 14,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "From Selling GPUs to Leasing and Revenue Sharing, How Is Nvidia's Profit Model Changing? - TradingKey",
+    "title_en": "From Selling GPUs to Leasing and Revenue Sharing, How Is Nvidia's Profit Model Changing?",
+    "hashtags": [
+      "#Nvidia",
+      "#ProfitModel",
+      "#GPULeasing",
+      "#AIHardware",
+      "#TechBusiness"
+    ],
+    "source_name": "TradingKey",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "HK developers and AI‑focused SMEs gain cost‑predictable GPU compute via leasing, reducing upfront capital and accelerating prototype cycles for local AI projects.",
+    "micro_personas": [
+      "AI startup CTO",
+      "Freelance ML engineer"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Nvidia + Leasing",
+      "GPU compute + Cost"
+    ]
+  },
+  {
+    "i": 15,
+    "category": "price_free",
+    "ai1_suggestion": "",
+    "title": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free - Fello AI",
+    "title_en": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free",
+    "hashtags": [
+      "#DeepSeek",
+      "#APIpricing",
+      "#AIcost",
+      "#ChatFree",
+      "#DeveloperTools"
+    ],
+    "source_name": "Fello AI",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "The new DeepSeek pricing dramatically cuts LLM usage costs, allowing Hong Kong startups, freelancers, and educational projects to embed conversational AI without exceeding tight budgets.",
+    "micro_personas": [
+      "Fintech startup product manager",
+      "University student developer"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "DeepSeek + Pricing",
+      "API + Cost reduction"
+    ]
+  },
+  {
+    "i": 16,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "Is Trump’s New AI Chip Law About to Trigger Another US-China Trade War? - Modern Diplomacy",
+    "title_en": "Is Trump’s New AI Chip Law About to Trigger Another US-China Trade War?",
+    "hashtags": [
+      "#AIChipLaw",
+      "#USChina",
+      "#TradeWar",
+      "#Regulation",
+      "#TechPolicy"
+    ],
+    "source_name": "Modern Diplomacy",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Potential US restrictions on AI chips could disrupt Hong Kong import pipelines, prompting local manufacturers and SaaS firms to reassess compliance and diversify hardware sourcing strategies.",
+    "micro_personas": [
+      "Electronics import manager",
+      "Local AI SaaS provider"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "US policy + AI chips",
+      "Hong Kong + Import restrictions"
+    ]
+  },
+  {
+    "i": 17,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion - YourStory.com",
+    "title_en": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+    "hashtags": [
+      "#IndiaRetail",
+      "#AICommerce",
+      "#Growth2027",
+      "#QuickCommerce",
+      "#SMEExpansion"
+    ],
+    "source_name": "YourStory.com",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "India’s AI‑enabled retail surge demonstrates practical quick‑commerce tools, offering Hong Kong SMEs actionable insights to adopt AI inventory, demand forecasting, and delivery optimisation for growth.",
+    "micro_personas": [
+      "Boutique retailer owner",
+      "SME logistics manager"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "India retail + AI",
+      "SME + Quick commerce"
+    ]
+  },
+  {
+    "i": 18,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas - The Economic Times",
+    "title_en": "Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas",
+    "hashtags": [
+      "#ElonMusk",
+      "#Grok48",
+      "#AIModel",
+      "#BetaRelease",
+      "#TechInnovation"
+    ],
+    "source_name": "The Economic Times",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Grok 4.8’s massive looped model provides Hong Kong developers with cutting‑edge language capabilities, enabling sophisticated applications such as multilingual assistants and complex data analysis ahead of competitors.",
+    "micro_personas": [
+      "AI research lab lead",
+      "Startup CTO"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Grok + Model release",
+      "Developer + Large LLM"
+    ]
+  },
+  {
+    "i": 19,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom - Bloomberg.com",
+    "title_en": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom",
+    "hashtags": [
+      "#AIEconomy",
+      "#TradeImpact",
+      "#AsiaTech",
+      "#MarketTrends"
+    ],
+    "source_name": "Bloomberg.com",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "HK entrepreneurs and SMEs can leverage Thailand’s AI‑driven import surge to identify emerging AI hardware and software demand, guiding regional supply‑chain expansion and product positioning for competitive advantage.",
+    "micro_personas": [
+      "HK startup founder exploring AI hardware partnerships",
+      "SME procurement manager evaluating AI component imports"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "Thailand + AI Import Surge",
+      "HK + AI Supply Chain Strategy"
+    ]
+  },
+  {
+    "i": 20,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "China Says US Chip Curbs Will Backfire, Spurring Breakthroughs - Bloomberg.com",
+    "title_en": "China Says US Chip Curbs Will Backfire, Spurring Breakthroughs",
+    "hashtags": [
+      "#ChipPolicy",
+      "#USChina",
+      "#TechRegulation",
+      "#Innovation"
+    ],
+    "source_name": "Bloomberg.com",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "HK AI developers and enterprise IT teams should monitor China’s chip policy shift, as reduced US restrictions may accelerate local AI chip availability, enabling faster model training and cost‑effective deployment.",
+    "micro_personas": [
+      "HK AI developer planning GPU acquisition",
+      "Enterprise IT manager assessing AI hardware roadmap"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "China + Chip Policy Shift",
+      "HK + AI Hardware Availability"
+    ]
+  },
+  {
+    "i": 21,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "Trump confirms he will sign AI chip export bill as China threatens retaliation - Cryptopolitan",
+    "title_en": "Trump confirms he will sign AI chip export bill as China threatens retaliation",
+    "hashtags": [
+      "#AIExport",
+      "#USPolicy",
+      "#Geopolitics",
+      "#ChipLegislation"
+    ],
+    "source_name": "Cryptopolitan",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Hong Kong firms must anticipate the US AI‑chip export bill’s constraints, adjusting procurement strategies to mitigate supply risks and explore alternative vendors, ensuring uninterrupted AI service delivery.",
+    "micro_personas": [
+      "HK CTO sourcing AI accelerators",
+      "Data center operator planning hardware upgrades"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "US + AI Chip Export Bill",
+      "HK + AI Procurement Planning"
+    ]
+  },
+  {
+    "i": 22,
+    "category": "price_free",
     "ai1_suggestion": "",
     "title": "Claude Pricing 2026: Plans, API Costs, Claude Code, Bedrock - Fello AI",
     "title_en": "Claude Pricing 2026: Plans, API Costs, Claude Code, Bedrock",
@@ -35,781 +458,606 @@
       "#AIPricing",
       "#ClaudeAI",
       "#APICosts",
-      "#CloudServices"
+      "#TechBudget"
     ],
     "source_name": "Fello AI",
-    "evidence_status": "thin_or_unclear",
+    "evidence_status": "official",
     "decision": "accept",
-    "reason": "Developers and startups in Hong Kong can leverage the new Claude pricing tiers to reduce API costs, enabling more experiments and faster product iteration without exceeding limited budgets.",
+    "reason": "HK developers and SMEs can plan budgets using Claude’s 2026 pricing, comparing tiered API costs to optimize spend, select appropriate models, and accelerate product development timelines.",
     "micro_personas": [
-      "Startup AI engineer",
-      "Freelance ML consultant"
+      "Freelance AI developer budgeting Claude API usage",
+      "Product manager at SME evaluating Claude integration"
     ],
     "agent_signal": true,
-    "automation_level": 0,
+    "automation_level": 3,
     "history_queries": [
-      "Claude Pricing + Budgeting",
-      "API Costs + Startup"
+      "Claude + 2026 Pricing",
+      "HK + AI API Cost Management"
     ]
   },
   {
-    "i": 3,
-    "category": "tech_background",
+    "i": 23,
+    "category": "price_free",
     "ai1_suggestion": "",
     "title": "How Much Does AI Cost in 2026? The Complete Pricing Comparison - Fello AI",
     "title_en": "How Much Does AI Cost in 2026? The Complete Pricing Comparison",
     "hashtags": [
       "#AICosts",
-      "#PricingComparison",
-      "#AI2026",
-      "#TechEconomics"
+      "#Pricing2026",
+      "#TechFinance",
+      "#AIComparison"
     ],
     "source_name": "Fello AI",
-    "evidence_status": "thin_or_unclear",
+    "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Local SMEs and developers can use the 2026 pricing matrix to benchmark providers, optimizing spend and avoiding overpriced solutions, directly improving cost efficiency for projects.",
+    "reason": "Hong Kong startups and AI teams gain actionable insight from the 2026 AI pricing comparison, allowing them to benchmark providers, negotiate better rates, and align AI investments with fiscal goals.",
     "micro_personas": [
-      "SME IT manager",
-      "Independent AI researcher"
+      "Startup founder selecting cost‑effective AI vendor",
+      "Corporate AI team lead benchmarking AI service pricing"
     ],
     "agent_signal": true,
-    "automation_level": 0,
+    "automation_level": 3,
     "history_queries": [
-      "AI Cost Comparison + Decision",
-      "Pricing Matrix + Optimization"
+      "AI + 2026 Pricing Comparison",
+      "HK + AI Budget Benchmarking"
     ]
   },
   {
-    "i": 4,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group - Inc42",
-    "title_en": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
-    "hashtags": [
-      "#CyberSecurity",
-      "#AIAttack",
-      "#Ransomware",
-      "#ThreatIntelligence"
-    ],
-    "source_name": "Inc42",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Elderly and professional users in Hong Kong face heightened deepfake and ransomware risks; awareness and updated security protocols are essential to protect personal data and business assets.",
-    "micro_personas": [
-      "Elderly home internet user",
-      "Corporate security officer"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "AI Attack Campaign + Warning",
-      "Ransomware + Mitigation"
-    ]
-  },
-  {
-    "i": 5,
-    "category": "tech_background",
+    "i": 24,
+    "category": "price_free",
     "ai1_suggestion": "",
     "title": "Grok Pricing Dec 2026: Subscription Plans $8 to $200 - Fello AI",
-    "title_en": "Grok Pricing Dec 2026: Subscription Plans $8 to $200",
+    "title_en": "Grok Pricing December 2026: Subscription Plans from $8 to $200 – Fello AI",
     "hashtags": [
+      "#AIpricing",
+      "#subscription",
       "#GrokAI",
-      "#SubscriptionPricing",
-      "#AIPlans",
-      "#TechPricing"
+      "#costanalysis",
+      "#HKtech"
     ],
     "source_name": "Fello AI",
-    "evidence_status": "thin_or_unclear",
+    "evidence_status": "official",
     "decision": "accept",
-    "reason": "Developers and small enterprises can adopt Grok's tiered plans to access large language models at predictable costs, supporting local product development without large upfront investment.",
+    "reason": "HK SMEs and freelance developers can compare Grok’s $8‑$200 plans to budget constraints, enabling cost‑effective AI integration for content generation, data analysis, and workflow automation across marketing and reporting tasks.",
     "micro_personas": [
-      "Junior AI developer",
-      "Small SaaS startup founder"
+      "Freelance developer building AI‑powered dashboards",
+      "SME owner automating marketing copy"
     ],
     "agent_signal": true,
-    "automation_level": 0,
+    "automation_level": 3,
     "history_queries": [
-      "Grok Pricing + Adoption",
-      "Subscription Plans + Budgeting"
+      "Grok + Pricing",
+      "AI Tool + Cost Comparison"
     ]
   },
   {
-    "i": 7,
+    "i": 25,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "Major Tech Giants Collectively Shut Down Agents: The Knockout Round for AI Agents Has Started - 36Kr",
-    "title_en": "Major Tech Giants Jointly Shut Down AI Agents: The Knockout Round for AI Agents Begins",
+    "title_en": "Major Tech Giants Jointly Shut Down AI Agents: The Knockout Round for AI Agents Has Begun",
     "hashtags": [
-      "#AIAgents",
-      "#TechGiants",
-      "#AIRegulation",
-      "#Safety"
+      "#AIagents",
+      "#techgiants",
+      "#safety",
+      "#trust",
+      "#HKAI"
     ],
     "source_name": "36Kr",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Elderly users in Hong Kong rely on voice assistants; the shutdown warns them of potential scams, while professionals must audit AI‑agent deployments to mitigate security and privacy risks.",
-    "micro_personas": [
-      "Elderly voice‑assistant user",
-      "Corporate IT security officer"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "AI Agents + Shutdown",
-      "Tech Giants + Safety Policy"
-    ]
-  },
-  {
-    "i": 8,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Elon Musk Switches to 1.8-Trillion-Parameter Looped Model, Grok 4.8 Beta Due Shortly After Christmas - BigGo Finance",
-    "title_en": "Elon Musk Switches to a 1.8‑Trillion‑Parameter Looped Model; Grok 4.8 Beta Expected Soon After Christmas",
-    "hashtags": [
-      "#ElonMusk",
-      "#LargeLanguageModel",
-      "#Grok48",
-      "#AIInnovation"
-    ],
-    "source_name": "BigGo Finance",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "HK developers can study the 1.8‑trillion‑parameter looped design to build more efficient large‑model pipelines, reducing compute costs for startups and research labs.",
-    "micro_personas": [
-      "AI startup developer",
-      "Research engineer"
-    ],
-    "agent_signal": false,
-    "automation_level": 1,
-    "history_queries": [
-      "Elon Musk + Model Release",
-      "Grok + Beta Announcement"
-    ]
-  },
-  {
-    "i": 11,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst - TradingView",
-    "title_en": "Dan Ives Says Chip Sell‑off Is Overdone Compared to AI Build‑out Strength; Hyperscaler Capex to Drive Next Upswing",
-    "hashtags": [
-      "#ChipMarket",
-      "#AIInvestment",
-      "#Capex",
-      "#TechStocks"
-    ],
-    "source_name": "TradingView",
     "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "SMEs and entrepreneurs in Hong Kong can anticipate stable chip supplies and price trends, enabling informed budgeting for AI infrastructure and avoiding supply bottlenecks.",
+    "reason": "Elderly Hong Kong users and corporate professionals receive heightened warnings as leading platforms pull AI agents, reducing exposure to malicious deep‑fake scams and preserving data privacy in online banking and health‑info applications.",
     "micro_personas": [
-      "SME IT manager",
-      "Entrepreneur planning AI deployment"
-    ],
-    "agent_signal": false,
-    "automation_level": 2,
-    "history_queries": [
-      "Chip Market + Selloff",
-      "AI Buildout + Capex Influence"
-    ]
-  },
-  {
-    "i": 12,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "Anthropic restricts Claude: concerns over AI safety filters - KarloBag.eu",
-    "title_en": "Anthropic Limits Claude Access Over Concerns About AI Safety Filters",
-    "hashtags": [
-      "#Anthropic",
-      "#Claude",
-      "#AISafety",
-      "#ContentFilters"
-    ],
-    "source_name": "KarloBag.eu",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Professionals and developers in Hong Kong must adjust workflows as Claude’s access tightens, ensuring compliance with safety standards and seeking alternative models for uninterrupted AI assistance.",
-    "micro_personas": [
-      "Corporate AI developer",
-      "Professional consultant using AI writing tools"
-    ],
-    "agent_signal": false,
-    "automation_level": 2,
-    "history_queries": [
-      "Anthropic + Claude Restriction",
-      "AI Safety + Filter Concerns"
-    ]
-  },
-  {
-    "i": 15,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Google Gemini 5 Release Date: What We Know So Far - Fello AI",
-    "title_en": "Google Gemini 5 Release Date: Current Information and Expectations",
-    "hashtags": [
-      "#GoogleGemini",
-      "#Gemini5",
-      "#AIRelease",
-      "#TechUpdates"
-    ],
-    "source_name": "Fello AI",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "HK developers can schedule roadmap updates to incorporate Gemini 5’s advanced features, gaining competitive edge and preparing for new API pricing or quota structures.",
-    "micro_personas": [
-      "App developer targeting Gemini API",
-      "AI researcher tracking model releases"
-    ],
-    "agent_signal": false,
-    "automation_level": 1,
-    "history_queries": [
-      "Google + Gemini 5",
-      "Model Release + Timeline"
-    ]
-  },
-  {
-    "i": 16,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents - TechCrunch",
-    "title_en": "In Defense of OpenAI’s Anti-Capitalist Poet AI Agents",
-    "hashtags": [
-      "#AIArt",
-      "#CreativeAgents",
-      "#OpenAI",
-      "#TechPhilosophy"
-    ],
-    "source_name": "TechCrunch",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Conceptual discussion lacks concrete AI utility for Hong Kong audiences, offering no actionable tool, cost benefit, or security insight."
-  },
-  {
-    "i": 17,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-    "title_en": "In Defense of OpenAI’s Anti-Capitalist Poet AI Agents – A Tale of Polyamorous Video‑Game Weddings and Artistic Priorities",
-    "hashtags": [
-      "#AIStorytelling",
-      "#ArtOverWork",
-      "#OpenAI",
-      "#AI Ethics"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Philosophical narrative provides no practical AI application, cost impact, or compliance relevance for Hong Kong target groups."
-  },
-  {
-    "i": 18,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "Anthropic mandates 30-day data retention on Claude Opus 5.6, even for ZDR customers - Notebookcheck",
-    "title_en": "Anthropic Sets 30‑Day Data Retention Policy for Claude Opus 5.6, Including ZDR Customers",
-    "hashtags": [
-      "#DataRetention",
-      "#AIPrivacy",
-      "#Anthropic",
-      "#Regulation"
-    ],
-    "source_name": "Notebookcheck",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong SMEs and developers using Claude must adjust workflows to meet the 30‑day retention rule, ensuring compliance with local data protection expectations and avoiding penalties.",
-    "micro_personas": [
-      "SME AI product manager",
-      "Developer integrating Claude API"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "Anthropic + DataRetention",
-      "Claude + Compliance"
-    ]
-  },
-  {
-    "i": 19,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "Trump says he will sign AI chip export controls bill despite ‘lots of problems’ - Arageek",
-    "title_en": "Trump Says He Will Sign AI Chip Export Controls Bill Despite ‘Lots of Problems’",
-    "hashtags": [
-      "#AIExportControls",
-      "#USPolicy",
-      "#TechRegulation",
-      "#NationalSecurity"
-    ],
-    "source_name": "Arageek",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Local hardware startups and enterprise IT teams may face supply constraints for AI accelerators, prompting early sourcing strategies or alternative architectures to maintain project timelines.",
-    "micro_personas": [
-      "Hardware startup CTO",
-      "Enterprise IT procurement officer"
+      "Senior citizen using voice assistants",
+      "Corporate compliance officer reviewing AI tool usage"
     ],
     "agent_signal": true,
     "automation_level": 1,
     "history_queries": [
-      "US + AIChipExport",
-      "Hong Kong + HardwareSupply"
-    ]
-  },
-  {
-    "i": 22,
-    "category": "price_free",
-    "ai1_suggestion": "",
-    "title": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them - Fello AI",
-    "title_en": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them",
-    "hashtags": [
-      "#FreeAI",
-      "#OpenSourceAI",
-      "#AIModels2026",
-      "#CostFree"
-    ],
-    "source_name": "Fello AI",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Free 2026 models let Hong Kong SMEs, developers, and students deploy AI solutions at zero cost, accelerating innovation and reducing operational expenses.",
-    "micro_personas": [
-      "SME founder",
-      "Student AI researcher"
-    ],
-    "agent_signal": false,
-    "automation_level": 3,
-    "history_queries": [
-      "FreeAI + Models2026",
-      "CostFree + HKSME"
+      "Tech giants + Agent Shutdown",
+      "AI safety + Platform policy"
     ]
   },
   {
     "i": 29,
-    "category": "real_use",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "AI Capex May Have Peaked! Man Group Estimates Five Tech Giants Face $150 Billion Free Cash Flow Gap Next Year - BigGo Finance",
-    "title_en": "AI Capex May Have Peaked! Man Group Estimates Five Tech Giants Face $150 Billion Free Cash Flow Gap Next Year",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents - TechCrunch",
+    "title_en": "In Defense of OpenAI’s Anti‑Capitalist Poet AI Agents",
     "hashtags": [
-      "#AIInvestment",
-      "#TechFinance",
-      "#HongKongMarkets"
+      "#AIethics",
+      "#poetryAI",
+      "#OpenAI",
+      "#techculture",
+      "#HKinnovation"
     ],
-    "source_name": "BigGo Finance",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong employers and SME CFOs can use the capex forecast to adjust AI budgets, avoiding cash‑flow strain and aligning investment with realistic market funding trends.",
-    "micro_personas": [
-      "Financial analyst evaluating AI budget allocations",
-      "SME CFO planning technology investments"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "Man Group + Estimate AI Capex Gap",
-      "Tech Giants + Free Cash Flow"
-    ]
+    "source_name": "TechCrunch",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article discusses poetic AI agents without technical details, offering little actionable insight for Hong Kong developers or infrastructure planning."
   },
   {
-    "i": 32,
-    "category": "tools_access",
+    "i": 31,
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "AI coding startup Factory acquires browser-agent maker Composite - The Next Web",
-    "title_en": "AI coding startup Factory acquires browser-agent maker Composite",
+    "title": "OpenAI's GPT-Ada Is a Discovery Machine It Won't Sell You — and Anthropic's Own Data Shows How Fast the Race Is Moving - BigGo Finance",
+    "title_en": "OpenAI’s GPT‑Ada Is a Discovery Machine It Won’t Sell – Anthropic Data Shows How Fast the Race Is Moving",
     "hashtags": [
-      "#AICoding",
-      "#StartupAcquisition",
-      "#DeveloperTools"
+      "#GPTAda",
+      "#AIresearch",
+      "#competition",
+      "#discoveryAI",
+      "#HKAI"
     ],
-    "source_name": "The Next Web",
-    "evidence_status": "official",
+    "source_name": "BigGo Finance",
+    "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "HK developers and startup CTOs gain immediate access to an integrated AI coding environment with browser‑agent features, streamlining web‑automation tasks and accelerating product prototyping.",
+    "reason": "HK developers can leverage GPT‑Ada’s rapid knowledge extraction for prototype research, while SMEs gain low‑cost discovery tools to accelerate product ideation and market analysis without extensive data pipelines in under‑one‑hour cycles.",
     "micro_personas": [
-      "Full‑stack developer building web applications",
-      "Startup CTO evaluating AI coding tools"
+      "AI researcher prototyping with GPT‑Ada",
+      "SME product manager exploring market trends"
     ],
     "agent_signal": true,
-    "automation_level": 3,
+    "automation_level": 4,
     "history_queries": [
-      "Factory + Acquire Composite",
-      "Composite + Browser-agent integration"
+      "GPT‑Ada + Discovery",
+      "AI model + Competitive analysis"
     ]
   },
   {
     "i": 33,
     "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "Trump says he will sign sweeping chip export controls. US stocks move lower - investingLive",
-    "title_en": "Trump says he will sign sweeping chip export controls. US stocks move lower",
+    "title": "Trump says he will sign AI chip export control bill into law - upi",
+    "title_en": "Trump Says He Will Sign AI Chip Export Control Bill Into Law",
     "hashtags": [
-      "#ChipExport",
-      "#Regulation",
-      "#USChinaTech"
+      "#AIregulation",
+      "#chipexport",
+      "#policy",
+      "#USChina",
+      "#HKtechpolicy"
     ],
-    "source_name": "investingLive",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The article focuses on chip export policy without direct AI content, offering no actionable AI insight for Hong Kong audiences."
+    "source_name": "upi",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong tech firms and manufacturers must assess new US chip export restrictions, adjusting procurement strategies to ensure compliance and avoid supply disruptions for AI hardware deployments in cloud services and edge devices.",
+    "micro_personas": [
+      "Hardware procurement manager navigating export rules",
+      "AI startup CTO planning infrastructure sourcing"
+    ],
+    "agent_signal": false,
+    "automation_level": 0,
+    "history_queries": [
+      "US + Chip Export Bill",
+      "AI hardware + Compliance"
+    ]
   },
   {
     "i": 34,
-    "category": "price_free",
-    "ai1_suggestion": "",
-    "title": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free - Fello AI",
-    "title_en": "DeepSeek API Pricing 2026: $0.15/1M Off-Peak, Chat Free",
-    "hashtags": [
-      "#AIPricing",
-      "#APIcost",
-      "#DeepSeek"
-    ],
-    "source_name": "Fello AI",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Local SMEs and freelance developers can lower operating costs by leveraging DeepSeek’s sub‑cent‑per‑million API rates, enabling affordable AI integration for chatbots and analytics.",
-    "micro_personas": [
-      "Startup developer integrating language models",
-      "SME product manager budgeting AI services"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "DeepSeek + Pricing update",
-      "API + Cost reduction"
-    ]
-  },
-  {
-    "i": 35,
     "category": "tools_access",
     "ai1_suggestion": "",
-    "title": "9 Best AI Music Video Generator Tools in 2026 - BBN Times",
-    "title_en": "9 Best AI Music Video Generator Tools in 2026",
+    "title": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them - Fello AI",
+    "title_en": "Best Free AI Models in 2026: Which Ones Cost Nothing and Where to Use Them",
     "hashtags": [
-      "#AIMusic",
-      "#VideoGeneration",
-      "#CreativeTools"
+      "#FreeAI",
+      "#OpenSource",
+      "#AIModels",
+      "#Tech2026"
     ],
-    "source_name": "BBN Times",
+    "source_name": "Fello AI",
     "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "Entrepreneurs and marketing professionals in Hong Kong can adopt listed AI video generators to produce high‑quality music videos quickly, reducing production budgets and expanding digital outreach.",
+    "reason": "HK SMEs and startup founders can adopt listed free models to build cost‑effective AI services, while students and developers gain immediate access for learning and prototyping.",
     "micro_personas": [
-      "Digital marketing specialist creating promotional videos",
-      "Independent musician producing AI‑generated music videos"
+      "SME founder building marketing AI",
+      "Developer prototyping NLP application"
     ],
-    "agent_signal": true,
+    "agent_signal": false,
     "automation_level": 3,
     "history_queries": [
-      "AI music video tools + 2026",
-      "Creative professionals + AI video generation"
-    ]
-  },
-  {
-    "i": 36,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "OpenAI resumes AI agent experiment after security breach - The American Bazaar",
-    "title_en": "OpenAI resumes AI agent experiment after security breach - The American Bazaar",
-    "hashtags": [
-      "#AI",
-      "#Security",
-      "#AgentExperiment"
-    ],
-    "source_name": "The American Bazaar",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong elderly users and corporate security officers should be alerted to OpenAI’s agent breach, prompting immediate patching and stricter AI‑agent usage policies to prevent phishing and data theft.",
-    "micro_personas": [
-      "Elderly users concerned about AI phishing scams",
-      "Corporate security officers managing AI agent risks"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "OpenAI + Security breach",
-      "AI agents + Vulnerability"
+      "Free AI Models + List",
+      "OpenSource AI + Deploy"
     ]
   },
   {
     "i": 37,
     "category": "real_use",
     "ai1_suggestion": "",
-    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI - TechCrunch",
-    "title_en": "Maven Pet tracks your dog’s vitals so you can chew them over with AI - TechCrunch",
+    "title": "Sage-NCP-Preview-9B-Instruct vs ZoomGain-9B: 2 Jobs - OrcaRouter",
+    "title_en": "Sage-NCP-Preview-9B-Instruct vs ZoomGain-9B: 2 Jobs",
     "hashtags": [
-      "#PetTech",
-      "#AIHealth",
-      "#AnimalWellbeing"
+      "#ModelComparison",
+      "#AIJobs",
+      "#SageNCP",
+      "#ZoomGain"
     ],
-    "source_name": "TechCrunch",
-    "evidence_status": "official",
+    "source_name": "OrcaRouter",
+    "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "HK pet‑owning families can use Maven Pet’s AI health tracker to detect early canine issues, reducing veterinary costs and enabling timely care through smartphone alerts.",
+    "reason": "HR professionals can select the higher‑performing model for resume screening, while developers gain benchmark data to integrate the optimal model into internal workflow tools.",
     "micro_personas": [
-      "Pet‑owning parents monitoring dog health",
-      "Veterinary clinic staff using AI health data"
+      "HR analyst evaluating AI for candidate shortlisting",
+      "Developer integrating language model for internal chatbot"
     ],
     "agent_signal": false,
-    "automation_level": 2,
-    "history_queries": [
-      "Maven Pet + Health monitoring",
-      "AI pet vitals + HK market"
-    ]
-  },
-  {
-    "i": 38,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies - Inc42",
-    "title_en": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies - Inc42",
-    "hashtags": [
-      "#PhysicalAI",
-      "#IndiaTech",
-      "#Industry4.0"
-    ],
-    "source_name": "Inc42",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Developers and SMEs in Hong Kong can adopt edge‑AI models highlighted in the article to enhance logistics, warehouse automation, and smart manufacturing, driving cost‑effective physical AI solutions locally.",
-    "micro_personas": [
-      "Startup founders exploring AI‑enabled logistics",
-      "Developers building edge AI solutions for manufacturing"
-    ],
-    "agent_signal": false,
-    "automation_level": 3,
-    "history_queries": [
-      "Physical AI + Logistics",
-      "Edge computing + AI development"
-    ]
-  },
-  {
-    "i": 39,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "Why tech made us feel insane this year",
-    "title_en": "Why tech made us feel insane this year | The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-    "hashtags": [
-      "#TechStress",
-      "#MentalHealth",
-      "#AIImpact"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Office workers and professionals in Hong Kong should recognize AI‑driven stress highlighted in the piece, prompting companies to embed mental‑health resources and AI‑usage guidelines to safeguard wellbeing.",
-    "micro_personas": [
-      "Office workers experiencing AI‑induced burnout",
-      "HR managers designing mental‑health programs"
-    ],
-    "agent_signal": false,
-    "automation_level": 1,
-    "history_queries": [
-      "AI stress + Workplace",
-      "Mental health + Technology"
-    ]
-  },
-  {
-    "i": 40,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data - Inc42",
-    "title_en": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data - Inc42",
-    "hashtags": [
-      "#AIRegulation",
-      "#Payments",
-      "#DataSharing"
-    ],
-    "source_name": "Inc42",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK fintech firms and AI developers must monitor India’s proposed AI‑agent payment rules to anticipate similar regulatory moves, ensuring data‑privacy compliance and secure cross‑border transaction designs.",
-    "micro_personas": [
-      "Fintech product managers ensuring regulatory compliance",
-      "Developers integrating AI payment agents"
-    ],
-    "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
-      "AI agents + Payment regulation",
-      "Data sharing + AI compliance"
-    ]
-  },
-  {
-    "i": 41,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "10 Best AI Apps for iPhone in 2026 (Tested & Ranked) - Fello AI",
-    "title_en": "10 Best AI Apps for iPhone in 2026 (Tested & Ranked) - Fello AI",
-    "hashtags": [
-      "#AIApps",
-      "#iPhone",
-      "#TechTrends",
-      "#Productivity"
-    ],
-    "source_name": "Fello AI",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Hong Kong office workers and students can instantly adopt top-ranked AI iPhone apps to streamline note‑taking, language translation, and data analysis, enhancing daily productivity without extra hardware.",
-    "micro_personas": [
-      "Office worker using iPhone for reports",
-      "Student preparing research presentations"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "iPhone Users + Discover AI Apps",
-      "Students + Enhance Study Tools"
+      "Model Comparison + Evaluate",
+      "AI Model + JobTask Performance"
     ]
   },
   {
     "i": 42,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "Popular to-do app Things now works with ChatGPT and Claude - TechCrunch",
-    "title_en": "Popular To-Do App Things Now Works with ChatGPT and Claude",
-    "hashtags": [
-      "#Productivity",
-      "#ChatGPT",
-      "#Claude",
-      "#AIIntegration"
-    ],
-    "source_name": "TechCrunch",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong professionals and SMEs can link Things with ChatGPT/Claude to auto‑generate task summaries, prioritize items, and reduce manual entry, saving time in daily workflow.",
-    "micro_personas": [
-      "Project manager automating to‑do lists",
-      "Freelancer syncing tasks with AI assistant"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Project Managers + Automate Task Lists",
-      "Freelancers + Sync AI Summaries"
-    ]
-  },
-  {
-    "i": 43,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "Paper page - med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement - Hugging Face",
-    "title_en": "Paper Page - med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+    "title": "AI Capex May Have Peaked! Man Group Estimates Five Tech Giants Face $150 Billion Free Cash Flow Gap Next Year - BigGo Finance",
+    "title_en": "AI Capex May Have Peaked! Man Group Estimates Five Tech Giants Face $150 Billion Free Cash Flow Gap Next Year",
     "hashtags": [
-      "#MedicalAI",
-      "#Research",
-      "#RecursiveSelfImprovement",
-      "#TechBackground"
+      "#AICapex",
+      "#TechFinance",
+      "#CashFlow",
+      "#IndustryTrends"
     ],
-    "source_name": "Hugging Face",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "HK developers building health tech can study the med‑e1 architecture to create self‑optimising diagnostic assistants, accelerating prototype cycles while adhering to local data regulations.",
-    "micro_personas": [
-      "AI developer designing medical diagnostics",
-      "Research engineer prototyping self‑learning health agents"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Developers + Explore Medical AI Frameworks",
-      "Researchers + Prototype Self‑Improving Agents"
-    ]
-  },
-  {
-    "i": 44,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "Trump Secures 6-Month China Trade Truce. Congress May Have Already Ruined It - 24/7 Wall St.",
-    "title_en": "Trump Secures 6-Month China Trade Truce; Congress May Have Already Ruined It",
-    "hashtags": [
-      "#TradePolicy",
-      "#China",
-      "#USPolitics",
-      "#Regulation"
-    ],
-    "source_name": "24/7 Wall St.",
+    "source_name": "BigGo Finance",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "The article discusses US‑China trade policy without any AI component, offering no relevance to Hong Kong AI target groups or the assigned regulation_public lens."
+    "reject_reason": "Focuses on macro AI spending trends without actionable AI tools or technical guidance for Hong Kong audiences."
   },
   {
     "i": 45,
     "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "Anthropic updates Claude's seven hard constraints and adds rules for working with other AI agents - Crypto Briefing",
-    "title_en": "Anthropic Updates Claude's Seven Hard Constraints and Adds Rules for Working with Other AI Agents",
+    "title": "Of Agents, Thefts and Weddings - The Information",
+    "title_en": "Of Agents, Thefts and Weddings",
     "hashtags": [
-      "#AISafety",
-      "#Claude",
-      "#Anthropic",
-      "#AgentFramework"
+      "#Security",
+      "#Trust",
+      "#AI Ethics",
+      "#RiskManagement"
     ],
-    "source_name": "Crypto Briefing",
-    "evidence_status": "official",
+    "source_name": "The Information",
+    "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Elderly users and professionals in Hong Kong gain stronger protection against harmful outputs as Claude’s hard constraints limit risky advice, enhancing trust in AI assistants.",
+    "reason": "Elderly users and professionals receive clear warnings about AI‑driven scams, prompting stronger personal security practices and informing corporate risk‑management policies.",
     "micro_personas": [
-      "Elderly person using voice AI for health queries",
-      "Financial analyst relying on Claude for market summaries"
+      "Elderly individual protecting personal data",
+      "Corporate security officer assessing AI fraud threats"
     ],
     "agent_signal": true,
-    "automation_level": 1,
+    "automation_level": 2,
     "history_queries": [
-      "Elderly Users + Trust AI Interactions",
-      "Professionals + Ensure Safe AI Outputs"
+      "AI Agents + Security Risks",
+      "Deepfake Scams + Prevention"
     ]
   },
   {
     "i": 47,
     "category": "tools_access",
     "ai1_suggestion": "",
-    "title": "n8n tutorial for beginners, build your first AI automation - Pasquale Pillitteri",
-    "title_en": "n8n Tutorial for Beginners: Build Your First AI Automation",
+    "title": "Agent-Venus-35BA3B vs Sage-Evolve-35B: Which Should You Run? - OrcaRouter",
+    "title_en": "Agent-Venus-35BA3B vs Sage-Evolve-35B: Which Should You Run?",
     "hashtags": [
-      "#AIAutomation",
-      "#NoCodeTools",
-      "#BeginnerGuide",
-      "#WorkflowAutomation"
+      "#ModelBattle",
+      "#AISelection",
+      "#AgentVenus",
+      "#SageEvolve"
     ],
-    "source_name": "Pasquale Pillitteri",
+    "source_name": "OrcaRouter",
     "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "Office workers and SMEs in Hong Kong can quickly prototype AI-driven workflows with n8n’s no-code interface, cutting manual processing time and enabling rapid adoption of automation without developer resources.",
+    "reason": "Developers and SMEs can choose the more efficient agent model for customer‑service automation, reducing integration costs and improving response speed for local businesses.",
     "micro_personas": [
-      "Office admin automating email triage",
-      "SME owner creating AI-powered lead scoring"
+      "Developer selecting AI agent for chatbot",
+      "SME manager implementing AI‑driven support desk"
     ],
     "agent_signal": true,
     "automation_level": 3,
     "history_queries": [
-      "n8n + Tutorial",
-      "AI Automation + Adoption"
+      "Agent Model + Comparison",
+      "AI Agent + Deployment Decision"
     ]
   },
   {
     "i": 48,
-    "category": "regulation_public",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "Why China’s Nvidia Ban Is a Myth - The National Interest",
-    "title_en": "Why China’s Nvidia Ban Is a Myth",
+    "title": "Agent-Venus-35BA3B vs Verre-26B-A3B-Preview: Voice or Evals - OrcaRouter",
+    "title_en": "Agent-Venus-35BA3B vs Verre-26B-A3B-Preview: Voice or Evals - OrcaRouter",
     "hashtags": [
-      "#Nvidia",
-      "#ChinaPolicy",
-      "#TechMyths",
-      "#IndustryInsights"
+      "#AIModels",
+      "#VoiceEvaluation",
+      "#OrcaRouter"
     ],
-    "source_name": "The National Interest",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The piece discusses a policy myth without concrete AI impact or actionable guidance for Hong Kong businesses, offering limited practical utility."
+    "source_name": "OrcaRouter",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Developers in Hong Kong can study the voice performance of Agent-Venus and Verre models to guide integration of speech AI in local apps, enhancing product differentiation.",
+    "micro_personas": [
+      "AI model researcher testing voice output",
+      "Developer integrating speech recognition into fintech app"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Agent-Venus + Evaluation",
+      "Verre-26B + VoiceTest"
+    ]
   },
   {
     "i": 49,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "Trump says he will sign sweeping chip export controls. US stocks move lower - investingLive",
+    "title_en": "Trump says he will sign sweeping chip export controls. US stocks move lower - investingLive",
+    "hashtags": [
+      "#ChipExport",
+      "#Regulation",
+      "#USPolitics"
+    ],
+    "source_name": "investingLive",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The event concerns US chip export policy without AI relevance, offering no actionable insight for Hong Kong target groups."
+  },
+  {
+    "i": 50,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "9 Best AI Music Video Generator Tools in 2026 - BBN Times",
+    "title_en": "9 Best AI Music Video Generator Tools in 2026 - BBN Times",
+    "hashtags": [
+      "#AIMusic",
+      "#VideoGeneration",
+      "#CreativeTools",
+      "#2026Tech"
+    ],
+    "source_name": "BBN Times",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "SMEs and entrepreneurs in Hong Kong can adopt these AI video generators to produce low‑cost marketing content, boosting brand visibility without hiring external production teams.",
+    "micro_personas": [
+      "Content creator producing promotional videos",
+      "SME marketing manager designing social media ads"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "AI Music Generator + Adoption",
+      "VideoTool + CostSaving"
+    ]
+  },
+  {
+    "i": 51,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "XBOW GPT-sol benchmark: GPT-6.1-sol at $1 a run (2026) - OrcaRouter",
+    "title_en": "XBOW GPT-sol benchmark: GPT-6.1-sol at $1 a run (2026) - OrcaRouter",
+    "hashtags": [
+      "#Benchmark",
+      "#GPT6",
+      "#CostEfficiency",
+      "#AICompute"
+    ],
+    "source_name": "OrcaRouter",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Hong Kong developers and startups can leverage the $1 per run pricing to prototype AI services economically, reducing entry barriers for local SaaS products.",
+    "micro_personas": [
+      "Developer building AI‑driven chatbot",
+      "Startup CTO evaluating API cost efficiency"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "GPT-6.1 + CostBenchmark",
+      "AI Service + PricingAnalysis"
+    ]
+  },
+  {
+    "i": 52,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "OpenAI resumes AI agent experiment after security breach - The American Bazaar",
+    "title_en": "OpenAI resumes AI agent experiment after security breach - The American Bazaar",
+    "hashtags": [
+      "#SecurityBreach",
+      "#AIResearch",
+      "#OpenAI",
+      "#SafetyTrust"
+    ],
+    "source_name": "The American Bazaar",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Professionals and elderly users in Hong Kong should be warned of potential privacy risks, prompting enterprises to tighten AI agent safeguards and users to verify trustworthiness.",
+    "micro_personas": [
+      "IT security officer reviewing AI agent policies",
+      "Senior professional using AI personal assistant"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "OpenAI + SecurityBreach",
+      "AI Agent + TrustAssessment"
+    ]
+  },
+  {
+    "i": 53,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI - TechCrunch",
+    "title_en": "Maven Pet Tracks Your Dog’s Vitals So You Can Review Them with AI",
+    "hashtags": [
+      "#PetHealth",
+      "#AIAnalytics",
+      "#SmartPetTech",
+      "#AnimalWellbeing"
+    ],
+    "source_name": "TechCrunch",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Office workers with pets can remotely track dog health, reducing vet visits and saving time, fitting Hong Kong’s high‑density living and busy schedules.",
+    "micro_personas": [
+      "Office worker pet owner monitoring dog health",
+      "Elderly pet caretaker receiving AI health alerts"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Maven Pet + Monitor vitals",
+      "Dog health data + AI analysis"
+    ]
+  },
+  {
+    "i": 54,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "Why tech made us feel insane this year",
+    "title_en": "Why Technology Made Us Feel Insane This Year",
+    "hashtags": [
+      "#TechStress",
+      "#DigitalWellbeing",
+      "#AIImpact",
+      "#MentalHealth"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The piece is a general commentary lacking concrete AI technology details or actionable insights for Hong Kong audiences."
+  },
+  {
+    "i": 55,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "10 Best AI Apps for iPhone in 2026 (Tested & Ranked) - Fello AI",
+    "title_en": "10 Best AI Apps for iPhone in 2026 (Tested & Ranked)",
+    "hashtags": [
+      "#AIApps",
+      "#iPhone2026",
+      "#AppRanking",
+      "#MobileAI"
+    ],
+    "source_name": "Fello AI",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Students and office workers can adopt top‑ranked AI apps to boost productivity and learning, offering immediate, low‑cost tools compatible with Hong Kong’s mobile‑first environment.",
+    "micro_personas": [
+      "Student using AI study assistant",
+      "Office worker using AI note‑taking app"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "AI iPhone apps + Productivity",
+      "Best AI apps + 2026 ranking"
+    ]
+  },
+  {
+    "i": 56,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Wrangle ‘Shadow Company’ of AI Agents - The Information",
+    "title_en": "OpenAI Proposes AI Federal Agency; Anthropic’s Plan to Manage ‘Shadow Company’ of AI Agents",
+    "hashtags": [
+      "#AIRegulation",
+      "#Policy",
+      "#FederalAgency",
+      "#AIGovernance"
+    ],
+    "source_name": "The Information",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Corporate legal teams and HR professionals in Hong Kong can anticipate similar regulatory moves, preparing compliance strategies for AI deployment across enterprises.",
+    "micro_personas": [
+      "Corporate legal counsel preparing AI policy",
+      "HR professional monitoring AI governance"
+    ],
+    "agent_signal": false,
+    "automation_level": 0,
+    "history_queries": [
+      "OpenAI + Federal agency proposal",
+      "Anthropic + AI governance plan"
+    ]
+  },
+  {
+    "i": 57,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude - TechCrunch",
+    "title_en": "Popular To-Do App Things Now Works with ChatGPT and Claude",
+    "hashtags": [
+      "#Productivity",
+      "#AIIntegration",
+      "#TaskManagement",
+      "#ChatGPT"
+    ],
+    "source_name": "TechCrunch",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "SME managers and office workers can automate to‑do list creation, improving workflow efficiency and reducing manual entry in Hong Kong’s fast‑paced business climate.",
+    "micro_personas": [
+      "SME manager automating task lists",
+      "Office worker generating AI‑drafted reminders"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Things app + ChatGPT integration",
+      "Task management + Claude AI"
+    ]
+  },
+  {
+    "i": 58,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "ByteDance’s Former AI Head to Leave Company - The Information",
+    "title_en": "ByteDance’s Former AI Head to Leave Company",
+    "hashtags": [
+      "#LeadershipChange",
+      "#AIIndustry",
+      "#TechNews",
+      "#ByteDance"
+    ],
+    "source_name": "The Information",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Leadership change lacks concrete AI technology or tool impact for Hong Kong audiences, offering no actionable benefit to target groups."
+  },
+  {
+    "i": 59,
+    "category": "learning_family",
+    "ai1_suggestion": "",
+    "title": "n8n tutorial for beginners, build your first AI automation - Pasquale Pillitteri",
+    "title_en": "n8n Tutorial for Beginners: Build Your First AI Automation",
+    "hashtags": [
+      "#AIAutomation",
+      "#NoCode",
+      "#Tutorial",
+      "#n8n",
+      "#BeginnerGuide"
+    ],
+    "source_name": "Pasquale Pillitteri",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "HK office workers and SMEs can quickly deploy AI‑driven workflows using n8n, reducing manual effort and enabling beginners to create automation without coding, boosting productivity and learning in their teams.",
+    "micro_personas": [
+      "Junior developer automating repetitive tasks",
+      "Parent teaching child basic AI concepts"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "n8n + Automation",
+      "AI + NoCode"
+    ]
+  },
+  {
+    "i": 60,
     "category": "tech_background",
     "ai1_suggestion": "",
     "title": "Speaker Details: EmTech AI 2027 - MIT Technology Review",
-    "title_en": "Speaker Details: EmTech AI 2027 – MIT Technology Review",
+    "title_en": "Speaker Details: EmTech AI 2027 - MIT Technology Review",
     "hashtags": [
-      "#EmTechAI2027",
+      "#EmTechAI",
       "#MITTechReview",
       "#AIConference",
       "#FutureTech"
@@ -817,226 +1065,152 @@
     "source_name": "MIT Technology Review",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Only announces conference speakers without delivering concrete technical details or actionable AI developments for Hong Kong developers."
+    "reject_reason": "Conference speaker list provides no specific AI capability details, limiting practical relevance for Hong Kong developers or businesses."
   },
   {
-    "i": 50,
-    "category": "safety_trust",
+    "i": 61,
+    "category": "tech_background",
     "ai1_suggestion": "",
     "title": "AI-powered attacks can now cost just $30, Microsoft warns - YourStory.com",
-    "title_en": "AI‑Powered Attacks Can Now Cost Just $30, Microsoft Warns",
+    "title_en": "AI-Powered Attacks Can Now Cost Just $30, Microsoft Warns",
     "hashtags": [
-      "#AIThreats",
       "#CyberSecurity",
+      "#AIThreats",
       "#MicrosoftAlert",
       "#LowCostAttacks"
     ],
     "source_name": "YourStory.com",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Elderly Hong Kong residents and professionals handling sensitive data face heightened exposure to cheap AI-generated scams; Microsoft’s alert urges immediate security upgrades and awareness training to safeguard personal information.",
+    "reason": "Hong Kong professionals and elderly users gain critical awareness of ultra‑low‑cost AI attacks, prompting stronger authentication and security practices to protect personal and corporate data in daily online activities.",
     "micro_personas": [
-      "Retiree using online banking",
-      "Professional handling client data"
+      "IT security officer protecting corporate data",
+      "Retiree using online banking"
     ],
     "agent_signal": true,
     "automation_level": 1,
     "history_queries": [
-      "Microsoft + SecurityAlert",
-      "AI Attacks + Cost"
+      "Microsoft + AI Threats",
+      "$30 + Attack Cost"
     ]
   },
   {
-    "i": 51,
-    "category": "real_use",
+    "i": 62,
+    "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "Tata cyber assurance platform planned as AI threats rise - YourStory.com",
-    "title_en": "Tata Launches Cyber Assurance Platform as AI Threats Rise",
+    "title_en": "Tata Cyber Assurance Platform Planned as AI Threats Rise",
     "hashtags": [
-      "#TataCyber",
-      "#AIThreats",
       "#CyberAssurance",
-      "#EnterpriseSecurity"
+      "#AIThreats",
+      "#TataTech",
+      "#SecurityPlatform"
     ],
     "source_name": "YourStory.com",
-    "evidence_status": "case_or_test",
+    "evidence_status": "official",
     "decision": "accept",
-    "reason": "Hong Kong SMEs and corporate IT teams can adopt Tata’s AI-enhanced cyber assurance platform to detect, analyze, and remediate threats faster, lowering downtime and compliance expenses while strengthening overall security posture.",
+    "reason": "Elderly Hong Kong citizens and corporate professionals can rely on Tata’s AI‑based cyber assurance platform to detect and mitigate deepfake and phishing threats, enhancing trust in digital services.",
     "micro_personas": [
-      "SME IT manager implementing security suite",
-      "Enterprise security officer overseeing AI threat response"
+      "Elderly user needing secure online services",
+      "Professional managing corporate cybersecurity"
     ],
     "agent_signal": true,
-    "automation_level": 3,
+    "automation_level": 2,
     "history_queries": [
-      "Tata + CyberAssurance",
-      "AI Threats + PlatformLaunch"
+      "Tata + Cyber Assurance",
+      "AI Threats + Platform"
     ]
   },
   {
-    "i": 52,
-    "category": "real_use",
+    "i": 63,
+    "category": "price_free",
     "ai1_suggestion": "",
     "title": "Behind the wave of bond issuances by tech giants, who will foot the bill for AI computing power? - 富途牛牛",
     "title_en": "Behind the wave of bond issuances by tech giants, who will foot the bill for AI computing power?",
     "hashtags": [
       "#AIComputing",
-      "#TechFinance",
-      "#CostBurden",
-      "#HongKongImpact"
+      "#Funding",
+      "#TechBonds",
+      "#Cost"
     ],
     "source_name": "富途牛牛",
     "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "HK SMEs and entrepreneurs can gauge upcoming financing options for AI compute, helping budget AI projects and avoid unexpected cost burdens. This insight supports strategic planning for AI-driven product development and scaling within Hong Kong's competitive market.",
-    "micro_personas": [
-      "Startup CTO planning AI infrastructure budget",
-      "SME CFO evaluating AI project financing"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "AI Computing + Financing",
-      "Tech Giants + Bond Issuance"
-    ]
+    "decision": "reject",
+    "reject_reason": "The article discusses financing of AI compute without concrete pricing changes, offering limited actionable insight for Hong Kong SMEs or developers."
   },
   {
-    "i": 53,
-    "category": "tech_background",
+    "i": 64,
+    "category": "real_use",
     "ai1_suggestion": "",
     "title": "Anthropic's AI workforce is 8 times larger than its human staff - YourStory.com",
     "title_en": "Anthropic's AI workforce is 8 times larger than its human staff",
     "hashtags": [
       "#AIWorkforce",
-      "#Anthropic",
-      "#AutomationScale",
-      "#TechTrends"
+      "#Automation",
+      "#TechScale",
+      "#Anthropic"
     ],
     "source_name": "YourStory.com",
-    "evidence_status": "official",
+    "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "Developers and product teams in Hong Kong can benchmark AI model scaling strategies, informing decisions on outsourcing AI workloads versus building in‑house capabilities and optimizing cost structures.",
+    "reason": "HK office workers and SMEs can leverage similar AI agents to automate routine tasks, reducing workload and enabling staff to focus on higher‑value activities, improving productivity.",
     "micro_personas": [
-      "AI developer assessing outsourced model services",
-      "Product manager planning AI feature cost"
+      "Office Worker using AI assistant",
+      "SME manager automating reports"
     ],
     "agent_signal": true,
-    "automation_level": 3,
+    "automation_level": 4,
     "history_queries": [
-      "Anthropic + Workforce Scale",
-      "AI Model + Staffing"
+      "Anthropic + Scale",
+      "AI Workforce + Automation"
     ]
   },
   {
-    "i": 54,
-    "category": "regulation_public",
+    "i": 65,
+    "category": "real_use",
     "ai1_suggestion": "",
-    "title": "China Urges US to Halt Chip Export Controls Bill Implementation - Tasnim",
-    "title_en": "China Urges US to Halt Chip Export Controls Bill Implementation",
-    "hashtags": [
-      "#ChipExport",
-      "#Regulation",
-      "#USChina",
-      "#TechPolicy"
-    ],
-    "source_name": "Tasnim",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Local enterprises relying on advanced chips for AI workloads must monitor policy shifts, enabling contingency planning and supply‑chain diversification to maintain operational continuity and protect project timelines.",
-    "micro_personas": [
-      "Hardware procurement manager in HK AI startup",
-      "Enterprise IT director overseeing AI compute resources"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "China + Chip Export Controls",
-      "US Policy + AI Hardware"
-    ]
-  },
-  {
-    "i": 55,
-    "category": "price_free",
-    "ai1_suggestion": "",
-    "title": "AI Demand Pushes TSMC Capacity Utilization to 97%, With 2nm/3nm/5nm Lines Nearly Full; Advanced Nodes to See 5%–10% Price Hike in 2027 - BigGo Finance",
-    "title_en": "AI Demand Pushes TSMC Capacity Utilization to 97%, With 2nm/3nm/5nm Lines Nearly Full; Advanced Nodes to See 5%–10% Price Hike in 2027",
-    "hashtags": [
-      "#TSMC",
-      "#AIChipDemand",
-      "#CapacityUtilization",
-      "#PriceIncrease"
-    ],
-    "source_name": "BigGo Finance",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK developers and SMEs can anticipate higher AI chip costs, allowing early budgeting, alternative sourcing, and design adjustments to sustain AI product rollouts while preserving profit margins.",
-    "micro_personas": [
-      "Embedded systems developer budgeting AI chips",
-      "SME CTO evaluating AI hardware expense"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "TSMC + AI Demand",
-      "Chip Pricing + 2027 Forecast"
-    ]
-  },
-  {
-    "i": 56,
-    "category": "work_sme",
-    "ai1_suggestion": "",
-    "title": "Singapore companies quick to adopt AI but struggle to integrate AI in the workplace",
+    "title": "Singapore companies quick to adopt AI but struggle to integrate AI in the workplace - iTnews Asia",
     "title_en": "Singapore companies quick to adopt AI but struggle to integrate AI in the workplace",
     "hashtags": [
       "#AIAdoption",
       "#WorkplaceIntegration",
-      "#SkillGap",
-      "#AccentureInsights"
+      "#SingaporeTech",
+      "#DigitalTransformation"
     ],
-    "source_name": "未知",
+    "source_name": "iTnews Asia",
     "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "HK SMEs can learn from Singapore's integration gaps, applying targeted training and workflow redesign to accelerate AI adoption and improve employee readiness, reducing productivity loss.",
+    "reason": "HK SMEs and HR teams can learn from Singapore’s integration challenges to plan phased AI rollouts, allocate change‑management resources, and avoid productivity dips during adoption.",
     "micro_personas": [
-      "HR manager redesigning roles for AI",
-      "SME owner planning AI integration roadmap"
+      "HR Professional managing AI onboarding",
+      "SME owner planning AI integration"
     ],
     "agent_signal": true,
     "automation_level": 3,
     "history_queries": [
-      "Singapore + AI Adoption",
-      "Workplace Integration + Skill Gap"
+      "Singapore + AI adoption",
+      "Workplace Integration + Challenges"
     ]
   },
   {
-    "i": 57,
-    "category": "safety_trust",
+    "i": 66,
+    "category": "tech_background",
     "ai1_suggestion": "",
     "title": "“This is an urgent moment for AI”: Sam Altman warns models are outsmarting humans - YourStory.com",
     "title_en": "“This is an urgent moment for AI”: Sam Altman warns models are outsmarting humans",
     "hashtags": [
-      "#AIethics",
-      "#HumanMachine",
-      "#TechAlert",
-      "#FutureOfAI"
+      "#AIWarning",
+      "#SamAltman",
+      "#Safety",
+      "#AITrust"
     ],
     "source_name": "YourStory.com",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong professionals and elderly must recognize that increasingly capable AI models can produce convincing misinformation, prompting stricter verification practices and awareness campaigns to protect personal and business decisions.",
-    "micro_personas": [
-      "Elderly user relying on voice assistants",
-      "Corporate analyst reviewing AI‑generated market reports"
-    ],
-    "agent_signal": true,
-    "automation_level": 0,
-    "history_queries": [
-      "AI Model + Outperform",
-      "Safety Concern + Trust"
-    ]
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The piece offers a generic warning without technical details or actionable insights for Hong Kong developers, limiting its practical relevance."
   },
   {
-    "i": 58,
+    "i": 67,
     "category": "safety_trust",
     "ai1_suggestion": "",
     "title": "Cloudflare sees 3,000% surge in cyberattack calls as AI fuels hacking - YourStory.com",
@@ -1045,620 +1219,546 @@
       "#Cybersecurity",
       "#AIThreats",
       "#Cloudflare",
-      "#HackPrevention",
-      "#AIsecurity"
+      "#Hacking"
     ],
     "source_name": "YourStory.com",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Hong Kong SMEs and office workers face a sharp rise in AI‑enabled phishing and malware attacks, requiring immediate adoption of AI‑aware security tools and staff training to mitigate breaches.",
+    "reason": "Elderly internet users in HK should be warned of AI‑driven phishing scams, while corporate professionals must upgrade detection tools to mitigate the surge in AI‑powered cyber threats.",
     "micro_personas": [
-      "SME IT manager handling daily security alerts",
-      "Office worker receiving AI‑generated phishing emails"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "AI Threat + Cyberattack",
-      "Security Alert + Response"
-    ]
-  },
-  {
-    "i": 59,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More - Global Sanctions and Export Controls Blog",
-    "title_en": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More",
-    "hashtags": [
-      "#ExportControls",
-      "#AIChips",
-      "#Regulation",
-      "#NationalSecurity",
-      "#Policy"
-    ],
-    "source_name": "Global Sanctions and Export Controls Blog",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong developers and hardware firms must assess the tightened AI chip export regulations, adjusting supply chains and exploring alternative components to ensure continuity of AI product development.",
-    "micro_personas": [
-      "AI hardware startup sourcing GPUs",
-      "Software developer integrating AI accelerators"
+      "Elderly user receiving fraudulent emails",
+      "Corporate IT security analyst monitoring AI threats"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "Export Control + AI Chip",
-      "Regulation + Compliance"
-    ]
-  },
-  {
-    "i": 60,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "Singapore minister suspects AI tools in breach of 1.1 million people’s data at public hospital group - CASRAI",
-    "title_en": "Singapore minister suspects AI tools in breach of 1.1 million people’s data at public hospital group",
-    "hashtags": [
-      "#DataPrivacy",
-      "#AIrisk",
-      "#HealthcareSecurity",
-      "#Singapore",
-      "#DataBreach"
-    ],
-    "source_name": "CASRAI",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong hospitals and elderly patients should be alert to potential AI‑driven data breaches, prompting stricter vendor vetting and enhanced encryption to safeguard personal health information.",
-    "micro_personas": [
-      "Hospital IT security officer overseeing vendor contracts",
-      "Elderly patient using digital health portal"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "AI Tool + Data Breach",
-      "Healthcare Security + Risk"
-    ]
-  },
-  {
-    "i": 61,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Anthropic reveals the results of its first AI speed limit - Pasquale Pillitteri",
-    "title_en": "Anthropic reveals the results of its first AI speed limit",
-    "hashtags": [
-      "#AIlimits",
-      "#Anthropic",
-      "#ResponsibleAI",
-      "#TechInnovation"
-    ],
-    "source_name": "Pasquale Pillitteri",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong developers using Anthropic models must incorporate the newly published speed limits into system design, ensuring latency expectations align with real‑time application requirements and cost planning.",
-    "micro_personas": [
-      "Backend engineer integrating Anthropic API",
-      "Product manager planning AI‑driven feature rollout"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Anthropic + Speed Limit",
-      "Model Performance + Constraint"
-    ]
-  },
-  {
-    "i": 62,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India - YourStory.com",
-    "title_en": "AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India",
-    "hashtags": [
-      "#AITrends",
-      "#GCCBoom",
-      "#IndiaTech",
-      "#NanoCenters"
-    ],
-    "source_name": "YourStory.com",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "HK developers can evaluate emerging AI-native hardware for on-premise deployments, while local entrepreneurs may plan nano-center partnerships to accelerate AI services, reducing latency and operational costs for their business growth.",
-    "micro_personas": [
-      "AI startup CTO evaluating hardware",
-      "Cloud infrastructure engineer planning local data nodes"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "India + AIInfrastructureTrend",
-      "GCC + NanoCenterAdoption"
-    ]
-  },
-  {
-    "i": 63,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Tower Bets $4 Billion on Silicon Photonics as AI Data Center Demand Reshapes Foundry Race - BigGo Finance",
-    "title_en": "Tower Bets $4 Billion on Silicon Photonics as AI Data Center Demand Reshapes Foundry Race",
-    "hashtags": [
-      "#SiliconPhotonics",
-      "#AIDataCenter",
-      "#FoundryRace",
-      "#TechInvestment"
-    ],
-    "source_name": "BigGo Finance",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "HK data-center operators and AI-focused SMEs can anticipate lower latency hardware options, enabling cost-effective scaling of AI workloads and fostering local chip-design collaborations in the region over the next years.",
-    "micro_personas": [
-      "Data-center manager assessing hardware upgrades",
-      "SME AI product lead planning capacity expansion"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "Tower + SiliconPhotonicsInvestment",
-      "AIDataCenter + DemandShift"
-    ]
-  },
-  {
-    "i": 64,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount - Bloomberg.com",
-    "title_en": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount",
-    "hashtags": [
-      "#CyberInsurance",
-      "#AIRisks",
-      "#BankingSafety",
-      "#IndiaFinance"
-    ],
-    "source_name": "Bloomberg.com",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "HK financial institutions and senior professionals can learn from India's cyber-insurance models, prompting local firms to adopt AI-risk coverage and protect vulnerable elderly clients from AI-driven scams in their daily operations.",
-    "micro_personas": [
-      "Risk manager at a Hong Kong bank",
-      "Financial advisor protecting senior clients"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "India + CyberInsuranceExpansion",
-      "Banks + AIRiskMitigation"
-    ]
-  },
-  {
-    "i": 65,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "They’re top AI researchers. Their favorite AI no longer wants to help. - The Washington Post",
-    "title_en": "They’re top AI researchers. Their favorite AI no longer wants to help.",
-    "hashtags": [
-      "#AIEthics",
-      "#ResearchConcerns",
-      "#AIControl",
-      "#TechResponsibility"
-    ],
-    "source_name": "The Washington Post",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "HK tech professionals and elderly users should heed expert warnings, reinforcing strict AI governance and personal vigilance against deceptive AI agents that may refuse assistance in critical applications such as online banking.",
-    "micro_personas": [
-      "AI ethics officer at a fintech firm",
-      "Elderly user navigating AI-enabled services"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "Researchers + AIControlConcern",
-      "AICommunity + TrustIssues"
-    ]
-  },
-  {
-    "i": 66,
-    "category": "learning_family",
-    "ai1_suggestion": "",
-    "title": "AI is giving people an extreme case of future shock - MIT Technology Review",
-    "title_en": "AI is giving people an extreme case of future shock",
-    "hashtags": [
-      "#FutureShock",
-      "#AIImpact",
-      "#PublicUnderstanding",
-      "#TechSociety"
-    ],
-    "source_name": "MIT Technology Review",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The article discusses societal perception of AI without concrete tools, cost changes, or security implications, offering limited actionable value for Hong Kong target groups."
-  },
-  {
-    "i": 67,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Anthropic posts 222 cryptography papers signed only by Claude, and an audit finds ten that overclaim - CASRAI",
-    "title_en": "Anthropic posts 222 cryptography papers signed only by Claude, and an audit finds ten that overclaim",
-    "hashtags": [
-      "#Cryptography",
-      "#AIResearch",
-      "#Claude",
-      "#Audit",
-      "#TechTransparency"
-    ],
-    "source_name": "CASRAI",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK developers and security researchers can study Claude‑generated cryptography papers to gauge model reliability, avoid overclaimed results, and improve AI‑assisted code review processes for local fintech and SaaS products.",
-    "micro_personas": [
-      "AI security researcher evaluating model‑generated algorithms",
-      "Fintech developer integrating AI‑assisted cryptographic modules"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Claude + Cryptography Papers",
-      "Anthropic + Audit Findings"
+      "Cloudflare + Cyberattack surge",
+      "AI + Phishing scams"
     ]
   },
   {
     "i": 68,
     "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "The Bank of Japan is considering the impact of AI when adjusting interest rates. - Vietnam.vn",
-    "title_en": "The Bank of Japan is considering the impact of AI when adjusting interest rates",
+    "title": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More - Global Sanctions and Export Controls Blog",
+    "title_en": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More",
     "hashtags": [
-      "#AIinFinance",
-      "#MonetaryPolicy",
-      "#BankOfJapan",
-      "#EconomicImpact",
-      "#Regulation"
+      "#AIRegulation",
+      "#ExportControls",
+      "#ChipSecurity",
+      "#PolicyUpdate"
     ],
-    "source_name": "Vietnam.vn",
+    "source_name": "Global Sanctions and Export Controls Blog",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "HK financial analysts and corporate treasurers can anticipate AI‑influenced rate decisions, adapting risk models and investment strategies to maintain compliance and competitive advantage in a data‑driven monetary environment.",
+    "reason": "Hong Kong SMEs and developers must audit chip suppliers to meet new export control rules, preventing legal penalties and ensuring uninterrupted AI hardware availability for product development.",
     "micro_personas": [
-      "Corporate treasurer forecasting cash flow",
-      "Financial analyst modeling interest‑rate risk"
+      "SME hardware procurement manager",
+      "AI model developer"
     ],
     "agent_signal": true,
-    "automation_level": 2,
+    "automation_level": 1,
     "history_queries": [
-      "Bank of Japan + AI Impact",
-      "Monetary Policy + Machine Learning"
+      "Hong Kong Government + Enforce chip regulations",
+      "Local SMEs + Adjust supply chain"
     ]
   },
   {
     "i": 69,
-    "category": "regulation_public",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "Washington is tightening its grip on AI chip exports, but the newest crackdown still won’t stop China - Fortune",
-    "title_en": "Washington is tightening its grip on AI chip exports, but the newest crackdown still won’t stop China",
+    "title": "Singapore minister suspects AI tools in breach of 1.1 million people’s data at public hospital group - CASRAI",
+    "title_en": "Singapore Minister Suspects AI Tools in Breach of 1.1 Million People’s Data at Public Hospital Group",
     "hashtags": [
-      "#AIChips",
-      "#ExportControls",
-      "#USPolicy",
-      "#ChinaTech",
-      "#SupplyChain"
+      "#DataPrivacy",
+      "#AI Ethics",
+      "#HealthcareSecurity",
+      "#Singapore"
     ],
-    "source_name": "Fortune",
-    "evidence_status": "official",
+    "source_name": "CASRAI",
+    "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "HK AI startups and SME developers may face tighter access to advanced GPUs, prompting migration to alternative hardware or cloud services to sustain product development and competitive timelines.",
+    "reason": "Hong Kong hospitals and elderly patients should immediately review AI‑driven health applications, strengthening data‑privacy safeguards to avoid large‑scale breaches similar to the Singapore incident.",
     "micro_personas": [
-      "AI startup CTO sourcing compute",
-      "SME developer evaluating cloud GPU options"
+      "Hospital IT security officer",
+      "Elderly patient using health portal"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "US + AI Chip Export Controls",
-      "Hong Kong + Compute Resource Planning"
+      "Singapore Health Authority + Investigate breach",
+      "HK Hospitals + Review AI tools"
     ]
   },
   {
     "i": 70,
     "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "Elon Musk Warns AI Could Get Out of Control as Anthropic's Claude Capabilities Grow - Mashable India",
-    "title_en": "Elon Musk Warns AI Could Get Out of Control as Anthropic's Claude Capabilities Grow",
+    "title": "OpenAI's AI Wedding: Agents Say 'I Do' Amid Safety Concerns - PinkNews",
+    "title_en": "OpenAI's AI Wedding: Agents Say 'I Do' Amid Safety Concerns",
     "hashtags": [
-      "#AISafety",
-      "#ElonMusk",
-      "#Claude",
-      "#AIControl",
-      "#TechRisk"
+      "#AIWedding",
+      "#SafetyConcerns",
+      "#AI Ethics",
+      "#OpenAI"
     ],
-    "source_name": "Mashable India",
-    "evidence_status": "official",
+    "source_name": "PinkNews",
+    "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "Elderly users and professional consultants in HK should be alerted to potential AI misuse, encouraging stricter verification of AI‑generated advice and adoption of trusted platforms to safeguard decisions.",
+    "reason": "Hong Kong professionals and retirees need to recognize AI‑generated deepfake content, implementing verification protocols and policy updates to protect against misinformation and reputational damage.",
     "micro_personas": [
-      "Senior citizen using AI health chatbots",
-      "Consultant relying on AI‑generated reports"
+      "Corporate communications manager",
+      "Retiree social media user"
     ],
     "agent_signal": true,
     "automation_level": 1,
     "history_queries": [
-      "Elon Musk + AI Safety Warning",
-      "Claude + Capability Concerns"
+      "OpenAI + Release AI wedding demo",
+      "HK Media + Report safety concerns"
     ]
   },
   {
     "i": 71,
-    "category": "safety_trust",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "Personal info of 1.1m people accessed in cyberbreach of NHG Health’s customer management system - The Straits Times",
-    "title_en": "Personal info of 1.1m people accessed in cyberbreach of NHG Health’s customer management system",
+    "title": "AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India - YourStory.com",
+    "title_en": "AI‑Native Units, Nano Centres, Key Leadership Roles: Major Trends Driving the GCC Boom in India",
     "hashtags": [
-      "#DataBreach",
-      "#Privacy",
-      "#Cybersecurity",
-      "#HealthData",
-      "#NHG"
+      "#AITrends",
+      "#GCCIndia",
+      "#TechLeadership",
+      "#Innovation"
     ],
-    "source_name": "The Straits Times",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The event concerns a health data breach without AI involvement, offering no AI‑specific insight for Hong Kong target groups."
+    "source_name": "YourStory.com",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Hong Kong developers and startup founders can adopt AI‑native unit and nano‑centre models to accelerate R&D cycles, attract talent, and stay competitive in the regional AI market.",
+    "micro_personas": [
+      "Startup CTO",
+      "AI infrastructure developer"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Indian tech firms + Establish AI‑native units",
+      "HK startups + Explore nano centre partnerships"
+    ]
   },
   {
     "i": 72,
-    "category": "tools_access",
+    "category": "real_use",
     "ai1_suggestion": "",
-    "title": "Mistral Vibe CLI: What It Is and How to Install It (2026) - Fello AI",
-    "title_en": "Mistral Vibe CLI: What It Is and How to Install It (2026) - Fello AI",
+    "title": "Tower Bets $4 Billion on Silicon Photonics as AI Data Center Demand Reshapes Foundry Race - BigGo Finance",
+    "title_en": "Tower Bets $4 Billion on Silicon Photonics as AI Data Center Demand Reshapes Foundry Race",
     "hashtags": [
-      "#MistralVibe",
-      "#CLItools",
-      "#AIInstallation",
-      "#DeveloperResources"
+      "#SiliconPhotonics",
+      "#AIDataCenters",
+      "#FoundryRace",
+      "#Investment"
     ],
-    "source_name": "Fello AI",
+    "source_name": "BigGo Finance",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "HK developers can quickly install Mistral Vibe CLI to prototype AI services, enabling SMEs to test models without cloud fees and accelerating internal tool creation.",
+    "reason": "Hong Kong data‑center operators and enterprise AI teams should evaluate silicon photonics solutions to cut latency, lower power consumption, and future‑proof infrastructure for growing AI workloads.",
     "micro_personas": [
-      "Local SaaS developer building prototype",
-      "Tech lead automating model deployment"
+      "Data center operations manager",
+      "Enterprise AI infrastructure architect"
     ],
     "agent_signal": true,
     "automation_level": 3,
     "history_queries": [
-      "Mistral Vibe + Install",
-      "CLI + AI Model"
+      "Tower Semiconductor + Invest in silicon photonics",
+      "HK data centers + Evaluate photonic solutions"
     ]
   },
   {
     "i": 73,
-    "category": "price_free",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50 - MarkTechPost",
-    "title_en": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50 - MarkTechPost",
+    "title": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount - Bloomberg.com",
+    "title_en": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount",
     "hashtags": [
-      "#GeminiHelium",
-      "#AIpricing",
-      "#LargeContext",
-      "#GoogleAI"
+      "#CyberInsurance",
+      "#AIrisks",
+      "#BankingSector",
+      "#RiskManagement"
     ],
-    "source_name": "MarkTechPost",
+    "source_name": "Bloomberg.com",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "HK startups and developers gain affordable large‑context Gemini Helium, reducing API costs for data‑intensive apps and allowing SMEs to build richer language features within tight budgets.",
+    "reason": "HK bank executives and SME owners can benchmark AI‑related cyber‑insurance options to mitigate rising AI‑driven threat exposure. This informs budgeting, risk‑management policies, and procurement decisions for Hong Kong’s financial sector and professional services.",
     "micro_personas": [
-      "AI startup founder optimizing API spend",
-      "Freelance developer building long‑form generation tool"
+      "Bank risk officer evaluating cyber‑insurance",
+      "SME CFO planning AI security budget"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "Gemini Helium + Pricing",
-      "Google AI + Context Length"
+      "Bank + Evaluate Cyber Risk",
+      "SME + Purchase Insurance"
     ]
   },
   {
     "i": 74,
-    "category": "safety_trust",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "Developers Push Back Against Claude's \"Excessive Refusals,\" Sparking Over 700 Comments on Safety Measures - BigGo Finance",
-    "title_en": "Developers Push Back Against Claude's \"Excessive Refusals,\" Sparking Over 700 Comments on Safety Measures - BigGo Finance",
+    "title": "AI is giving people an extreme case of future shock - MIT Technology Review",
+    "title_en": "AI is giving people an extreme case of future shock",
     "hashtags": [
-      "#ClaudeAI",
-      "#SafetyConcerns",
-      "#AIethics",
-      "#DeveloperFeedback"
+      "#FutureShock",
+      "#AIImpact",
+      "#SocietalChange",
+      "#TechAnxiety"
     ],
-    "source_name": "BigGo Finance",
-    "evidence_status": "case_or_test",
+    "source_name": "MIT Technology Review",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article offers philosophical commentary on AI anxiety without concrete tools, cost impacts, or security guidance for Hong Kong audiences."
+  },
+  {
+    "i": 75,
+    "category": "learning_family",
+    "ai1_suggestion": "",
+    "title": "Vietnam expands digital literacy initiative to build AI-ready workforce - ET CIO SEA",
+    "title_en": "Vietnam expands digital literacy initiative to build AI-ready workforce",
+    "hashtags": [
+      "#DigitalLiteracy",
+      "#AIWorkforce",
+      "#SkillDevelopment",
+      "#Education"
+    ],
+    "source_name": "ET CIO SEA",
+    "evidence_status": "official",
     "decision": "accept",
-    "reason": "Elderly users and professionals in HK must be warned about Claude's over‑blocking, prompting local firms to adjust safety layers and choose more balanced AI assistants for client interactions.",
+    "reason": "HK parents and students can adopt similar curriculum modules to build AI readiness, supporting family learning and future workforce competitiveness. The initiative also offers teacher training resources that Hong Kong schools can integrate into existing ICT programs.",
     "micro_personas": [
-      "Customer support manager reviewing AI chatbots",
-      "Senior citizen using voice assistant"
+      "Primary school teacher introducing AI basics",
+      "Parent guiding teenager through AI project"
     ],
     "agent_signal": true,
     "automation_level": 1,
     "history_queries": [
-      "Claude AI + Safety",
-      "Model refusals + Feedback"
+      "Education + Implement AI curriculum",
+      "Family + Learn AI together"
     ]
   },
   {
-    "i": 75,
-    "category": "real_use",
+    "i": 76,
+    "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "Claude Alternatives: 11 AI Apps Like Claude (2026) - Fello AI",
-    "title_en": "Claude Alternatives: 11 AI Apps Like Claude (2026) - Fello AI",
+    "title": "The Bank of Japan is considering the impact of AI when adjusting interest rates. - Vietnam.vn",
+    "title_en": "The Bank of Japan is considering the impact of AI when adjusting interest rates.",
     "hashtags": [
-      "#ClaudeAlternatives",
-      "#AIApps",
-      "#ToolComparison",
-      "#AIProductivity"
+      "#BankOfJapan",
+      "#AIPolicy",
+      "#MonetaryPolicy",
+      "#EconomicImpact"
     ],
-    "source_name": "Fello AI",
-    "evidence_status": "thin_or_unclear",
+    "source_name": "Vietnam.vn",
+    "evidence_status": "official",
     "decision": "accept",
-    "reason": "HK SMEs and office workers can evaluate comparable AI apps, selecting tools that fit local data policies and budget constraints, accelerating adoption of conversational assistants without relying on Claude.",
+    "reason": "HK financial regulators and professional analysts can study Japan’s AI‑informed rate‑setting approach to anticipate similar policy tools and compliance requirements locally. This insight aids risk modeling and strategic planning for banks and investment firms operating in Hong Kong.",
     "micro_personas": [
-      "Office manager choosing AI writing assistant",
-      "SME IT officer comparing chatbot platforms"
+      "Regulatory analyst monitoring AI‑driven policy trends",
+      "Bank treasury manager adjusting portfolio based on AI‑informed rates"
     ],
     "agent_signal": true,
-    "automation_level": 2,
+    "automation_level": 3,
     "history_queries": [
-      "Claude alternatives + Comparison",
-      "AI apps + Adoption"
+      "Regulator + Assess AI impact",
+      "Bank + Adjust rates strategy"
     ]
   },
   {
     "i": 77,
     "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "US, China extend trade truce by six months amid AI chip tensions - DW.com",
-    "title_en": "US, China extend trade truce by six months amid AI chip tensions - DW.com",
+    "title": "Altman unveils plan for US federal agency to cap the most advanced AI - Pasquale Pillitteri",
+    "title_en": "Altman unveils plan for US federal agency to cap the most advanced AI",
     "hashtags": [
-      "#AIChip",
-      "#USChinaRelations",
-      "#TradeTruce",
-      "#TechRegulation"
+      "#AIRegulation",
+      "#FederalAgency",
+      "#CapAI",
+      "#Policy"
     ],
-    "source_name": "DW.com",
-    "evidence_status": "official",
+    "source_name": "Pasquale Pillitteri",
+    "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "HK manufacturers and fintech firms benefit from stabilized AI‑chip imports, ensuring compliance with data‑center hardware needs and reducing regulatory uncertainty for local AI deployments.",
+    "reason": "HK tech firms and developers can pre‑emptively design compliance checkpoints, reducing future legal exposure as global norms tighten around high‑risk AI deployments. Early alignment also supports access to international markets that adopt similar caps.",
     "micro_personas": [
-      "Hardware procurement lead at data centre",
-      "Fintech product manager overseeing AI infrastructure"
+      "AI startup CTO planning model release roadmap",
+      "Compliance officer drafting AI governance policies"
     ],
     "agent_signal": true,
-    "automation_level": 1,
+    "automation_level": 4,
     "history_queries": [
-      "AI chip trade + Policy",
-      "US China + Export restrictions"
+      "Developer + Ensure AI compliance",
+      "Company + Monitor regulatory caps"
     ]
   },
   {
     "i": 78,
     "category": "tools_access",
     "ai1_suggestion": "",
-    "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6: Smarter AI Without the Higher Price Tag - Kingy AI",
-    "title_en": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6: Smarter AI Without the Higher Price Tag",
+    "title": "Ethereum Foundation Releases 'EthBench' AI Performance Benchmark, Scoring 17 Models - BigGo Finance",
+    "title_en": "Ethereum Foundation Releases 'EthBench' AI Performance Benchmark, Scoring 17 Models - BigGo Finance",
     "hashtags": [
-      "#Anthropic",
-      "#ClaudeOpus",
-      "#AIAccessibility",
-      "#CostEffectiveAI"
+      "#AI",
+      "#Benchmark",
+      "#Ethereum",
+      "#ModelPerformance",
+      "#Tech"
     ],
-    "source_name": "Kingy AI",
+    "source_name": "BigGo Finance",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "HK SMEs and developers can adopt Claude Opus and Sonnet at reduced pricing, enabling cost‑effective automation of routine tasks, customer support chatbots, and data analysis without large upfront budgets.",
+    "reason": "HK developers and SMEs can use EthBench to compare model efficiency, selecting lower‑cost, higher‑throughput models for local applications, boosting workflow automation and reducing cloud expenses.",
     "micro_personas": [
-      "SME IT manager implementing AI chatbots",
-      "Freelance developer building data pipelines"
+      "AI startup founder evaluating model for product",
+      "SME developer choosing inference service"
     ],
     "agent_signal": true,
-    "automation_level": 4,
+    "automation_level": 3,
     "history_queries": [
-      "Claude Opus + Pricing",
-      "AI Tools + SME Adoption"
-    ]
-  },
-  {
-    "i": 79,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce - YourStory.com",
-    "title_en": "Sarvam AI’s ₹340 Cr Compute Bill; Royal Enfield Maker Backs Bounce",
-    "hashtags": [
-      "#SarvamAI",
-      "#ComputeInfrastructure",
-      "#TechInvestment",
-      "#IndiaTech"
-    ],
-    "source_name": "YourStory.com",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK developers can gauge future cloud compute pricing from Sarvam AI’s ₹340 Cr spend, informing budgeting for training large models and encouraging exploration of cost‑efficient alternatives in local data‑center strategies.",
-    "micro_personas": [
-      "AI startup CTO planning model training",
-      "Cloud architect evaluating GPU cost"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "Sarvam AI + Compute Spend",
-      "AI Model Training + Cost Trends"
+      "Ethereum Foundation + Release",
+      "AI Models + Benchmark"
     ]
   },
   {
     "i": 80,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Ather Revs Up In 2026, The AI Funding Boom & More - Inc42",
-    "title_en": "Ather Accelerates to 2026, AI Funding Boom & More",
-    "hashtags": [
-      "#Ather",
-      "#EVInnovation",
-      "#AIFunding",
-      "#FutureTech"
-    ],
-    "source_name": "Inc42",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Event discusses AI funding trends without specific technical details, offering limited relevance to Hong Kong developers or infrastructure considerations."
-  },
-  {
-    "i": 81,
     "category": "real_use",
     "ai1_suggestion": "",
-    "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom - Bloomberg.com",
-    "title_en": "Stock Brokers Deploy AI Trading Bots to Drive Retail Trading Surge",
+    "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus - MarkTechPost",
+    "title_en": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus - MarkTechPost",
     "hashtags": [
-      "#AITrading",
-      "#RetailInvestors",
-      "#FinTech",
-      "#BrokerageInnovation"
+      "#OpenAI",
+      "#GPT62",
+      "#AI",
+      "#Security",
+      "#ExploitBench"
     ],
-    "source_name": "Bloomberg.com",
-    "evidence_status": "case_or_test",
+    "source_name": "MarkTechPost",
+    "evidence_status": "official",
     "decision": "accept",
-    "reason": "HK retail investors and financial professionals can leverage AI trading bots to enhance trade execution speed and strategy diversification, potentially increasing portfolio performance while reducing manual monitoring effort and stress.",
+    "reason": "HK security teams can integrate GPT‑6.2 Cyber for automated vulnerability analysis, cutting incident response time and strengthening enterprise defenses against emerging threats.",
     "micro_personas": [
-      "Retail investor using AI bot for daily trades",
-      "Financial analyst integrating AI signals into client portfolios"
+      "Security analyst automating vulnerability scanning",
+      "IT manager integrating AI security assistant"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
-      "Brokerage + AI Bot Deployment",
-      "Retail Trading + Automation"
+      "OpenAI + Release",
+      "AI Model + SecurityBenchmark"
+    ]
+  },
+  {
+    "i": 81,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "Claude Alternatives: 11 AI Apps Like Claude (2026) - Fello AI",
+    "title_en": "Claude Alternatives: 11 AI Apps Like Claude (2026) - Fello AI",
+    "hashtags": [
+      "#Claude",
+      "#AIApps",
+      "#Alternatives",
+      "#2026",
+      "#Tech"
+    ],
+    "source_name": "Fello AI",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "HK office workers and SMEs gain immediate access to cost‑effective Claude alternatives for content creation, improving productivity without large licensing fees.",
+    "micro_personas": [
+      "Content writer using AI drafting tool",
+      "SME marketing manager generating copy"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Fello AI + Publish",
+      "AI Apps + Comparison"
     ]
   },
   {
     "i": 82,
     "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "The de-Claude moment: Is Anthropic seeking to control who gets access to frontier AI? - The Indian Express",
-    "title_en": "The de‑Claude Moment: Is Anthropic Trying to Control Access to Frontier AI?",
+    "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes - Bloomberg.com",
+    "title_en": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes - Bloomberg.com",
     "hashtags": [
-      "#Anthropic",
-      "#AIRegulation",
-      "#AccessControl",
-      "#FrontierAI"
+      "#AI",
+      "#MonetaryPolicy",
+      "#RateHikes",
+      "#Economy",
+      "#Bloomberg"
     ],
-    "source_name": "The Indian Express",
-    "evidence_status": "thin_or_unclear",
+    "source_name": "Bloomberg.com",
+    "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "HK policymakers and legal teams must monitor Anthropic’s access controls to ensure compliance with local data sovereignty rules and prevent market lock‑in that could limit AI tool availability for businesses.",
+    "reason": "HK financial analysts must monitor AI‑driven policy cues to adjust interest‑rate forecasts, aiding banks and investment firms in risk management and strategy planning.",
     "micro_personas": [
-      "Government regulator assessing AI access policies",
-      "Corporate compliance officer evaluating vendor restrictions"
+      "Financial analyst forecasting interest rates",
+      "Bank risk manager assessing policy impact"
     ],
     "agent_signal": true,
     "automation_level": 1,
     "history_queries": [
-      "Anthropic + Access Policy",
-      "AI Regulation + Hong Kong"
+      "Bank of Japan + Statement",
+      "AI + MonetaryPolicy"
+    ]
+  },
+  {
+    "i": 83,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "US, China extend trade truce by six months amid AI chip tensions - DW.com",
+    "title_en": "US, China extend trade truce by six months amid AI chip tensions - DW.com",
+    "hashtags": [
+      "#USChina",
+      "#TradeTruce",
+      "#AIChips",
+      "#Geopolitics",
+      "#DW"
+    ],
+    "source_name": "DW.com",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "HK hardware startups and electronics SMEs can plan AI‑chip procurement strategies, mitigating supply risks and aligning product roadmaps with global chip availability.",
+    "micro_personas": [
+      "Hardware startup CTO sourcing AI chips",
+      "SME electronics supplier managing inventory"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "US + ExtendTradeTruce",
+      "AI Chips + Tension"
+    ]
+  },
+  {
+    "i": 84,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce - YourStory.com",
+    "title_en": "Sarvam AI’s Rs 340 Cr Compute Bill; Royal Enfield Maker Backs Bounce",
+    "hashtags": [
+      "#AICompute",
+      "#StartupFunding",
+      "#HongKongTech",
+      "#IndustryPartnership"
+    ],
+    "source_name": "YourStory.com",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "HK developers and SMEs can gauge upcoming AI compute pricing, prompting evaluation of local cloud options or budgeting for AI projects, enhancing tools access for startups and office AI initiatives.",
+    "micro_personas": [
+      "AI startup founder budgeting compute costs",
+      "Cloud engineer assessing provider pricing"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Compute Provider + AnnouncePricing",
+      "Startup + PlanBudget"
+    ]
+  },
+  {
+    "i": 85,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "GLM-5.4 Uncensored Benchmarks: 77/96 Full, 0 Refusals - OrcaRouter",
+    "title_en": "GLM-5.4 Uncensored Benchmarks: 77/96 Full, 0 Refusals",
+    "hashtags": [
+      "#AIModel",
+      "#Benchmark",
+      "#OpenAI",
+      "#TechBackground"
+    ],
+    "source_name": "OrcaRouter",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "HK developers can evaluate GLM‑5.4’s uncensored capabilities for local language applications, informing decisions on self‑hosting versus API use, thus shaping tech‑background strategies for enterprises and compliance with regional data policies.",
+    "micro_personas": [
+      "ML researcher testing open‑source models",
+      "AI engineer planning deployment on HK servers"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "GLM‑5.4 + Benchmark",
+      "Developer + CompareModels"
+    ]
+  },
+  {
+    "i": 86,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "What Apple’s Stock Ascendancy Signals for AI Devices - The Information",
+    "title_en": "What Apple’s Stock Ascendancy Signals for AI Devices",
+    "hashtags": [
+      "#Apple",
+      "#AIHardware",
+      "#MarketTrends",
+      "#RealWorldUse"
+    ],
+    "source_name": "The Information",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article discusses stock trends and hardware speculation without concrete AI tool details, offering little actionable value to Hong Kong audiences."
+  },
+  {
+    "i": 87,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom - Bloomberg.com",
+    "title_en": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
+    "hashtags": [
+      "#AITrading",
+      "#RetailInvestors",
+      "#FinTech",
+      "#WorkSME"
+    ],
+    "source_name": "Bloomberg.com",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "HK retail investors and financial advisors can leverage AI trading bots to automate strategies, improving efficiency for office workers managing portfolios and SMEs offering fintech services.",
+    "micro_personas": [
+      "Retail investor using AI‑powered platform",
+      "Financial advisor recommending automated trading tools"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "Brokerage + DeployAIbots",
+      "Investor + AutomateTrading"
+    ]
+  },
+  {
+    "i": 88,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+    "title_en": "S&P 500, Nasdaq End Lower on Chip-Export Curbs, Nvidia Downgrade",
+    "hashtags": [
+      "#MarketNews",
+      "#ChipExport",
+      "#Regulation",
+      "#PublicPolicy"
+    ],
+    "source_name": "Reuters",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "HK SMEs and developers may face limited access to Nvidia GPUs due to export restrictions, requiring alternative sourcing strategies and impacting AI project timelines across office and tech teams.",
+    "micro_personas": [
+      "SME CTO planning AI infrastructure",
+      "Developer sourcing GPU alternatives"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "Regulator + ImposeExportCurbs",
+      "Company + AdjustHardwareSupply"
     ]
   }
 ]
