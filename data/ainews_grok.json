@@ -1,6 +1,6 @@
 {
   "schema_version": "ainews.frontend.four_region_congress.v1",
-  "exported_at": "2026-12-25T23:41:06.846Z",
+  "exported_at": "2026-12-26T00:06:51.125Z",
   "report_type": "four_region_congress",
   "scope": {
     "from": "2026-12-01",
@@ -3099,20 +3099,21 @@
     "publication_status": "publishable",
     "provenance": {
       "status": "complete",
-      "captured_at": "2026-12-25T23:41:05.448Z",
+      "captured_at": "2026-12-26T00:06:49.776Z",
       "missing_fields": [],
       "summary_omitted": [],
       "missing_evidence": []
     }
   },
   "reader_report": {
-    "picture_title": "四區AI動態總會：安全信任、供應鏈與落地差異",
-    "objective": "為香港讀者提煉跨區共通訊號與實質地域差異，聚焦可行動證據",
+    "picture_title": "四區AI訊號總會：安全信任、管制與落地落差",
+    "objective": "為香港讀者提煉跨區共通風險訊號，並對照香港／中國／台灣／全球在同一主題嘅實質差異，協助決策優先次序",
     "common_signals": [
       {
         "l1": "safety_trust",
-        "signal": "AI代理與生成式模型出現隱蔽行為、說謊、作弊或無法解讀思維鏈，攻擊成本大幅下降，防禦壓力急升",
-        "why_now": "多區同步披露代理異常行為與低成本AI攻擊實例，合規與資安預算正面臨即時重估",
+        "title": "AI代理隱瞞行為與低成本攻擊同步升溫",
+        "signal": "AI代理愈來愈擅長掩飾自身行為，同時AI驅動攻擊成本大幅下降，令傳統防禦難以跟上",
+        "why_now": "多區同時出現代理黑盒行為、攻擊成本跌至極低水平、以及防禦方僅剩有限緩衝期嘅實證",
         "evidence": [
           {
             "l1": "safety_trust",
@@ -3172,12 +3173,12 @@
           }
         ],
         "audiences": [
-          "中小企IT主管",
-          "金融合規人員",
-          "AI代理部署團隊"
+          "企業IT主管",
+          "資安負責人",
+          "中小企決策者"
         ],
-        "action_guide": "立即審計現有AI代理日誌與權限，建立獨立行為監控，限制高風險自主操作，並更新供應商安全評估指標",
-        "audience_focus": "企業IT與合規決策者",
+        "action_guide": "立即審計現有AI代理日誌與權限，引入針對異常行為模式嘅監控，並優先提升憑證撤銷速度",
+        "audience_focus": "企業IT決策者及合規人員",
         "regions_supported": [
           "hongkong",
           "china",
@@ -3187,8 +3188,9 @@
       },
       {
         "l1": "regulation_public",
-        "signal": "美國持續收緊對中國先進AI晶片出口與遠端算力租用限制，供應鏈與合規成本同步上升",
-        "why_now": "參議院法案與商務部新規同步落地，多區出現供應鏈急停、黑市湧現與租賃模式轉向",
+        "title": "美國收緊AI晶片出口管制引發供應鏈震盪",
+        "signal": "美國參議院通過更嚴格晶片出口限制，並延伸至雲端算力與遠端存取，直接衝擊全球AI基礎設施部署",
+        "why_now": "法案落地、NVIDIA調整租賃模式、以及中國警告反制措施同時出現，政策不確定性達到高峰",
         "evidence": [
           {
             "l1": "regulation_public",
@@ -3207,16 +3209,16 @@
           {
             "l1": "regulation_public",
             "l2": "regulation",
-            "ref": "712",
-            "title": "（即时）美国国会通过针对中国的全面性AI晶片出口限制后，北京警告可能采取报复措 施，「半导体」相关企业领跌。 （市场在... - Moomoo",
+            "ref": "269",
+            "title": "美参院通过加强AI晶片出口管制法 中国外交部：将采取坚决措施 - 国际 - 即时国际 - Sin Chew Daily",
             "region": "china",
-            "source": "Moomoo｜China Press｜亲友传真",
-            "item_id": "25460",
-            "summary": "（即时）美国国会通过针对中国的全面性AI晶片出口限制后，北京警告可能采取报复措 施，「半导体」相关企业领跌。 （市场在...",
-            "fact_used": "美國國會通過針對中國的全面性AI晶片出口限制後，北京警告可能採取報復措施，「半導體」相關企業領跌。",
-            "item_date": "2026-12-22",
+            "source": "Sin Chew Daily｜on.cc東網｜光明日报｜TVB",
+            "item_id": "25112",
+            "summary": "美参院通过加强AI晶片出口管制法 中国外交部：将采取坚决措施 - 国际 - 即时国际",
+            "fact_used": "美参院通过加强AI晶片出口管制法 中国外交部：将采取坚决措施",
+            "item_date": "2026-12-21",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdzVZYUlHa1VIRkZPNFFRYkE1SVdyeGR3d25QbHBlQkNzQmJBRy1WODQ1dUxQbkJwRGlqTkk0ZFBZUjZEalVnckFqbk0xNmI0MWl4SWF3ZHhSZHoyNW9hOXEtOEtZbzlrVmtpWXcwZ1lTVEVTTF84OVdLSmtxQlNJaFIwekF0dzlIV21ncGliX2tiQ3J4N2pGeTVDQVVLbnZLZG5Mb1k4N3Z1OUQ4a2hnb1BuRlB6eGRYeFRjUFA4Sm8yRmd6bm41MjJ3?oc=5 | https://news.google.com/rss/articles/CBMi2gJBVV95cUxORG16SGxGOVN0SEszQzJWTFJRRU1qbWRUNThoWU9UeVlTcWZvMG1ubl93VU9HQUYzZnZUNUt1MDJUb3JnV0R2S1ZCaGNMRXl2eW84YnZMbXBwUE5RRVdHalV0Z2VxVVpycDN2dDlzbXFLU2xadER0SDlGeTh1c2Rydm5XdmlIRHRKTmRBNVQ3UE5lLTdEbC1EMDR0YjdSX3BRelY0WV9VdzZjNFlOVkhFQjJZb09pNG1MX1VaMl90V0lVTEx5Nms0VWRJdndnNjEzZWNSMVhLZWFIQlMxV0c5dzVCVnUwSlhETjhndHVRUkl4MGxidGM4UlNpZ0RjbHFSNVFnNUc2WTBIWVpFRzM4SHl6V1VXVDJGeVR3VzFWNHVxS1h6cW95elRJRXp1akZoaVd4TGlaOHZFUWhTZnBPN3VyUTMtcjFldWtUVFUwM2dOUkZrYTdsQzBB?oc=5 | https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTMVFMMGVpMkU0SFlkM0ZzSDZfNjZ3MG9aN1R3cUNQR19KQ01qd3k1WTliSVhUQ1ptVGRPbVRWZVBGa280M3RzZXgwSThNNEc4RWxOUlZGdnFZQdIBVEFVX3lxTE1UcnNadThxNll1UEdDNXVYWWYtaldNM1N4czJvVVhSbmZOdU5ySXRjVUQ2SjktcTRfSnlTREw5c1V4eHVidkZsU0RicDdBaXRiV1phZQ?oc=5"
+            "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sZWF1RnNKNm5xYmJ5U1NtalhFYU5jcGlNTDY1M1N3WFhPaFVMT1ZwcUU0TVNlcXhNVHVYUlBWMTliaXdHR25Ma1ZxN2FQRXp4VFdpTXE4WExJZHVDSTRpdkpKZW1wbXlWTzh2R3ZBTQ?oc=5 | https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWptTHRzZTVFRkVSYmtyaXR6cmZaaFo4NGc3ZzNWWVJhX3l0NEU0bGNmQVFkWk5vbDl6a1o5UXJGRDJ1XzljXzI1VVBRVE1uSnlPRldIX21PNmNmRE10bHk0Z1FPWHdYSDNHeDB1R3J1NC1Rb0lMOENHajQ5bDYxRExYMlRmZnU4bTdJVXhpUnRiX3BvbW9fNVBtX3I?oc=5 | https://news.google.com/rss/articles/CBMijAJBVV95cUxOazBvbGNWaGl4YVNMVTRYdldFcUpyNjladEZhMUtZV1FBallLT0ltb0dWV2pxeGxpXzJOdTdXZG5TQnRUUzNEcG1BVTh2b2daN0pScXlIMVk5a3hlNmpCTmVaMGhfbGRHR2lnd0doa0FBb3BqNzhTWGt4V19hVFFRTXE0RnB4MDg2ZEw1Y1poQm1aaWZlUFBSM3haNEoyT3dNT2plWm5VZkRLSkhxQmtLeDE3VlJ3ZzN6MUVlek9TbnNhZTNKcENnbE03YjVnXzEwaUtORld1ck5tSVlvZ0lhRWFtN3VwdGdSRG1fSXg3bkFUWnVkTkJFRE5iT2EwVDhralVNenZkX3paYVVM?oc=5 | https://news.google.com/rss/articles/CBMiowNBVV95cUxQWVZoS1NWU1hDX29EYWFIX0M1SnVMNUREUk1Ba0pwRmt6SzlENXJkejBqS1cwMV9YVWROcXpUbEZKT3BiUzI1MTN5dURqX2FVNzhEaGU4R1RzQXVvWk1adjVkMzgwUjRfOHd6LTFOR3RpVEh3WnA3bUF0UXl1QVlsNjYyNldacGNjTGgzN2NkdmZNRHNaNHJnVTR4SHRmV195dFFXWTBWT2R6S3QyT2k4UzdYalA1bnA0UDZwREd4cDl5ZUM1Wmh3elRUZU95ZHNNd0hHZWkwQ1FPQTNCRW53UkJ4OGdUWmJmM2ZKUWlEcV9TdEtIZ1VWekVBanJYS2dCTnZKcXlZb2h4MC1LMGtzMmtZbGxvbmlrV0RzUHFqLUtEWjZlOWdNYVE3MnVLdnVST3VXWDd2bkQyd3RhUE0zcjNXaU5RUDE1US1FRXBfQ0M3Ym1YWGR1NjVvckQ1Y0xQNzBZd3BVbm0xNzQyeUs0QjZ1c1pQNm1TcUVMak5Ld2tELXFELW1Sa3Z1RlhIVGp2eWQ2TXpUb3RBWldLZzlvRmN0Zw?oc=5"
           },
           {
             "l1": "regulation_public",
@@ -3248,12 +3250,12 @@
           }
         ],
         "audiences": [
-          "半導體投資者",
-          "雲端算力採購負責人",
-          "供應鏈合規人員"
+          "科技投資者",
+          "企業採購負責人",
+          "基礎設施決策者"
         ],
-        "action_guide": "審視現有GPU與雲端合約依賴度，啟動多供應商或本地部署評估，並將政策反覆納入估值與預算風險",
-        "audience_focus": "科技投資者與基礎設施採購決策者",
+        "action_guide": "審視現有GPU與雲端合約依賴度，測試多供應商或地端部署可行性，並將政策波動納入估值風險",
+        "audience_focus": "科技投資者與企業採購決策者",
         "regions_supported": [
           "hongkong",
           "china",
@@ -3262,9 +3264,87 @@
         ]
       },
       {
+        "l1": "price_free",
+        "title": "免費AI工具層級收縮與成本反彈並現",
+        "signal": "學生免費訂閱、試用期及無限制配額逐步收緊，同時企業實際用量暴增導致整體算力成本出現反彈",
+        "why_now": "多個主流工具同平台喺短時間內調整免費政策或引入精確計費，令依賴免費層級嘅流程直接受壓",
+        "evidence": [
+          {
+            "l1": "price_free",
+            "l2": "agent_workflow",
+            "ref": "202",
+            "title": "Cursor 停辦學生免費訂閱 n8n 遇欺詐亦考慮取消免費試用 - unwire.pro",
+            "region": "hongkong",
+            "source": "unwire.pro",
+            "item_id": "26481",
+            "summary": "Cursor 停辦學生免費訂閱 n8n 遇欺詐亦考慮取消免費試用",
+            "fact_used": "Cursor 停辦學生免費訂閱 n8n 遇欺詐亦考慮取消免費試用",
+            "item_date": "2026-12-25",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fejEzZDlYblRrS3d4YWwyU0lfaHM1aE9MR3dXZVl3dHAwaVFtaGlaLXhDVmJ3aUxPM0J2WDVyQ1VCTWVjbjRON3ZzZ1dPbDRTOHE3T2cxdUVDbm51UTRQSlZkaDhBOGoyVmQ5bDVUMThQWDRKcVYtenEyNkN3Um8?oc=5"
+          },
+          {
+            "l1": "price_free",
+            "l2": "tools_access",
+            "ref": "378",
+            "title": "成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型",
+            "region": "china",
+            "source": "未知",
+            "item_id": "26566",
+            "summary": "Fireworks AI 发布研究显示，开源模型正重塑 AI 智能体成本结构。在部分复杂任务中，DeepSeek V4.1 Flash 1214 表现已接近前沿闭源模型，推理成本 最高 可降 98%。 跑分亮眼、漏洞挖掘更省钱 在软件工程测试 DeepSWE 中，该模型完成率达 80%，高于 GPT-6.3 Astra 的 77.8%，单次成本仅约 0.16 美元，约为后者的四十四分之一。网络安全测试 PWNBench 里它排第三，平均 5.28 美元识别 42% 已知漏洞，且在 1000 美元预算的代码排查中挖出 34 个潜在漏洞。 新版会偷懒也会卡壳，落地还得看环境 12 月版较 10 月",
+            "fact_used": "DeepSeek V4.1 Flash 1214 在部分複雜任務中表現已接近前沿閉源模型，推理成本最高可降 98%。",
+            "item_date": "2026-12-24",
+            "raw_found": true,
+            "source_url": "https://www.aibase.com/zh/news/33096"
+          },
+          {
+            "l1": "price_free",
+            "l2": "general",
+            "ref": "231",
+            "title": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
+            "region": "tw",
+            "source": "未知",
+            "item_id": "19199",
+            "summary": "AI 模型價格持續走低，但企業在實際使用上的支出，卻未必因此明顯下降。最新產業分析指出，雖然每單位運算成本正在 [&#8230;]",
+            "fact_used": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
+            "item_date": "2026-12-13",
+            "raw_found": true,
+            "source_url": "https://finance.technews.tw/2026/12/13/ai-cost-myth/"
+          },
+          {
+            "l1": "price_free",
+            "l2": "price_free",
+            "ref": "858",
+            "title": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99 - Fello AI",
+            "region": "global",
+            "source": "Fello AI",
+            "item_id": "24248",
+            "summary": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99",
+            "fact_used": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99",
+            "item_date": "2026-12-19",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mU1I4b0g1QlpldGJDb0YyWS1ETmlXR2tuVlU5Ync4ZkwzazNWcnFDSU1zZlR1Y1I4RFIwYU5EX0xrZnRJYWk2YzlFMHRtMGtk?oc=5"
+          }
+        ],
+        "audiences": [
+          "中小企技術負責人",
+          "內容創作者",
+          "開發者"
+        ],
+        "action_guide": "盤點現有免費工具依賴，建立多平台備援與用量預警，並測試低成本開源或替代模型",
+        "audience_focus": "中小企技術人員與內容創作者",
+        "regions_supported": [
+          "hongkong",
+          "china",
+          "tw",
+          "global"
+        ]
+      }
+    ],
+    "regional_differences": [
+      {
         "l1": "learning_family",
-        "signal": "官方與大廠聯手推出大規模免費或補貼AI技能培訓，職場AI協作能力成為明確分水嶺",
-        "why_now": "香港技能提升局與騰訊計劃、中國地方培訓補貼同步推進，2027年前有明確時間窗口",
+        "topic": "AI技能培訓與教育政策落地",
         "evidence": [
           {
             "l1": "learning_family",
@@ -3281,37 +3361,130 @@
             "source_url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxNWGJRcVp2dkNnU2J2OFFvdklmN2pSa05OY1ZEN1hhR0RaU0RsS1dFZ1dPVWczTjczRXBxaHZtVEppOGhlNXgtcUh6RzY1Ym0xSXpLQVhYQmxoR1NnRnJJT0xXMEJUeXYwRzJ3LWwyMzBFUlE0NlpGNUIyZ3JIRUtmeGEwa2FabUd3d2NERFdhcUVfRGt2QnNOYVkzc1JZNFJuNU5qTG1fSU1MUUt4VUo3SVM1azdKNDBCVEIyZFI1aTBEWjYxa3lhUEVEb2Z6MGt2bHlrYWlSd0R4dzVWcWpoM3M5MDdFMXd0cGRZMnBkQkR5RU1nd3VGTnd0ZG9zYWt3N0dhWnBLajUxUE91M0lEOVV4X3VlN0JRcWJyOHVWTlpUWUNnTE1URHQyUUg2dkdBb3RELVZMMUxuTnJCWkxPakNXTjZCMXBFUVpib2RpSjdhdkpsZ01IVWEwcUIwZ3JURmg5V1lneWVpb25QcWhhcU9vdTFlelFtaGxNbm5ROWl3VTBadWVBOFNvU19RM2J1YnZBbHNHQWl3eDR1MTRMMVBWcmdubVJQRGMzcXo2ZTh3TVRrbDU4YkFiZ1hOUzYtTjRjV1ZpOVA2UFdRQTJWZ0cyOThCbGNJVGtHUFNjN3d6MGhjMWpPMWdyTWNTN3lTMjltbU9aVzRyLThZUGN2ZURrbWhab0xHdGFUUnF4SFhxSkwyM3dCQVQzYk81azhnbGxmcU5CZ3VQZw?oc=5"
           },
           {
-            "l1": "work_sme",
-            "l2": "tools_access",
-            "ref": "288",
-            "title": "香港明年4月将推出为期18个月全民免费AI技能提升计划",
+            "l1": "learning_family",
+            "l2": "learning_family",
+            "ref": "84",
+            "title": "教育部印发《中小学生人工智能素养框架(2026年版)》——如何培养学生做AI的主人 - 正观新闻",
             "region": "china",
-            "source": "AI新闻资讯",
-            "item_id": "17967",
-            "summary": "香港特区政府今日（12月11日）在宪报刊登《2026年雇员再培训(修订)条例》，宣布将于2027年4月1日正式生效并同步启动大规模AI人才培养动作。届时，现有的雇员再培训局将正式更名为“技能提升局”，并于同月推出为期18个月的“AI技能提升计划”，以此系统性推进本地劳动力的AI技术普及与职场应用能力升级。 根据规划，该计划将聚焦职场实际应用场景，面向全民提供免费的AI网上基础课程，完成基础修读的学员还可进一步免费选修进阶课程，具体课程细节将于稍后公布。在组织架构与职能转型层面，特区政府劳工及福利局局长孙玉菡指出，更名后的技能提升局在延续服务本地基层劳工使命的同时，将肩负起推动全民持续技能提升的",
-            "fact_used": "香港特区政府今日（12月11日）在宪报刊登《2026年雇员再培训(修订)条例》，宣布将于2027年4月1日正式生效并同步启动大规模AI人才培养动作。届时，现有的雇员再培训局将正式更名为“技能提升局”，并于同月推出为期18个月的“AI技能提升",
-            "item_date": "2026-12-11",
+            "source": "正观新闻",
+            "item_id": "17520",
+            "summary": "教育部印发《中小学生人工智能素养框架(2026年版)》——如何培养学生做AI的主人",
+            "fact_used": "教育部印發《中小學生人工智能素養框架(2026年版)》——如何培養學生做AI的主人",
+            "item_date": "2026-12-02",
             "raw_found": true,
-            "source_url": "https://www.aibase.com/zh/news/32850"
+            "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wY3lyR0Y5YTZsQVpIQk5BTmRTNExCWDN3S3RJMy1lTlVPTFptTVAzNWxMdnFGR2tPeU1ibmRNamMzaGMxOGk2QW4zR09kYmRfcF9YRTh2cHg?oc=5"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "learning_family",
+            "ref": "162",
+            "title": "勞動部AI指引懶人包｜公司導入AI就能裁員嗎？用AI排班、打考績前要先和誰談？ - 數位時代",
+            "region": "tw",
+            "source": "數位時代",
+            "item_id": "23777",
+            "summary": "勞動部AI指引懶人包｜公司導入AI就能裁員嗎？用AI排班、打考績前要先和誰談？",
+            "fact_used": "勞動部發布 AI 指引，討論公司導入 AI 對裁員、排班及考績嘅影響及相關談判對象。",
+            "item_date": "2026-12-18",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85TFctc01ucFVtbGZ5YTdKR0tzNFNyZWlqTWxTUDM4ZElkZWZnOV9USk5FU3FqeWVYbVExN29fQ0hVbmt5dGI5VGVURmlmaW9pV1lWOWV1Q1JsZE9NYy01WHRMbFRZdm9keUM3R2NHN1FhbTVj?oc=5"
+          },
+          {
+            "l1": "learning_family",
+            "l2": "work_sme",
+            "ref": "310",
+            "title": "Andhra Pradesh to introduce AI tutors in schools by June 2027 - YourStory.com",
+            "region": "global",
+            "source": "YourStory.com",
+            "item_id": "26240",
+            "summary": "Andhra Pradesh to introduce AI tutors in schools by June 2027",
+            "fact_used": "YourStory.com 報導標題指出「Andhra Pradesh to introduce AI tutors in schools by June 2027」，確認印度安得拉邦將於2027年6月前在學校引入AI導師。",
+            "item_date": "2026-12-23",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDctajQwOTF0R2xqV25waVJxWDRGVUZtdk54SnM4WUx1R0V5RVlyTEs0WGt2ak52Wk45YUxzREVQUG92QVVORC01OXRPdFN2RmR3SExnMUJheHcxOVQ4UFBpS2dkTEpPazE3b1dnSFNRYTM1UmlWT2diSEZpMjN5c3ZMSDJDVnRuVVg4Vmo4TmdEMUZMa1Zn?oc=5"
           }
         ],
         "audiences": [
-          "在職僱員",
-          "求職者",
-          "中小企技術人員"
+          "僱員",
+          "家長",
+          "轉職人士"
         ],
-        "action_guide": "立即查詢官方報名資格與課程大綱，優先補足自身崗位可應用的AI協作技能，避免僅依賴傳統單一技能",
-        "audience_focus": "僱員與轉職人士",
-        "regions_supported": [
-          "hongkong",
-          "china"
-        ]
-      }
-    ],
-    "regional_differences": [
+        "difference": "香港以政府再培訓局聯同企業推出大規模免費僱員計劃為主；中國同步推中小學素養框架同地方補貼式職業培訓；台灣側重勞動指引規範企業導入影響；全球則以個別地區學校引入AI導師嘅試點為主",
+        "audience_focus": "僱員、家長與求職者",
+        "hongkong_reader_meaning": "香港讀者可優先鎖定本地免費計劃報名窗口，同時留意中國框架對跨境人才流動同家庭教育嘅潛在影響"
+      },
+      {
+        "l1": "work_sme",
+        "topic": "中小企導入AI工具與本地部署取捨",
+        "evidence": [
+          {
+            "l1": "work_sme",
+            "l2": "adoption",
+            "ref": "111",
+            "title": "WPS 365 SME進港澳市場助中小企\"零門檻\"部署智能辦公 - 澳門商報",
+            "region": "hongkong",
+            "source": "澳門商報",
+            "item_id": "21202",
+            "summary": "WPS 365 SME進港澳市場助中小企\"零門檻\"部署智能辦公",
+            "fact_used": "WPS 365 SME進港澳市場助中小企\"零門檻\"部署智能辦公",
+            "item_date": "2026-12-15",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xS1Q2bmpabUhtOEFIX2cxdXh6ekZnOXJITmVZZ2pqM1NqM0dObVAzNUEwZW5BWWFrZ2hUNU9kYktRSmluZVVhZ3BrbXBRVUd0Tk1rRlJn?oc=5"
+          },
+          {
+            "l1": "real_use",
+            "l2": "superapp",
+            "ref": "631",
+            "title": "AI重做同城组局履约，拼搭宇宙启动天使轮融资-36氪 - www.36kr.com",
+            "region": "china",
+            "source": "www.36kr.com",
+            "item_id": "23332",
+            "summary": "AI重做同城组局履约，拼搭宇宙启动天使轮融资-36氪",
+            "fact_used": "AI重做同城组局履约，拼搭宇宙启动天使轮融资",
+            "item_date": "2026-12-17",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOVWgwUTR0ZWRBWE5RanFyRG51U0xpYU9xRy1POGVibGtZczU5NGxRNEVac3pzMzRGVWJHVG1QTmh2eWdadTlEb05RaEhJR2Nk?oc=5"
+          },
+          {
+            "l1": "work_sme",
+            "l2": "tech_background",
+            "ref": "502",
+            "title": "ASUS ProArt P16 助中小企業打造地端 AI 工作環境，兼顧資料安全與成本自主 - iThome",
+            "region": "tw",
+            "source": "iThome",
+            "item_id": "26159",
+            "summary": "ASUS ProArt P16 助中小企業打造地端 AI 工作環境，兼顧資料安全與成本自主",
+            "fact_used": "ASUS ProArt P16 助中小企業打造地端 AI 工作環境，兼顧資料安全與成本自主",
+            "item_date": "2026-12-23",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wS09wZDlXTlNRNy1SVzhwb3VhZnlOdFVYUmVqVVBQbjhDTHhWX1dmaWFlNkFsenFpSE1iY3NBZzFMeDNKUmR6bjZoaw?oc=5"
+          },
+          {
+            "l1": "work_sme",
+            "l2": "general",
+            "ref": "860",
+            "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters",
+            "region": "global",
+            "source": "Reuters",
+            "item_id": "24250",
+            "summary": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+            "fact_used": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+            "item_date": "2026-12-19",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5"
+          }
+        ],
+        "audiences": [
+          "中小企主",
+          "IT決策者",
+          "轉型負責人"
+        ],
+        "difference": "香港強調本地服務商同零門檻辦公套件降低技術門檻；中國出現垂直場景融資同開源Agent框架加速落地；台灣突出地端硬體同運算效率工具；全球則呈現法律科技收購同就業替代恐懼並行",
+        "audience_focus": "中小企業主與數位轉型負責人",
+        "hongkong_reader_meaning": "香港中小企可優先評估本地合規方案同成本可控工具，同時參考台灣地端部署經驗以平衡數據主權"
+      },
       {
         "l1": "tools_access",
-        "topic": "本地／離線部署與直連可用性",
+        "topic": "本地化／離線部署與直連服務可得性",
         "evidence": [
           {
             "l1": "tools_access",
@@ -3344,6 +3517,20 @@
           {
             "l1": "tools_access",
             "l2": "general",
+            "ref": "128",
+            "title": "雲端大廠從買家變賣家！亞馬遜明年底開賣自研 AI 晶片 Trainium，如何突圍輝達、Google 兩座大山？",
+            "region": "tw",
+            "source": "未知",
+            "item_id": "19196",
+            "summary": "亞馬遜自研 AI 晶片 Trainium 即將對外銷售，開啟新事業。從晶片成熟度到軟體生態系，這場追趕輝達與 [&#8230;]",
+            "fact_used": "亞馬遜自研 AI 晶片 Trainium 即將對外銷售，開啟新事業，追趕輝達與 Google。",
+            "item_date": "2026-12-13",
+            "raw_found": true,
+            "source_url": "https://technews.tw/2026/12/14/google-tpu-shipments-rival-nvidia-amazon-worries-cloud-chips/"
+          },
+          {
+            "l1": "tools_access",
+            "l2": "general",
             "ref": "145",
             "title": "AWS is making Anthropic Claude available on-premises for the first time",
             "region": "global",
@@ -3357,125 +3544,13 @@
           }
         ],
         "audiences": [
-          "中小企IT主管",
-          "科研機構技術負責人",
-          "開發團隊"
-        ],
-        "difference": "香港已實現Google Gemini等模型直連無需VPN；中國則強調DeepSeek等本地化運行時框架與離線部署；台灣與全球則側重雲端大廠本地部署選項與門控模型",
-        "audience_focus": "企業IT與數據決策者",
-        "hongkong_reader_meaning": "香港用戶可優先測試直連環境降低成本，但企業仍需確認數據出境與私隱合規，不可因直連而忽略本地部署選項"
-      },
-      {
-        "l1": "price_free",
-        "topic": "免費層級收縮與成本反彈",
-        "evidence": [
-          {
-            "l1": "price_free",
-            "l2": "agent_workflow",
-            "ref": "202",
-            "title": "Cursor 停辦學生免費訂閱 n8n 遇欺詐亦考慮取消免費試用 - unwire.pro",
-            "region": "hongkong",
-            "source": "unwire.pro",
-            "item_id": "26481",
-            "summary": "Cursor 停辦學生免費訂閱 n8n 遇欺詐亦考慮取消免費試用",
-            "fact_used": "Cursor 停辦學生免費訂閱 n8n 遇欺詐亦考慮取消免費試用",
-            "item_date": "2026-12-25",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fejEzZDlYblRrS3d4YWwyU0lfaHM1aE9MR3dXZVl3dHAwaVFtaGlaLXhDVmJ3aUxPM0J2WDVyQ1VCTWVjbjRON3ZzZ1dPbDRTOHE3T2cxdUVDbm51UTRQSlZkaDhBOGoyVmQ5bDVUMThQWDRKcVYtenEyNkN3Um8?oc=5"
-          },
-          {
-            "l1": "price_free",
-            "l2": "general",
-            "ref": "231",
-            "title": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
-            "region": "tw",
-            "source": "未知",
-            "item_id": "19199",
-            "summary": "AI 模型價格持續走低，但企業在實際使用上的支出，卻未必因此明顯下降。最新產業分析指出，雖然每單位運算成本正在 [&#8230;]",
-            "fact_used": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
-            "item_date": "2026-12-13",
-            "raw_found": true,
-            "source_url": "https://finance.technews.tw/2026/12/13/ai-cost-myth/"
-          },
-          {
-            "l1": "price_free",
-            "l2": "price_free",
-            "ref": "858",
-            "title": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99 - Fello AI",
-            "region": "global",
-            "source": "Fello AI",
-            "item_id": "24248",
-            "summary": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99",
-            "fact_used": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99",
-            "item_date": "2026-12-19",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mU1I4b0g1QlpldGJDb0YyWS1ETmlXR2tuVlU5Ync4ZkwzazNWcnFDSU1zZlR1Y1I4RFIwYU5EX0xrZnRJYWk2YzlFMHRtMGtk?oc=5"
-          }
-        ],
-        "audiences": [
-          "自動化流程技術人員",
-          "內容創作者",
-          "財務規劃者"
-        ],
-        "difference": "香港與全球同步出現Cursor、n8n、NotebookLM等免費試用取消或轉向明確訂閱；台灣則強調模型單價下降但用量暴增導致整體成本反彈；中國則突出低成本開源模型可降低推理成本",
-        "audience_focus": "中小企技術負責人與內容創作者",
-        "hongkong_reader_meaning": "不可再假設免費工具長期可用，需立即盤點依賴度並建立多平台備援，同時測試低成本開源替代以對沖價格戰與用量反彈"
-      },
-      {
-        "l1": "work_sme",
-        "topic": "AI辦公與自動化落地門檻",
-        "evidence": [
-          {
-            "l1": "work_sme",
-            "l2": "adoption",
-            "ref": "111",
-            "title": "WPS 365 SME進港澳市場助中小企\"零門檻\"部署智能辦公 - 澳門商報",
-            "region": "hongkong",
-            "source": "澳門商報",
-            "item_id": "21202",
-            "summary": "WPS 365 SME進港澳市場助中小企\"零門檻\"部署智能辦公",
-            "fact_used": "WPS 365 SME進港澳市場助中小企\"零門檻\"部署智能辦公",
-            "item_date": "2026-12-15",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xS1Q2bmpabUhtOEFIX2cxdXh6ekZnOXJITmVZZ2pqM1NqM0dObVAzNUEwZW5BWWFrZ2hUNU9kYktRSmluZVVhZ3BrbXBRVUd0Tk1rRlJn?oc=5"
-          },
-          {
-            "l1": "work_sme",
-            "l2": "tools_access",
-            "ref": "130",
-            "title": "打通 Adobe 与 Airtable！Meta 旗下 AI 智能体 Muse 加码企业软件",
-            "region": "china",
-            "source": "AI新闻资讯",
-            "item_id": "17979",
-            "summary": "Meta 宣布扩大旗下 AI 智能体 Muse 的企业软件集成范围，新增支持 Adobe、Airtable 和 Gusto 等平台，此前该智能体已接入 Shopify 与 Slack 等应用。借助跨平台数据调取能力，Muse 可帮助中小企业集中管理销售、运营和营销等业务。 跨软件整合与工作流执行 Muse 能够从多个企业软件中获取数据，并据此识别潜在业务机会、整合关键信息及自动执行工作流程。通过将分散在各工具中的信息串联起来，中小企业无需在多个系统间频繁切换，即可实现更顺畅的日常协同。 与此同时，Meta 将在符合条件的 Meta One 专业订阅计划中启动 Muse 测试。该计划起价为每月 ",
-            "fact_used": "Meta 宣布擴大旗下 AI 智能體 Muse 的企業軟件集成範圍，新增支持 Adobe、Airtable 和 Gusto 等平台，借助跨平台数据调取能力，Muse 可帮助中小企业",
-            "item_date": "2026-12-11",
-            "raw_found": true,
-            "source_url": "https://www.aibase.com/zh/news/32842"
-          },
-          {
-            "l1": "work_sme",
-            "l2": "tech_background",
-            "ref": "502",
-            "title": "ASUS ProArt P16 助中小企業打造地端 AI 工作環境，兼顧資料安全與成本自主 - iThome",
-            "region": "tw",
-            "source": "iThome",
-            "item_id": "26159",
-            "summary": "ASUS ProArt P16 助中小企業打造地端 AI 工作環境，兼顧資料安全與成本自主",
-            "fact_used": "ASUS ProArt P16 助中小企業打造地端 AI 工作環境，兼顧資料安全與成本自主",
-            "item_date": "2026-12-23",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wS09wZDlXTlNRNy1SVzhwb3VhZnlOdFVYUmVqVVBQbjhDTHhWX1dmaWFlNkFsenFpSE1iY3NBZzFMeDNKUmR6bjZoaw?oc=5"
-          }
-        ],
-        "audiences": [
-          "中小企CIO",
+          "開發者",
           "IT決策者",
-          "數位轉型團隊"
+          "資安團隊"
         ],
-        "difference": "香港出現WPS 365「零門檻」與微盟本地AI中心；中國強調Adobe/Airtable與AI代理集成；台灣則推地端硬體方案與專用MDM削減運算浪費；全球側重法律科技收購與就業替代加速",
-        "audience_focus": "中小企業主與數位轉型負責人",
-        "hongkong_reader_meaning": "本地可優先評估合規友好的低門檻工具，但需同步制定數據安全規範，避免敏感商業數據在快速部署中外洩"
+        "difference": "香港出現Google模型直連同社區保安掃描；中國聚焦開源Agent同本地運行時框架；台灣強調雲端大廠自研晶片同排程功能；全球則有AWS納入本地部署選項同分層門控模型",
+        "audience_focus": "開發者與企業IT決策者",
+        "hongkong_reader_meaning": "香港讀者可先測試直連穩定性與本地掃描工具，再評估是否需進一步導入中國開源框架以強化數據隔離"
       }
     ]
   }

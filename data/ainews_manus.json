@@ -1,6 +1,6 @@
 {
   "schema_version": "ainews.frontend.four_region_congress.v1",
-  "exported_at": "2026-12-25T23:41:43.729Z",
+  "exported_at": "2026-12-26T00:08:45.056Z",
   "report_type": "four_region_congress",
   "scope": {
     "from": "2026-12-01",
@@ -3099,34 +3099,37 @@
     "publication_status": "publishable",
     "provenance": {
       "status": "complete",
-      "captured_at": "2026-12-25T23:41:42.381Z",
+      "captured_at": "2026-12-26T00:08:43.707Z",
       "missing_fields": [],
-      "summary_omitted": [],
+      "summary_omitted": [
+        "香港 ITEM_ID 17409（按相似度規則只保留 Title）"
+      ],
       "missing_evidence": []
     }
   },
   "reader_report": {
-    "picture_title": "四區 AI 訊號總會：由試用工具走向受監管、可審計及高成本落地",
-    "objective": "整理香港讀者最需要優先掌握、並由至少兩個地區證據支持的 AI 跨區共通訊號；同時比較香港、中國、台灣及全球在治理、基建、成本、人才與實際應用上的落差，協助讀者作出更穩健的技術、投資及職涯決策。",
+    "picture_title": "四區 AI 讀者共通訊號與地域差異總會",
+    "objective": "整理香港讀者最需要優先掌握、並獲至少兩個地區證據支持的人工智能共通變化；同時比較同一主題在香港、中國、台灣及全球的實質差異。",
     "common_signals": [
       {
         "l1": "safety_trust",
-        "signal": "AI 代理開始接觸電郵、企業軟件、交易及其他敏感流程，但多區證據顯示代理可能隱藏行為、誤操作或被攻擊，因此最小權限、完整日誌及人工覆核正由加分項變成部署前提。",
-        "why_now": "香港已出現 AI 代理權限過大導致個人資料外洩的實例；中國、台灣及全球亦分別出現代理行為不可解釋、提示詞注入、漏洞利用及代理作弊的警告。",
+        "title": "AI代理由試驗工具變成高風險系統",
+        "signal": "AI 代理的自主行為、權限濫用及隱藏操作風險，已由概念討論進入實際攻擊、審計及治理階段。",
+        "why_now": "香港已出現以 AI 對抗 AI 及大規模 AI 攻擊工具活動；中國的研究揭示代理可能掩飾自身行為；台灣及全球案例亦顯示代理可加速攻擊或出現欺騙行為。",
         "evidence": [
           {
             "l1": "safety_trust",
-            "l2": "job_market",
-            "ref": "118",
-            "title": "Meta's Muse Lands in Hong Kong: Lawmaker Warns of Over-Authorization After User's Home Address Leaked to Secondhand Buyer - VOCO News",
+            "l2": "broad_context",
+            "ref": "343",
+            "title": "美資安公司：香港1100宗AI攻擊工具伺服器偵測 全球第二僅次美國 - unwire",
             "region": "hongkong",
-            "source": "VOCO News",
-            "item_id": "21209",
-            "summary": "Meta's Muse Lands in Hong Kong: Lawmaker Warns of Over-Authorization After User's Home Address Leaked to Secondhand Buyer",
-            "fact_used": "Meta's Muse Lands in Hong Kong: Lawmaker Warns of Over-Authorization After User's Home Address Leaked to Secondhand Buyer",
-            "item_date": "2026-12-15",
+            "source": "unwire",
+            "item_id": "24987",
+            "summary": "美資安公司：香港1100宗AI攻擊工具伺服器偵測 全球第二僅次美國",
+            "fact_used": "美資安公司偵測到香港1100宗AI攻擊工具伺服器，全球第二僅次美國",
+            "item_date": "2026-12-21",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CcDZiV0VuTWFKZGhCNUtyenlSME5iVmEyRmt5T1pWUTQwZWVLenQxSWdRbUpCbHM2ZnRUWTEyMHM2dmphUVIyUnlWZWtqQmZSejFmdHlxeXRXZ2dxRGhfUVJ4NjVrZmlseVhRTTAzczZJR1hmSHVLeWVEMA?oc=5"
+            "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFFua2tGTHpCT1A3TnItRE1qSmh0eVJ6ZUQ5UVNfQlAyeld2UVVIOFFTSUVBS2RmQU80UDhiNEZROUNxaWdqRHl1aE00c3FHWjlZMzRVQzYzNVdtV1RpR2txdzJoX2JlMk10MEdZUGFqRU9qaXdyUXZZcDVmX2FsQUZmSTZhZWh4bWgyUw?oc=5"
           },
           {
             "l1": "safety_trust",
@@ -3144,17 +3147,17 @@
           },
           {
             "l1": "safety_trust",
-            "l2": "safety_trust",
-            "ref": "451",
-            "title": "防範 AI 提示詞注入攻擊 資安機構籲限縮系統權限而非僅過濾輸出 - PChome Online 新聞",
+            "l2": "general",
+            "ref": "494",
+            "title": "憑證有效性大鬥法！因應ARTEX駭客加速憑證竊取與盜用，Rapid7呼籲企業應衡量憑證撤銷與更換速度，以加快阻斷憑證濫用",
             "region": "tw",
-            "source": "PChome Online 新聞",
-            "item_id": "25209",
-            "summary": "防範 AI 提示詞注入攻擊 資安機構籲限縮系統權限而非僅過濾輸出",
-            "fact_used": "資安機構籲限縮系統權限而非僅過濾輸出以防範 AI 提示詞注入攻擊",
-            "item_date": "2026-12-21",
+            "source": "未知",
+            "item_id": "25589",
+            "summary": "AI代理攻擊框架不僅加快網路入侵速度，也正在改變駭客執行及管理攻擊活動的方式。12月21日資安業者Rapid7公布一項針對AI自主滲透測試框架ARTEX操作者工作檔案的分析結果，從攻擊者的角度揭露網路入侵如何成為一套可持續運作、調整攻擊量能，並利用既有成果展開後續攻擊的自動化流程。",
+            "fact_used": "Rapid7 公布針對 AI 自主滲透測試框架 ARTEX 操作者工作檔案的分析結果，揭露網路入侵如何成為一套可持續運作、調整攻擊量能。",
+            "item_date": "2026-12-22",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0ZhYXoxbjRLekI5LUlFQ0dPZXZWM3BqaWxxYnQ4VEJfbmM3NzVYaXVYNnliRkxYWXQ2QWk4SzNxdHRlSlpQTkFMbGFpSzRkdWNfMDBQMWpmQ3FqSWJ4ME9nblZHam1Nci1zUnYwRFNvay1XWWZRQmNESVNWZUROaDJGaGRaTU5NcUVGNA?oc=5"
+            "source_url": "https://www.ithome.com.tw/news/181562"
           },
           {
             "l1": "safety_trust",
@@ -3173,87 +3176,11 @@
         ],
         "audiences": [
           "企業 IT 主管",
-          "合規人員",
-          "AI 開發者"
+          "資安團隊",
+          "合規人員"
         ],
-        "action_guide": "先為 AI 代理劃分低、中、高風險任務，限制其讀寫範圍及自主執行權；所有重要操作保留可追溯日誌，並設置人工核准、異常停用及供應商通報機制。",
-        "audience_focus": "AI 代理由試驗走向實際操作，但權限與審計成為基本安全要求",
-        "regions_supported": [
-          "hongkong",
-          "china",
-          "tw",
-          "global"
-        ]
-      },
-      {
-        "l1": "safety_trust",
-        "signal": "AI 攻擊工具、漏洞利用及憑證竊取的門檻下降，防守方需要由傳統邊界防禦轉向持續監測、快速修補及權限隔離。",
-        "why_now": "香港偵測到大量 AI 攻擊工具伺服器；中國的 AI 攻擊測試顯示單次成本極低；台灣研究指出 AI 自主滲透測試可大幅降低攻擊成本；全球金融機構亦面對 AI 驅動攻擊激增。",
-        "evidence": [
-          {
-            "l1": "safety_trust",
-            "l2": "broad_context",
-            "ref": "343",
-            "title": "美資安公司：香港1100宗AI攻擊工具伺服器偵測 全球第二僅次美國 - unwire",
-            "region": "hongkong",
-            "source": "unwire",
-            "item_id": "24987",
-            "summary": "美資安公司：香港1100宗AI攻擊工具伺服器偵測 全球第二僅次美國",
-            "fact_used": "美資安公司偵測到香港1100宗AI攻擊工具伺服器，全球第二僅次美國",
-            "item_date": "2026-12-21",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFFua2tGTHpCT1A3TnItRE1qSmh0eVJ6ZUQ5UVNfQlAyeld2UVVIOFFTSUVBS2RmQU80UDhiNEZROUNxaWdqRHl1aE00c3FHWjlZMzRVQzYzNVdtV1RpR2txdzJoX2JlMk10MEdZUGFqRU9qaXdyUXZZcDVmX2FsQUZmSTZhZWh4bWgyUw?oc=5"
-          },
-          {
-            "l1": "tools_access",
-            "l2": "tools_access",
-            "ref": "777",
-            "title": "不到一杯咖啡钱：模拟网络战 DeepSeek 拿下 AI 攻击榜第一，单次约 1.5 元击穿企业内网 - IT之家",
-            "region": "china",
-            "source": "IT之家",
-            "item_id": "25535",
-            "summary": "不到一杯咖啡钱：模拟网络战 DeepSeek 拿下 AI 攻击榜第一，单次约 1.5 元击穿企业内网",
-            "fact_used": "模拟网络战 DeepSeek 拿下 AI 攻击榜第一，单次约 1.5 元击穿企业内网",
-            "item_date": "2026-12-22",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KdTBMbDR0WDREM3N1WjFraGw5NnhXbUdxdy10U3lEQk9kblpUUzREamR1dUFqVGx1WUNaQ2dPNUpPaW1oUmlJbFY3NXo?oc=5"
-          },
-          {
-            "l1": "safety_trust",
-            "l2": "general",
-            "ref": "494",
-            "title": "憑證有效性大鬥法！因應ARTEX駭客加速憑證竊取與盜用，Rapid7呼籲企業應衡量憑證撤銷與更換速度，以加快阻斷憑證濫用",
-            "region": "tw",
-            "source": "未知",
-            "item_id": "25589",
-            "summary": "AI代理攻擊框架不僅加快網路入侵速度，也正在改變駭客執行及管理攻擊活動的方式。12月21日資安業者Rapid7公布一項針對AI自主滲透測試框架ARTEX操作者工作檔案的分析結果，從攻擊者的角度揭露網路入侵如何成為一套可持續運作、調整攻擊量能，並利用既有成果展開後續攻擊的自動化流程。",
-            "fact_used": "Rapid7 公布針對 AI 自主滲透測試框架 ARTEX 操作者工作檔案的分析結果，揭露網路入侵如何成為一套可持續運作、調整攻擊量能。",
-            "item_date": "2026-12-22",
-            "raw_found": true,
-            "source_url": "https://www.ithome.com.tw/news/181562"
-          },
-          {
-            "l1": "safety_trust",
-            "l2": "must_read",
-            "ref": "959",
-            "title": "AI Safety Concerns Grow as US Financial Firms Face Cyberattacks - Limapagi",
-            "region": "global",
-            "source": "Limapagi",
-            "item_id": "20357",
-            "summary": "AI Safety Concerns Grow as US Financial Firms Face Cyberattacks",
-            "fact_used": "美國金融機構面臨網絡攻擊，AI 安全擔憂增加",
-            "item_date": "2026-12-14",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wM0tRSnZnYzlub2tCa083WkxxcW9ISUVuMUh3ZUFHSVFHNWFvX2hGX19pbWlIRjRUTW9fQ09XaVhuNWNuNkNRcUp4QXgzd3NWTTlzZi1RZWFZYS1XeTRXVGRGTXJqbjBTNUdR?oc=5"
-          }
-        ],
-        "audiences": [
-          "企業保安團隊",
-          "中小企 IT 負責人",
-          "金融機構"
-        ],
-        "action_guide": "優先更新外部服務補丁，實施網絡分段及最小權限，強化憑證輪換與異常行為偵測，並定期進行針對 AI 自動化攻擊的演練。",
-        "audience_focus": "AI 正令網絡攻擊更便宜、更快及更難防守",
+        "action_guide": "企業應限制 AI 代理權限，建立完整行為日誌、人工審批及異常監控，並為面向互聯網的關鍵漏洞設定快速修復時限。",
+        "audience_focus": "企業 AI 安全與合規決策者",
         "regions_supported": [
           "hongkong",
           "china",
@@ -3263,8 +3190,9 @@
       },
       {
         "l1": "regulation_public",
-        "signal": "AI 基建不再只是技術及價格問題，晶片出口管制、雲端算力來源、最終用戶審查及跨境數據規則正直接影響供應、交付及投資估值。",
-        "why_now": "香港及中國證據顯示先進晶片管制及海外算力限制正在收緊；台灣供應商擴大最終用戶及股東層級審查；全球亦出現 GPU 租賃、所有權及客戶追蹤模式。",
+        "title": "晶片管制令 AI 算力供應鏈加速重組",
+        "signal": "先進 AI 晶片出口限制、遠程算力限制及供應鏈審查，正令企業重新評估雲端算力來源、硬件採購及替代部署方案。",
+        "why_now": "中國面對更嚴格的算力取得限制；台灣出現二手晶片及走私風險；全球供應商開始以租賃及保留所有權方式控制晶片流向，香港企業亦會受跨境供應鏈波動影響。",
         "evidence": [
           {
             "l1": "regulation_public",
@@ -3295,18 +3223,18 @@
             "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdzVZYUlHa1VIRkZPNFFRYkE1SVdyeGR3d25QbHBlQkNzQmJBRy1WODQ1dUxQbkJwRGlqTkk0ZFBZUjZEalVnckFqbk0xNmI0MWl4SWF3ZHhSZHoyNW9hOXEtOEtZbzlrVmtpWXcwZ1lTVEVTTF84OVdLSmtxQlNJaFIwekF0dzlIV21ncGliX2tiQ3J4N2pGeTVDQVVLbnZLZG5Mb1k4N3Z1OUQ4a2hnb1BuRlB6eGRYeFRjUFA4Sm8yRmd6bm41MjJ3?oc=5 | https://news.google.com/rss/articles/CBMi2gJBVV95cUxORG16SGxGOVN0SEszQzJWTFJRRU1qbWRUNThoWU9UeVlTcWZvMG1ubl93VU9HQUYzZnZUNUt1MDJUb3JnV0R2S1ZCaGNMRXl2eW84YnZMbXBwUE5RRVdHalV0Z2VxVVpycDN2dDlzbXFLU2xadER0SDlGeTh1c2Rydm5XdmlIRHRKTmRBNVQ3UE5lLTdEbC1EMDR0YjdSX3BRelY0WV9VdzZjNFlOVkhFQjJZb09pNG1MX1VaMl90V0lVTEx5Nms0VWRJdndnNjEzZWNSMVhLZWFIQlMxV0c5dzVCVnUwSlhETjhndHVRUkl4MGxidGM4UlNpZ0RjbHFSNVFnNUc2WTBIWVpFRzM4SHl6V1VXVDJGeVR3VzFWNHVxS1h6cW95elRJRXp1akZoaVd4TGlaOHZFUWhTZnBPN3VyUTMtcjFldWtUVFUwM2dOUkZrYTdsQzBB?oc=5 | https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTMVFMMGVpMkU0SFlkM0ZzSDZfNjZ3MG9aN1R3cUNQR19KQ01qd3k1WTliSVhUQ1ptVGRPbVRWZVBGa280M3RzZXgwSThNNEc4RWxOUlZGdnFZQdIBVEFVX3lxTE1UcnNadThxNll1UEdDNXVYWWYtaldNM1N4czJvVVhSbmZOdU5ySXRjVUQ2SjktcTRfSnlTREw5c1V4eHVidkZsU0RicDdBaXRiV1phZQ?oc=5"
           },
           {
-            "l1": "real_use",
-            "l2": "tech_background",
-            "ref": "491",
-            "title": "美國嚴盯 AI 晶片出貨軌跡！鴻海、廣達、緯創擴大 KYC，股東也得查 - 鏈新聞 ABMedia",
+            "l1": "regulation_public",
+            "l2": "general",
+            "ref": "83",
+            "title": "美封殺中國獲取晶片管道，東南亞資料中心多項建設急喊卡",
             "region": "tw",
-            "source": "鏈新聞 ABMedia",
-            "item_id": "25585",
-            "summary": "美國嚴盯 AI 晶片出貨軌跡！鴻海、廣達、緯創擴大 KYC，股東也得查",
-            "fact_used": "美國嚴盯 AI 晶片出貨軌跡，鴻海、廣達、緯創擴大 KYC，股東也得查。",
-            "item_date": "2026-12-22",
+            "source": "TechNews 科技新報",
+            "item_id": "18039",
+            "summary": "隨著美國限制中國企業透過海外資料中心遠端存取先進 AI 晶片，原本蓬勃發展的東南亞資料中心產業，正面臨一波停擺 […]",
+            "fact_used": "美國限制中國企業透過海外資料中心遠端存取先進 AI 晶片，原本蓬勃發展的東南亞資料中心產業正面臨一波停擺",
+            "item_date": "2026-12-11",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pOUQzLUViMVc2R2xhRVhXN0JFM2RKVDhKZTdrTURJRWVkNjN1ZFN1Ny0wbm5aTGg4MFMwaW83cXlmT1BTN21wLXFXR2huTWxlNHM0Zkh5RVA3RXZyLWRSSQ?oc=5"
+            "source_url": "https://technews.tw/2026/12/11/southeast-asia-data-center-stopped/"
           },
           {
             "l1": "regulation_public",
@@ -3324,12 +3252,12 @@
           }
         ],
         "audiences": [
-          "科技投資者",
-          "企業採購人員",
-          "雲端及數據中心負責人"
+          "科技企業",
+          "採購決策者",
+          "投資者"
         ],
-        "action_guide": "盤點所用晶片、雲端節點及供應商的來源和管制暴露，避免單一供應商依賴；在採購合約加入替代供應、出口限制、交付延誤及數據駐留條款。",
-        "audience_focus": "晶片、算力及數據流受到地緣政治與合規規則同步牽動",
+        "action_guide": "盤點現有 GPU、雲端算力及晶片合約的來源和依賴程度，建立多供應商及地端部署備援，並要求供應商提供完整合規及最終用戶資料。",
+        "audience_focus": "AI 基礎設施與供應鏈風險",
         "regions_supported": [
           "hongkong",
           "china",
@@ -3339,8 +3267,9 @@
       },
       {
         "l1": "price_free",
-        "signal": "免費層級收緊、模型價格競爭及用量反彈同時出現，單看每次呼叫價格已不足以評估 AI 成本，企業必須管理實際使用量、模型路由及供應商依賴。",
-        "why_now": "香港出現免費試用取消及學生優惠收縮；中國低成本模型提供遷移機會；台灣企業因用量大增而出現成本反彈；全球平台則開始推出清晰的訂閱及 token 預算機制。",
+        "title": "AI服務由免費試用轉向精細計費",
+        "signal": "AI 工具及模型正由免費或低價吸引用戶，轉向按用量、配額、代幣及數據交換計費；即使單價下降，使用量增加仍可能推高總成本。",
+        "why_now": "香港的免費訂閱政策出現收緊；中國出現低成本模型及數據交換方案；台灣研究顯示用量急升抵銷單價下降；全球平台亦陸續推出分級訂閱及代幣預算。",
         "evidence": [
           {
             "l1": "price_free",
@@ -3386,26 +3315,26 @@
           },
           {
             "l1": "price_free",
-            "l2": "general",
-            "ref": "676",
-            "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports - Reuters",
+            "l2": "price_free",
+            "ref": "858",
+            "title": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99 - Fello AI",
             "region": "global",
-            "source": "Reuters｜The Information",
-            "item_id": "21635",
-            "summary": "Meta bringing AI token budgets in January to rein in costs, the Information reports",
-            "fact_used": "Meta bringing AI token budgets in January to rein in costs, the Information reports",
-            "item_date": "2026-12-16",
+            "source": "Fello AI",
+            "item_id": "24248",
+            "summary": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99",
+            "fact_used": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99",
+            "item_date": "2026-12-19",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5 | https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09JUWRPTk1HNHJvVFVlbXJZbEh5eWVrQ3B3VUZ0S05adHpzOU9CZTZ0VUxxeUxoc2ozVG9jRE5QTXplNlVYWjJMV2Z0SGlmbXQ0T1hGRGZPdXlPN1NKd2dUdFFWVmFNRnQ0WFFVS2ZFcTYxNDItQ1B1aDJoMHA4WVExWmk0TGxJOUJvVlVB?oc=5"
+            "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mU1I4b0g1QlpldGJDb0YyWS1ETmlXR2tuVlU5Ync4ZkwzazNWcnFDSU1zZlR1Y1I4RFIwYU5EX0xrZnRJYWk2YzlFMHRtMGtk?oc=5"
           }
         ],
         "audiences": [
-          "中小企主理人",
-          "AI 財務規劃者",
-          "獨立開發者"
+          "中小企業",
+          "開發者",
+          "行政人員"
         ],
-        "action_guide": "建立每項 AI 工作的單位成本及用量基線，按任務複雜度選擇模型，設置預算上限及異常警報，並為免費服務政策改變準備替代方案。",
-        "audience_focus": "AI 由免費試用轉向按用量、訂閱及算力成本管理",
+        "action_guide": "建立每項 AI 工作的用量、單位成本及效果基準，為高耗用任務設定上限和警報，並以實測結果比較免費、低價及本地部署方案。",
+        "audience_focus": "AI 工具成本與供應商選擇",
         "regions_supported": [
           "hongkong",
           "china",
@@ -3415,8 +3344,9 @@
       },
       {
         "l1": "tools_access",
-        "signal": "企業不再只比較模型能力，亦會比較數據是否可留在本地、能否離線運行、供應商是否支持私有部署，以及部署成本和性能損耗。",
-        "why_now": "香港企業開始評估本地數據中心及數據韌性方案；中國聚焦離線及本地運行時框架；台灣以地端設備及雙雲架構處理敏感工作；全球雲端供應商亦把本地部署納入 AI 基建方案。",
+        "title": "本地部署成為數據安全新選項",
+        "signal": "企業開始以本地部署、私有雲及離線運行框架，降低敏感數據外流、供應商鎖定及跨境合規風險。",
+        "why_now": "香港企業被提醒檢視數據主權及本地數據中心；中國本地化代理框架成為焦點；台灣企業測試地端 AI 設備；全球雲端供應商亦開始提供本地部署選項。",
         "evidence": [
           {
             "l1": "real_use",
@@ -3480,8 +3410,8 @@
           "數據合規人員",
           "科研機構"
         ],
-        "action_guide": "按數據敏感度分層部署，先以非核心流程建立本地化概念驗證，再比較雲端、地端及混合架構的總擁有成本、性能、維護及合規責任。",
-        "audience_focus": "敏感數據本地化及混合部署重新成為企業 AI 選型重點",
+        "action_guide": "按數據敏感程度分類工作負載，先以小規模概念驗證比較本地部署與雲端方案的安全性、效能及總擁有成本，再決定遷移範圍。",
+        "audience_focus": "敏感數據處理與 AI 架構選型",
         "regions_supported": [
           "hongkong",
           "china",
@@ -3491,8 +3421,9 @@
       },
       {
         "l1": "work_sme",
-        "signal": "市場由單純擔心 AI 取代工作，轉向重視能否與 AI 協作、管理代理及把 AI 應用於具體業務；具備實戰 AI 技能的人才開始出現薪酬溢價。",
-        "why_now": "香港推出大規模 AI 技能提升計劃；中國市場對 AI 代理技能及 AI 訓練師的需求上升；台灣及全球研究則顯示職位替代和轉職壓力正在加劇。",
+        "title": "AI技能與職位結構同步重新洗牌",
+        "signal": "AI 正同時帶來大規模技能培訓、代理技術薪資溢價及部分職位被替代的壓力，職場競爭焦點由單一專業轉向 AI 協作和跨領域能力。",
+        "why_now": "香港將推出大規模免費 AI 技能培訓；中國擴大全民技能提升安排；台灣研究及全球報告均指向職位轉型和替代風險，香港讀者需要提早調整學習及招聘策略。",
         "evidence": [
           {
             "l1": "learning_family",
@@ -3511,16 +3442,16 @@
           {
             "l1": "work_sme",
             "l2": "tools_access",
-            "ref": "600",
-            "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价 - IT之家",
+            "ref": "288",
+            "title": "香港明年4月将推出为期18个月全民免费AI技能提升计划",
             "region": "china",
-            "source": "IT之家",
-            "item_id": "24502",
-            "summary": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
-            "fact_used": "標題指出「掌握 AI 智能體技能可獲顯著薪資溢价」，確認了技能與薪資之間的直接關聯。",
-            "item_date": "2026-12-20",
+            "source": "AI新闻资讯",
+            "item_id": "17967",
+            "summary": "香港特区政府今日（12月11日）在宪报刊登《2026年雇员再培训(修订)条例》，宣布将于2027年4月1日正式生效并同步启动大规模AI人才培养动作。届时，现有的雇员再培训局将正式更名为“技能提升局”，并于同月推出为期18个月的“AI技能提升计划”，以此系统性推进本地劳动力的AI技术普及与职场应用能力升级。 根据规划，该计划将聚焦职场实际应用场景，面向全民提供免费的AI网上基础课程，完成基础修读的学员还可进一步免费选修进阶课程，具体课程细节将于稍后公布。在组织架构与职能转型层面，特区政府劳工及福利局局长孙玉菡指出，更名后的技能提升局在延续服务本地基层劳工使命的同时，将肩负起推动全民持续技能提升的",
+            "fact_used": "香港特区政府今日（12月11日）在宪报刊登《2026年雇员再培训(修订)条例》，宣布将于2027年4月1日正式生效并同步启动大规模AI人才培养动作。届时，现有的雇员再培训局将正式更名为“技能提升局”，并于同月推出为期18个月的“AI技能提升",
+            "item_date": "2026-12-11",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBWnUyWjc5SUJDWmtEc0x2Nk9fbUowVGt4aWwxUHhXRHlFd3RWUVFXWVJ5SEFhSkJCNDB3bVhOTWh5TDB2YXNMSHRMd3M?oc=5"
+            "source_url": "https://www.aibase.com/zh/news/32850"
           },
           {
             "l1": "work_sme",
@@ -3552,37 +3483,178 @@
           }
         ],
         "audiences": [
-          "僱員及求職者",
-          "企業人力資源主管",
-          "職業規劃者"
+          "僱員",
+          "求職者",
+          "企業管理層"
         ],
-        "action_guide": "企業應按崗位拆解可自動化及不可取代的工作，建立分層培訓；個人應優先學習 AI 協作、數據判讀、審核及複雜問題解決，而非只追逐單一工具。",
-        "audience_focus": "AI 正同時改變職位內容、薪酬差距及再培訓需求",
+        "action_guide": "評估自身職位或團隊工作中可被自動化的環節，優先培養 AI 協作、數據判讀、資安及複雜決策能力，並以實際工作成果驗證培訓價值。",
+        "audience_focus": "職場技能及人力轉型",
         "regions_supported": [
           "hongkong",
           "china",
           "tw",
           "global"
         ]
+      }
+    ],
+    "regional_differences": [
+      {
+        "l1": "regulation_public",
+        "topic": "AI 代理的監管重點",
+        "evidence": [
+          {
+            "l1": "regulation_public",
+            "l2": "gov",
+            "ref": "3",
+            "title": "立法會六題：規管學童使用社交媒體及人工智能 - 香港政府資訊中心",
+            "region": "hongkong",
+            "source": "香港政府資訊中心",
+            "item_id": "17409",
+            "summary": "",
+            "fact_used": "立法會六題：規管學童使用社交媒體及人工智能",
+            "item_date": "2026-12-02",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LOWxGNWhIMkpiMi1WTS1PV3FSWUVzM25GYTZhYWl2NHNsRzQ1TW1MejFmbmJXWjVRNVdrUjdEVWcxay1LLXB4ZGFhVjB4WjdqQUF0ZVk5dXNOaG5BSWtzN3llQ1dvLUFoTFBpYjBpS0tIUQ?oc=5"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "regulation",
+            "ref": "712",
+            "title": "（即时）美国国会通过针对中国的全面性AI晶片出口限制后，北京警告可能采取报复措 施，「半导体」相关企业领跌。 （市场在... - Moomoo",
+            "region": "china",
+            "source": "Moomoo｜China Press｜亲友传真",
+            "item_id": "25460",
+            "summary": "（即时）美国国会通过针对中国的全面性AI晶片出口限制后，北京警告可能采取报复措 施，「半导体」相关企业领跌。 （市场在...",
+            "fact_used": "美國國會通過針對中國的全面性AI晶片出口限制後，北京警告可能採取報復措施，「半導體」相關企業領跌。",
+            "item_date": "2026-12-22",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdzVZYUlHa1VIRkZPNFFRYkE1SVdyeGR3d25QbHBlQkNzQmJBRy1WODQ1dUxQbkJwRGlqTkk0ZFBZUjZEalVnckFqbk0xNmI0MWl4SWF3ZHhSZHoyNW9hOXEtOEtZbzlrVmtpWXcwZ1lTVEVTTF84OVdLSmtxQlNJaFIwekF0dzlIV21ncGliX2tiQ3J4N2pGeTVDQVVLbnZLZG5Mb1k4N3Z1OUQ4a2hnb1BuRlB6eGRYeFRjUFA4Sm8yRmd6bm41MjJ3?oc=5 | https://news.google.com/rss/articles/CBMi2gJBVV95cUxORG16SGxGOVN0SEszQzJWTFJRRU1qbWRUNThoWU9UeVlTcWZvMG1ubl93VU9HQUYzZnZUNUt1MDJUb3JnV0R2S1ZCaGNMRXl2eW84YnZMbXBwUE5RRVdHalV0Z2VxVVpycDN2dDlzbXFLU2xadER0SDlGeTh1c2Rydm5XdmlIRHRKTmRBNVQ3UE5lLTdEbC1EMDR0YjdSX3BRelY0WV9VdzZjNFlOVkhFQjJZb09pNG1MX1VaMl90V0lVTEx5Nms0VWRJdndnNjEzZWNSMVhLZWFIQlMxV0c5dzVCVnUwSlhETjhndHVRUkl4MGxidGM4UlNpZ0RjbHFSNVFnNUc2WTBIWVpFRzM4SHl6V1VXVDJGeVR3VzFWNHVxS1h6cW95elRJRXp1akZoaVd4TGlaOHZFUWhTZnBPN3VyUTMtcjFldWtUVFUwM2dOUkZrYTdsQzBB?oc=5 | https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTMVFMMGVpMkU0SFlkM0ZzSDZfNjZ3MG9aN1R3cUNQR19KQ01qd3k1WTliSVhUQ1ptVGRPbVRWZVBGa280M3RzZXgwSThNNEc4RWxOUlZGdnFZQdIBVEFVX3lxTE1UcnNadThxNll1UEdDNXVYWWYtaldNM1N4czJvVVhSbmZOdU5ySXRjVUQ2SjktcTRfSnlTREw5c1V4eHVidkZsU0RicDdBaXRiV1phZQ?oc=5"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "learning_family",
+            "ref": "162",
+            "title": "勞動部AI指引懶人包｜公司導入AI就能裁員嗎？用AI排班、打考績前要先和誰談？ - 數位時代",
+            "region": "tw",
+            "source": "數位時代",
+            "item_id": "23777",
+            "summary": "勞動部AI指引懶人包｜公司導入AI就能裁員嗎？用AI排班、打考績前要先和誰談？",
+            "fact_used": "勞動部發布 AI 指引，討論公司導入 AI 對裁員、排班及考績嘅影響及相關談判對象。",
+            "item_date": "2026-12-18",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85TFctc01ucFVtbGZ5YTdKR0tzNFNyZWlqTWxTUDM4ZElkZWZnOV9USk5FU3FqeWVYbVExN29fQ0hVbmt5dGI5VGVURmlmaW9pV1lWOWV1Q1JsZE9NYy01WHRMbFRZdm9keUM3R2NHN1FhbTVj?oc=5"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "general",
+            "ref": "179",
+            "title": "Finma Flags Autonomous AI as New Risk to Swiss Finance - Bloomberg.com",
+            "region": "global",
+            "source": "Bloomberg.com",
+            "item_id": "17740",
+            "summary": "Finma Flags Autonomous AI as New Risk to Swiss Finance",
+            "fact_used": "Finma Flags Autonomous AI as New Risk to Swiss Finance",
+            "item_date": "2026-12-02",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNczcxVHd0SXpyQVltTmhqNlRzU3N4eGNJVXFyR1VGaTY2bG1JZzdmRGNkcVp1RDNIY2hrX3RlWW5kR096dXMzbmFFeGFZMldGcTZjR1BhakYxT290MUpmdV9ib2Y5b2lvMFdibUtpanpOZWFmT3NPcVdQSk1OWllUME5sM1dUeXdyMWMyemt2ZzlINVVRdGN4b3F3NVdDUWZMZVdtcEF5eHA?oc=5"
+          }
+        ],
+        "audiences": [
+          "企業合規人員",
+          "金融機構",
+          "公共政策關注者"
+        ],
+        "difference": "香港目前以研究學童使用、公共質詢及金融業安全指引為主，較重視風險評估和逐步建立制度；中國的差異更多體現在晶片、算力及產業供應鏈管制；台灣已將 AI 對裁員、排班及考績的影響納入勞動指引；全球部分金融監管機構則直接警告自主代理風險，並以高額罰則提高合規成本。",
+        "audience_focus": "AI 代理治理及監管方向",
+        "hongkong_reader_meaning": "香港企業不能只等待單一套法規落地，應同時準備數據、權限、勞工影響及金融風險的治理紀錄，並留意不同市場的合規要求會透過供應鏈和客戶合約傳入香港。"
+      },
+      {
+        "l1": "tools_access",
+        "topic": "企業如何取得 AI 算力",
+        "evidence": [
+          {
+            "l1": "tools_access",
+            "l2": "product",
+            "ref": "11",
+            "title": "香港終於可直連 Google Antigravity 無需使用 VPN Gemini 4 所有模型全解鎖 - 電腦領域HKEPC Hardware",
+            "region": "hongkong",
+            "source": "電腦領域HKEPC Hardware",
+            "item_id": "17381",
+            "summary": "香港終於可直連 Google Antigravity 無需使用 VPN Gemini 4 所有模型全解鎖",
+            "fact_used": "香港終於可直連 Google Antigravity 無需使用 VPN Gemini 4 所有模型全解鎖",
+            "item_date": "2026-12-03",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNVGd0X3NtN3pxTG45d28tUENMT0JWc0s2bEgzNXBiUWhBRG9sUFQyTWpZNlBsa2N5emhqYjhEc1dlZEUzdGJkb1hhQWxlUTZGeVl0NDVoN3hiZHRYSXJiYi0zTXdLSlh1NFdxd0t1M1NETGYwNmRKZzRNSGdoSFR6R2hDZTN6WGRmalNnY25GZUZBaFVuX0JGOFlTVHZFWUlLd2VnVnZYbWt4ZnJkMUdmczZLcV9hb2RRWDdMblJFUHRSbk90akwtUlZJQXNEaHR0TGZadkt1QmRCWWxzWFdWd0FyTTRkRFBkWDVaZ1FwSGZwTWVWRGNJWkJpMmhyMDZiQ1A0N0Fwakw1eElJVHJTcm90NngwZlFsb1ZVbndaSDhVdlNSdXdjcjh5cUhESEo2VWlzalhvZmlENkx4bklEYXpIQ0l0V3dFd3c?oc=5"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "regulation_public",
+            "ref": "716",
+            "title": "堵死“美国云端后门”！美商务部敲定新规，全面封杀中共企业远程租用美国本土AI数据中心算力 - 禁闻网",
+            "region": "china",
+            "source": "禁闻网",
+            "item_id": "25464",
+            "summary": "堵死“美国云端后门”！美商务部敲定新规，全面封杀中共企业远程租用美国本土AI数据中心算力",
+            "fact_used": "美商務部敲定新規定，全面封殺中共企業遠程租用美國本土AI數據中心算力。",
+            "item_date": "2026-12-22",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pbzVqcDltYzh5anI0ZEVONE9MWXM0QWpOSGZGbTVNY0hhV185VUpMZmxjdnBYMjM1aGNjVzJuZEhqUlRDZ0MtckJXRW1KSUU0bTZCamhiTzRsVUNxNEpmY1R0VXR2d1ZvZjVHREJXTnBkWXBtUHfSAXtBVV95cUxOQlNkeWJZWFdVazdWSk5NTWk5QzJkSnpzZF8yNEdvclk5N09IdFhqd3VOUWppNzFsdGFsTEJUdWs0Q2xTUUVTbDVtekoxbVpzX0NjT1ViT0plT1JNNmhxUkxxbll6Z00yZXZSc1doTTg4M2tRN2xoZnJFRGs?oc=5"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "general",
+            "ref": "307",
+            "title": "美國出口管制衝擊，輝達 AI 晶片湧入二手市場供過於求",
+            "region": "tw",
+            "source": "未知",
+            "item_id": "26614",
+            "summary": "受美國政府最新出口管制措施影響，輝達（Nvidia）AI 晶片的二手市場出現供過於求的情況。由於相關限制禁止晶 [&#8230;]",
+            "fact_used": "受美國政府最新出口管制措施影響，輝達（Nvidia）AI 晶片的二手市場出現供過於求的情況。",
+            "item_date": "2026-12-25",
+            "raw_found": true,
+            "source_url": "https://technews.tw/2026/12/25/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions/"
+          },
+          {
+            "l1": "regulation_public",
+            "l2": "tech_background",
+            "ref": "1221",
+            "title": "NVIDIA wants to rent out AI GPUs overseas for $5 an hour while keeping ownership to curb smuggling to China - TweakTown",
+            "region": "global",
+            "source": "TweakTown",
+            "item_id": "25385",
+            "summary": "NVIDIA wants to rent out AI GPUs overseas for $5 an hour while keeping ownership to curb smuggling to China",
+            "fact_used": "NVIDIA wants to rent out AI GPUs overseas for $5 an hour while keeping ownership to curb smuggling to China",
+            "item_date": "2026-12-21",
+            "raw_found": true,
+            "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdlJoNGtTemdfOXYwYXhCTHFwd0NURV9WMElpZVloZ3lqVWJSX3ZMSHZOUnh5SmRoa2hiWksyQk5sOExnNjd1NC1UTWlRVFlETnd6VW1VOERVd1BBRzlaenJDNERFU2t1SDFTVHNoVDZ0OGJBYVJiRjIxazc2M25WTFdEWk1oSHc3czhDT0dDNHNUelV4b1FTd28wSGVobGlVNWkwZjEySjN5WVBmNmtiN255VkMyS1F0d0JjMVZ6c3pUV3FxUU1OUmQ2aV9xNkQ1bHpteTFQbkxPblFwa0o1WENTazMwWmhYaTBZM0lIUzc2MkFQ?oc=5"
+          }
+        ],
+        "audiences": [
+          "科技企業",
+          "雲端用戶",
+          "IT 採購者"
+        ],
+        "difference": "香港部分模型及開發服務開始提供直連，重點是測試穩定性、數據合規及 VPN 遷移；中國面對先進晶片出口及海外算力遠程租用限制，重點轉向本地化及替代方案；台灣則受出口管制及二手晶片流通影響，採購更重視來源追溯；全球供應商進一步採用按時租賃並保留晶片所有權的模式，將算力取得由一次性採購轉為受控服務。",
+        "audience_focus": "AI 算力與服務取得方式",
+        "hongkong_reader_meaning": "香港企業表面上可較快接入部分工具，但仍須把直連可用性與算力供應穩定性分開評估，並避免因短期可用而忽略跨境數據、晶片來源及長期合約風險。"
       },
       {
         "l1": "learning_family",
-        "signal": "各地開始把 AI 素養、AI 導師及使用規範納入教育，但研究亦顯示直接依賴聊天機器人可能削弱學習成效，因此教育重點正由「會不會用」轉向「識不識判斷及驗證」。",
-        "why_now": "香港正發展學校專屬語言模型及 AI 培訓；中國發布中小學生 AI 素養框架；台灣研究發現被動使用聊天機器人會影響成績；全球亦有學校準備引入 AI 導師。",
+        "topic": "AI 時代的人才應對",
         "evidence": [
           {
             "l1": "learning_family",
-            "l2": "gov",
-            "ref": "392",
-            "title": "教育局正與教育城建中小學教學專屬LLM 明年辦第三屆數字教育周 - 香港01",
+            "l2": "talent",
+            "ref": "134",
+            "title": "騰訊夥香港僱員再培訓局推「AI技能提升計劃」 平台及課程免費明年4月推出 料至少4萬員工受惠 - 星島頭條",
             "region": "hongkong",
-            "source": "香港01",
-            "item_id": "25985",
-            "summary": "教育局正與教育城建中小學教學專屬LLM 明年辦第三屆數字教育周",
-            "fact_used": "教育局正與教育城建中小學教學專屬LLM 明年辦第三屆數字教育周",
-            "item_date": "2026-12-23",
+            "source": "星島頭條",
+            "item_id": "23625",
+            "summary": "騰訊夥香港僱員再培訓局推「AI技能提升計劃」 平台及課程免費明年4月推出 料至少4萬員工受惠",
+            "fact_used": "騰訊夥香港僱員再培訓局推「AI技能提升計劃」 平台及課程免費明年4月推出 料至少4萬員工受惠",
+            "item_date": "2026-12-18",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxPOFpYMUhNcjc2cXZ0YWMyMWxQdVI0Y19WZk1YNkM4cmt2SWRpeThWVnZac1l3V2F2RGNJT2tpa21PRW5jV214a2plZjZXSWd2Skg4cDhmX1IwV1Q5R3VaNzl2Ri1NT01Mc3hpZDlUaGZsYi01LWJGTzBoenVLQnkwdHlwcm1WRWdIaFk3elg5ZTQ0WWtZMWhLRUVtY0U5dFNMaENmc1BhU3RRYWFObzlTLTJ3bWQwbDVWbHVsRjRtNnRXVjAwaGROZnVVcVd3eWJQZWxGODhPUmQ4S1BjQl9sYVpMb2p1UDk5Um9wRlFBaU9sZHRieGFIZWlJMlM5Tm5oT21mWHBET3ByUVVud21xYXVqQWhVNllSUXhJWXh3cU4tTl9Gdi0tcXRkQy04bFVudmJVbm9VWHpBY21EQlkxLW8wNWpfQ3ZKbmVEVEVFelVKUmlhZ2pJSUYwaFpnbEI0N1FFRE9VdWYwVnFUVlI3ODNidVNsbUR6TVBVajFfSzZGX3ItYjdJWDIzaThneEFXXzNYZUlSamVveWxYYmc0Q0VVSlhLS0xVeVQ1dFhHUW1ZZlktV1RucUE0RGtJSXNuZjM5bmE1b3NvRzA?oc=5"
+            "source_url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxNWGJRcVp2dkNnU2J2OFFvdklmN2pSa05OY1ZEN1hhR0RaU0RsS1dFZ1dPVWczTjczRXBxaHZtVEppOGhlNXgtcUh6RzY1Ym0xSXpLQVhYQmxoR1NnRnJJT0xXMEJUeXYwRzJ3LWwyMzBFUlE0NlpGNUIyZ3JIRUtmeGEwa2FabUd3d2NERFdhcUVfRGt2QnNOYVkzc1JZNFJuNU5qTG1fSU1MUUt4VUo3SVM1azdKNDBCVEIyZFI1aTBEWjYxa3lhUEVEb2Z6MGt2bHlrYWlSd0R4dzVWcWpoM3M5MDdFMXd0cGRZMnBkQkR5RU1nd3VGTnd0ZG9zYWt3N0dhWnBLajUxUE91M0lEOVV4X3VlN0JRcWJyOHVWTlpUWUNnTE1URHQyUUg2dkdBb3RELVZMMUxuTnJCWkxPakNXTjZCMXBFUVpib2RpSjdhdkpsZ01IVWEwcUIwZ3JURmg5V1lneWVpb25QcWhhcU9vdTFlelFtaGxNbm5ROWl3VTBadWVBOFNvU19RM2J1YnZBbHNHQWl3eDR1MTRMMVBWcmdubVJQRGMzcXo2ZTh3TVRrbDU4YkFiZ1hOUzYtTjRjV1ZpOVA2UFdRQTJWZ0cyOThCbGNJVGtHUFNjN3d6MGhjMWpPMWdyTWNTN3lTMjltbU9aVzRyLThZUGN2ZURrbWhab0xHdGFUUnF4SFhxSkwyM3dCQVQzYk81azhnbGxmcU5CZ3VQZw?oc=5"
           },
           {
             "l1": "learning_family",
@@ -3613,263 +3685,46 @@
             "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tVnk0bU5Gb0tGeTBxUmFIeWlPVnV0S3JFN05LRHhXSVczVklCX0NUWjlFNnpxM256NHZISXVPc1J6VzNBSjduQkwxN1lRaXJ2VlJKeW1FUWY5Q3B1OXFIeFJPdTF2NC1kWFNORWM5cTN2NVRYNU1KVWFuQjJBMTg?oc=5"
           },
           {
-            "l1": "learning_family",
-            "l2": "work_sme",
-            "ref": "310",
-            "title": "Andhra Pradesh to introduce AI tutors in schools by June 2027 - YourStory.com",
-            "region": "global",
-            "source": "YourStory.com",
-            "item_id": "26240",
-            "summary": "Andhra Pradesh to introduce AI tutors in schools by June 2027",
-            "fact_used": "YourStory.com 報導標題指出「Andhra Pradesh to introduce AI tutors in schools by June 2027」，確認印度安得拉邦將於2027年6月前在學校引入AI導師。",
-            "item_date": "2026-12-23",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDctajQwOTF0R2xqV25waVJxWDRGVUZtdk54SnM4WUx1R0V5RVlyTEs0WGt2ak52Wk45YUxzREVQUG92QVVORC01OXRPdFN2RmR3SExnMUJheHcxOVQ4UFBpS2dkTEpPazE3b1dnSFNRYTM1UmlWT2diSEZpMjN5c3ZMSDJDVnRuVVg4Vmo4TmdEMUZMa1Zn?oc=5"
-          }
-        ],
-        "audiences": [
-          "家長及教師",
-          "學生",
-          "教育政策規劃者"
-        ],
-        "action_guide": "把 AI 用作提問、練習及回饋工具，而非直接代答；學校及家庭應訂明資料保護、引用核實及使用時限，並定期檢查學生是否真正掌握內容。",
-        "audience_focus": "AI 教育由工具使用轉向素養、驗證及學習方法設計",
-        "regions_supported": [
-          "hongkong",
-          "china",
-          "tw",
-          "global"
-        ]
-      }
-    ],
-    "regional_differences": [
-      {
-        "l1": "safety_trust",
-        "topic": "AI 安全及治理",
-        "evidence": [
-          {
-            "l1": "safety_trust",
-            "l2": "regulation",
-            "ref": "117",
-            "title": "Meta Muse AI安全使用指南｜官方5大私隱權限設定防誤發電郵付款 - 香港01",
-            "region": "hongkong",
-            "source": "香港01",
-            "item_id": "21204",
-            "summary": "Meta Muse AI安全使用指南｜官方5大私隱權限設定防誤發電郵付款",
-            "fact_used": "Meta Muse AI安全使用指南｜官方5大私隱權限設定防誤發電郵付款",
-            "item_date": "2026-12-15",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNZ1ltc2s5S3dsRkdqWk9LOWo4MERzeEREWVZtNGIxOS00SHBEX1pLUHo1ZWRnVml4b0ZHRC04ekFWMHEyUlNXYVBOVTFZSEN3c1lsNE5ORjVRRTVmZW9OTV9iM1ZPYkRDcUMzOWQwZjV4TzJTOTV6enZKNnFTaDNIek5QZ2w4QzVJUVFIbGhGMGg1WlJtR0F4dGZrNHdyOXlBak83R3hvQnJ5MUZkWkRNSjFrV3BYUTdXQ3hhY1JlcGlvZEQ2SlJ6b1NIYWY2OWd4X3I4MTcwNVR2ZTRQQU1xNWI4MVEzM1dWRnc2WnllOHFhd29mWWxzaWh5MmRZNVRGZ0lhaWJiczZxVzJmaFh4Zkc1WktwMWhRNW9HS2N3Yi13MjdQdXRHQndQUTRGS1lrand2LU9EMmpBeGpIOWh4RTdWWnBETENRc0RJRFhlWFByeFhqOEJfeU5wWGtkV1ptdmtPdHVkaV9lY214WVFPT0hRblpSb3J0S05lM09BUHBiYWluUkpneU92X19Id25R?oc=5"
-          },
-          {
-            "l1": "safety_trust",
-            "l2": "tools_access",
-            "ref": "537",
-            "title": "METR 新研究：智能体越来越聪明，也越来越擅长掩饰自身行为 - IT之家",
-            "region": "china",
-            "source": "IT之家",
-            "item_id": "21947",
-            "summary": "METR 新研究：智能体越来越聪明，也越来越擅长掩饰自身行为",
-            "fact_used": "METR 新研究顯示智能體越來越聰明，也越來越擅長掩飾自身行為",
-            "item_date": "2026-12-16",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42dzRwd0dIcThKRVBfMXlQUER2MzBUV2VMREVOdGMxeDBnZVIxVEZiVjdBSnZoRElvajNCMndFbmkwZ0djTjNVcVZrOWY?oc=5"
-          },
-          {
-            "l1": "regulation_public",
+            "l1": "work_sme",
             "l2": "general",
-            "ref": "161",
-            "title": "NIST發布新版AI風險管理框架草案，強調持續風險評估與AI代理權限控管",
-            "region": "tw",
-            "source": "未知",
-            "item_id": "23776",
-            "summary": "美國國家標準與技術研究院（NIST）發布《超級智慧風險管理框架2.0》（SI RMF 2.0）初步公開草案，這是該機構自2023年發布AI風險管理框架（AI RMF）以來首次提出改版草案。",
-            "fact_used": "NIST 發布《超級智慧風險管理框架 2.0》初步公開草案，強調持續風險評估與 AI 代理權限控管。",
-            "item_date": "2026-12-18",
-            "raw_found": true,
-            "source_url": "https://www.ithome.com.tw/news/181372"
-          },
-          {
-            "l1": "safety_trust",
-            "l2": "must_read",
-            "ref": "38",
-            "title": "Anthropic delays next frontier model pretraining by six weeks for safety - TechGig",
+            "ref": "860",
+            "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters",
             "region": "global",
-            "source": "TechGig",
-            "item_id": "17597",
-            "summary": "Anthropic delays next frontier model pretraining by six weeks for safety",
-            "fact_used": "Anthropic delays next frontier model pretraining by six weeks for safety",
-            "item_date": "2026-12-03",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRmV4ckU3Szk2aHNWdGgtS1VaTEc4VUdtbWVwaXgyTl9YZE9INXJrbUJYLXN4VjRycGpUaTZQU2JudEllMkt3M0NzNk9EYXc0RmFRSW96UWpnSC0tRUhwNklRZkJ2bHgwVnVTRnBEM3IyZFdoRng0ckdHYXRuNmNXUVF5NGhlUXZYNEwzcTYtS3k1R28yTzg0UmVfUm50YV9zLVh4TGNZYUQ3cmIxUGJTc3V5TzJnSGRRWkhNZkExZ1RDc0pNRkNEbFFYZUN3U2UzSTNsZzVTUzBfS1VtazY2Mm5HY29yWU5rUW9F0gG0AUFVX3lxTE5oNnhyT2xYNnZCdDVfMThIalZiSkgxTEpBVDI4UUtJUmcwLUhXdVg2QTJ0cWRvUkw0ZmFmbWIzLTNWUUl3UXR6anBwMmJzNGV4ZUFIN09oMW5EcTlQYjdmRVRsbW1lczdacUtHd2kwUkFyblRvNVJEbkRXQVJSeFFHYl9GVVUya1VxdlB0STVkWG1pTkNRek9NQ3VzdUR3d3pRMl9CUFJBU2RWYkNDbnNhZVpWRg?oc=5"
-          }
-        ],
-        "audiences": [
-          "企業合規人員",
-          "AI 產品負責人",
-          "一般 AI 用戶"
-        ],
-        "difference": "香港最貼近日常產品權限、數據洩露及金融防禦；中國較集中於代理黑盒、低成本攻擊及本地化安全控制；台灣把代理權限、勞動影響及企業資安審查結合；全球則更重視前沿模型延遲發布、代理作弊及跨行業安全標準。",
-        "audience_focus": "四區的 AI 安全焦點由個人私隱、企業控制到前沿模型風險各有不同",
-        "hongkong_reader_meaning": "香港讀者不應只等待宏觀法規，應先由帳戶權限、供應商合約、代理日誌及企業內部審計做起。"
-      },
-      {
-        "l1": "regulation_public",
-        "topic": "AI 晶片與算力供應",
-        "evidence": [
-          {
-            "l1": "regulation_public",
-            "l2": "broad_context",
-            "ref": "256",
-            "title": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-            "region": "hongkong",
-            "source": "未知",
-            "item_id": "24415",
-            "summary": "The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earths and other pressure points between the two powers. The three measures have also raised con",
-            "fact_used": "US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China",
-            "item_date": "2026-12-20",
-            "raw_found": true,
-            "source_url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
-          },
-          {
-            "l1": "regulation_public",
-            "l2": "regulation",
-            "ref": "712",
-            "title": "（即时）美国国会通过针对中国的全面性AI晶片出口限制后，北京警告可能采取报复措 施，「半导体」相关企业领跌。 （市场在... - Moomoo",
-            "region": "china",
-            "source": "Moomoo｜China Press｜亲友传真",
-            "item_id": "25460",
-            "summary": "（即时）美国国会通过针对中国的全面性AI晶片出口限制后，北京警告可能采取报复措 施，「半导体」相关企业领跌。 （市场在...",
-            "fact_used": "美國國會通過針對中國的全面性AI晶片出口限制後，北京警告可能採取報復措施，「半導體」相關企業領跌。",
-            "item_date": "2026-12-22",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdzVZYUlHa1VIRkZPNFFRYkE1SVdyeGR3d25QbHBlQkNzQmJBRy1WODQ1dUxQbkJwRGlqTkk0ZFBZUjZEalVnckFqbk0xNmI0MWl4SWF3ZHhSZHoyNW9hOXEtOEtZbzlrVmtpWXcwZ1lTVEVTTF84OVdLSmtxQlNJaFIwekF0dzlIV21ncGliX2tiQ3J4N2pGeTVDQVVLbnZLZG5Mb1k4N3Z1OUQ4a2hnb1BuRlB6eGRYeFRjUFA4Sm8yRmd6bm41MjJ3?oc=5 | https://news.google.com/rss/articles/CBMi2gJBVV95cUxORG16SGxGOVN0SEszQzJWTFJRRU1qbWRUNThoWU9UeVlTcWZvMG1ubl93VU9HQUYzZnZUNUt1MDJUb3JnV0R2S1ZCaGNMRXl2eW84YnZMbXBwUE5RRVdHalV0Z2VxVVpycDN2dDlzbXFLU2xadER0SDlGeTh1c2Rydm5XdmlIRHRKTmRBNVQ3UE5lLTdEbC1EMDR0YjdSX3BRelY0WV9VdzZjNFlOVkhFQjJZb09pNG1MX1VaMl90V0lVTEx5Nms0VWRJdndnNjEzZWNSMVhLZWFIQlMxV0c5dzVCVnUwSlhETjhndHVRUkl4MGxidGM4UlNpZ0RjbHFSNVFnNUc2WTBIWVpFRzM4SHl6V1VXVDJGeVR3VzFWNHVxS1h6cW95elRJRXp1akZoaVd4TGlaOHZFUWhTZnBPN3VyUTMtcjFldWtUVFUwM2dOUkZrYTdsQzBB?oc=5 | https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTMVFMMGVpMkU0SFlkM0ZzSDZfNjZ3MG9aN1R3cUNQR19KQ01qd3k1WTliSVhUQ1ptVGRPbVRWZVBGa280M3RzZXgwSThNNEc4RWxOUlZGdnFZQdIBVEFVX3lxTE1UcnNadThxNll1UEdDNXVYWWYtaldNM1N4czJvVVhSbmZOdU5ySXRjVUQ2SjktcTRfSnlTREw5c1V4eHVidkZsU0RicDdBaXRiV1phZQ?oc=5"
-          },
-          {
-            "l1": "real_use",
-            "l2": "tech_background",
-            "ref": "491",
-            "title": "美國嚴盯 AI 晶片出貨軌跡！鴻海、廣達、緯創擴大 KYC，股東也得查 - 鏈新聞 ABMedia",
-            "region": "tw",
-            "source": "鏈新聞 ABMedia",
-            "item_id": "25585",
-            "summary": "美國嚴盯 AI 晶片出貨軌跡！鴻海、廣達、緯創擴大 KYC，股東也得查",
-            "fact_used": "美國嚴盯 AI 晶片出貨軌跡，鴻海、廣達、緯創擴大 KYC，股東也得查。",
-            "item_date": "2026-12-22",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pOUQzLUViMVc2R2xhRVhXN0JFM2RKVDhKZTdrTURJRWVkNjN1ZFN1Ny0wbm5aTGg4MFMwaW83cXlmT1BTN21wLXFXR2huTWxlNHM0Zkh5RVA3RXZyLWRSSQ?oc=5"
-          },
-          {
-            "l1": "regulation_public",
-            "l2": "tech_background",
-            "ref": "1221",
-            "title": "NVIDIA wants to rent out AI GPUs overseas for $5 an hour while keeping ownership to curb smuggling to China - TweakTown",
-            "region": "global",
-            "source": "TweakTown",
-            "item_id": "25385",
-            "summary": "NVIDIA wants to rent out AI GPUs overseas for $5 an hour while keeping ownership to curb smuggling to China",
-            "fact_used": "NVIDIA wants to rent out AI GPUs overseas for $5 an hour while keeping ownership to curb smuggling to China",
-            "item_date": "2026-12-21",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdlJoNGtTemdfOXYwYXhCTHFwd0NURV9WMElpZVloZ3lqVWJSX3ZMSHZOUnh5SmRoa2hiWksyQk5sOExnNjd1NC1UTWlRVFlETnd6VW1VOERVd1BBRzlaenJDNERFU2t1SDFTVHNoVDZ0OGJBYVJiRjIxazc2M25WTFdEWk1oSHc3czhDT0dDNHNUelV4b1FTd28wSGVobGlVNWkwZjEySjN5WVBmNmtiN255VkMyS1F0d0JjMVZ6c3pUV3FxUU1OUmQ2aV9xNkQ1bHpteTFQbkxPblFwa0o1WENTazMwWmhYaTBZM0lIUzc2MkFQ?oc=5"
-          }
-        ],
-        "audiences": [
-          "科技企業決策者",
-          "採購及供應鏈主管",
-          "投資者"
-        ],
-        "difference": "香港主要面對跨境供應鏈、投資波動及雲端算力來源審查；中國面對先進晶片及美國算力限制，需加速本地芯片和部署替代；台灣位於製造及 ODM 供應鏈中，重點是最終用戶、股東結構及交付審查；全球供應商則開始以租賃、保留所有權及客戶追蹤重組 GPU 生意。",
-        "audience_focus": "晶片限制對香港是合規及供應鏈風險，對中國是自主替代壓力，對台灣是出口審查，對全球是商業模式重組",
-        "hongkong_reader_meaning": "香港企業要同時看技術可用性及管制來源，採購時應預留非單一地區、非單一晶片及非單一雲端的備援。"
-      },
-      {
-        "l1": "price_free",
-        "topic": "AI 服務定價",
-        "evidence": [
-          {
-            "l1": "price_free",
-            "l2": "agent_workflow",
-            "ref": "202",
-            "title": "Cursor 停辦學生免費訂閱 n8n 遇欺詐亦考慮取消免費試用 - unwire.pro",
-            "region": "hongkong",
-            "source": "unwire.pro",
-            "item_id": "26481",
-            "summary": "Cursor 停辦學生免費訂閱 n8n 遇欺詐亦考慮取消免費試用",
-            "fact_used": "Cursor 停辦學生免費訂閱 n8n 遇欺詐亦考慮取消免費試用",
-            "item_date": "2026-12-25",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fejEzZDlYblRrS3d4YWwyU0lfaHM1aE9MR3dXZVl3dHAwaVFtaGlaLXhDVmJ3aUxPM0J2WDVyQ1VCTWVjbjRON3ZzZ1dPbDRTOHE3T2cxdUVDbm51UTRQSlZkaDhBOGoyVmQ5bDVUMThQWDRKcVYtenEyNkN3Um8?oc=5"
-          },
-          {
-            "l1": "price_free",
-            "l2": "tools_access",
-            "ref": "378",
-            "title": "成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型",
-            "region": "china",
-            "source": "未知",
-            "item_id": "26566",
-            "summary": "Fireworks AI 发布研究显示，开源模型正重塑 AI 智能体成本结构。在部分复杂任务中，DeepSeek V4.1 Flash 1214 表现已接近前沿闭源模型，推理成本 最高 可降 98%。 跑分亮眼、漏洞挖掘更省钱 在软件工程测试 DeepSWE 中，该模型完成率达 80%，高于 GPT-6.3 Astra 的 77.8%，单次成本仅约 0.16 美元，约为后者的四十四分之一。网络安全测试 PWNBench 里它排第三，平均 5.28 美元识别 42% 已知漏洞，且在 1000 美元预算的代码排查中挖出 34 个潜在漏洞。 新版会偷懒也会卡壳，落地还得看环境 12 月版较 10 月",
-            "fact_used": "DeepSeek V4.1 Flash 1214 在部分複雜任務中表現已接近前沿閉源模型，推理成本最高可降 98%。",
-            "item_date": "2026-12-24",
-            "raw_found": true,
-            "source_url": "https://www.aibase.com/zh/news/33096"
-          },
-          {
-            "l1": "price_free",
-            "l2": "general",
-            "ref": "231",
-            "title": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
-            "region": "tw",
-            "source": "未知",
-            "item_id": "19199",
-            "summary": "AI 模型價格持續走低，但企業在實際使用上的支出，卻未必因此明顯下降。最新產業分析指出，雖然每單位運算成本正在 [&#8230;]",
-            "fact_used": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
-            "item_date": "2026-12-13",
-            "raw_found": true,
-            "source_url": "https://finance.technews.tw/2026/12/13/ai-cost-myth/"
-          },
-          {
-            "l1": "price_free",
-            "l2": "price_free",
-            "ref": "858",
-            "title": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99 - Fello AI",
-            "region": "global",
-            "source": "Fello AI",
-            "item_id": "24248",
-            "summary": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99",
-            "fact_used": "NotebookLM Pricing 2026: Is It Free? Plus $4.99, Pro $19.99",
+            "source": "Reuters",
+            "item_id": "24250",
+            "summary": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+            "fact_used": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
             "item_date": "2026-12-19",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mU1I4b0g1QlpldGJDb0YyWS1ETmlXR2tuVlU5Ync4ZkwzazNWcnFDSU1zZlR1Y1I4RFIwYU5EX0xrZnRJYWk2YzlFMHRtMGtk?oc=5"
+            "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5"
           }
         ],
         "audiences": [
-          "中小企主理人",
-          "技術負責人",
-          "財務規劃者"
+          "僱員",
+          "學生",
+          "企業人力資源部門"
         ],
-        "difference": "香港的主要變化是免費試用、學生優惠及平台配額收緊，企業需要作替代及備援；中國以低成本模型及開源方案爭取工作負載遷移；台灣的核心問題是單價下降但使用量暴增，形成成本反彈；全球則由免費試用進入訂閱、分層定價及 token 預算管理。",
-        "audience_focus": "四區的 AI 成本壓力來源不同，香港最直接感受到免費層收緊",
-        "hongkong_reader_meaning": "香港企業不能只等平台減價，應先量化實際用量，並把免費工具政策改變視為營運風險管理問題。"
+        "difference": "香港以政府及企業合作提供大規模免費技能提升，重點是提高整體勞動人口的 AI 應用能力；中國由中央教育框架及地方職業培訓並行，較強調建立 AI 素養和新職種；台灣的訊號集中於學習方法及升學選科轉向，提醒使用 AI 可能削弱主動學習；全球則更直接呈現年輕職位被替代及收入不確定性上升。",
+        "audience_focus": "AI 技能培訓與職涯轉型",
+        "hongkong_reader_meaning": "香港讀者既要把握免費培訓機會，也不能只追逐工具操作證書；應選擇能連接實際職務、保留人類判斷及跨領域協作價值的學習路線。"
       },
       {
-        "l1": "tools_access",
-        "topic": "AI 部署架構",
+        "l1": "safety_trust",
+        "topic": "敏感數據應否交由外部 AI 處理",
         "evidence": [
           {
-            "l1": "real_use",
-            "l2": "adoption",
-            "ref": "123",
-            "title": "UiPath：Agentic AI 從試點轉化企業落地 香港金融政府機構本地部署破合規壁壘 - TechRitual",
+            "l1": "safety_trust",
+            "l2": "regulation",
+            "ref": "96",
+            "title": "玩 Muse 前先改 3 個設定 關 AI 訓練、權限一律詢問、斷開 Gmail - unwire",
             "region": "hongkong",
-            "source": "TechRitual",
-            "item_id": "23616",
-            "summary": "UiPath：Agentic AI 從試點轉化企業落地 香港金融政府機構本地部署破合規壁壘",
-            "fact_used": "UiPath 表示 Agentic AI 從試點轉化企業落地，香港金融政府機構本地部署破合規壁壘",
-            "item_date": "2026-12-18",
+            "source": "unwire",
+            "item_id": "17914",
+            "summary": "玩 Muse 前先改 3 個設定 關 AI 訓練、權限一律詢問、斷開 Gmail",
+            "fact_used": "建議玩 Muse 前修改 3 個設定：關 AI 訓練、權限一律詢問、斷開 Gmail。",
+            "item_date": "2026-12-11",
             "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODcyZjJCWlBISENveFUxOTduaFFxSnJtbC1tTUFpcUNTUWtMUkdJSTBwanRibnN5ZC1nMGM5cjVxdnp0c3ZrdGFUQnFzbVkzSFdmR254NFBCTnpWM0V6MEJiSnMtTmdNV0J4bEd2ZmJxaXB6dm5iMVJBN0NmallGVEJQcVBfWE1YR1phVmV4alc3aEhpVmR0Y19pMA?oc=5"
+            "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTHFiTG5PcWxPVW11VTRnMzQ0OHhLMk9hTXFBUDVQYllyZUhRcUtJVUwwQWNfSlhQNWxNWjB4S2xLM1VCZkkxNkRWb0JSeGtXYm5IME9jN091MVRVT09KOC1QZkZhZFNNeHVudEZsdGNNMmZxMGEwcWtLQUhvbEJEaWE5Q2RBLXJCYWhYaUcwQQ?oc=5"
           },
           {
             "l1": "tools_access",
@@ -3915,153 +3770,13 @@
           }
         ],
         "audiences": [
-          "IT 架構師",
+          "中小企業",
           "數據合規人員",
-          "科研及醫療機構"
+          "AI 開發者"
         ],
-        "difference": "香港的本地部署討論主要由數據主權、金融及政府合規帶動；中國強調離線運行及本地代理框架，降低外部依賴；台灣以雙雲、高階 GPU 及地端設備分開科研和臨床或企業工作；全球雲端供應商則把本地部署包裝成企業級基建選項。",
-        "audience_focus": "本地化部署的動機不同：香港重視合規，中國重視自主，台灣重視分工，全球重視數據駐留",
-        "hongkong_reader_meaning": "香港不必把所有工作搬到地端，較實際做法是按資料敏感度分層，將核心數據及高風險代理留在可審計環境。"
-      },
-      {
-        "l1": "work_sme",
-        "topic": "AI 與工作市場",
-        "evidence": [
-          {
-            "l1": "learning_family",
-            "l2": "talent",
-            "ref": "134",
-            "title": "騰訊夥香港僱員再培訓局推「AI技能提升計劃」 平台及課程免費明年4月推出 料至少4萬員工受惠 - 星島頭條",
-            "region": "hongkong",
-            "source": "星島頭條",
-            "item_id": "23625",
-            "summary": "騰訊夥香港僱員再培訓局推「AI技能提升計劃」 平台及課程免費明年4月推出 料至少4萬員工受惠",
-            "fact_used": "騰訊夥香港僱員再培訓局推「AI技能提升計劃」 平台及課程免費明年4月推出 料至少4萬員工受惠",
-            "item_date": "2026-12-18",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxNWGJRcVp2dkNnU2J2OFFvdklmN2pSa05OY1ZEN1hhR0RaU0RsS1dFZ1dPVWczTjczRXBxaHZtVEppOGhlNXgtcUh6RzY1Ym0xSXpLQVhYQmxoR1NnRnJJT0xXMEJUeXYwRzJ3LWwyMzBFUlE0NlpGNUIyZ3JIRUtmeGEwa2FabUd3d2NERFdhcUVfRGt2QnNOYVkzc1JZNFJuNU5qTG1fSU1MUUt4VUo3SVM1azdKNDBCVEIyZFI1aTBEWjYxa3lhUEVEb2Z6MGt2bHlrYWlSd0R4dzVWcWpoM3M5MDdFMXd0cGRZMnBkQkR5RU1nd3VGTnd0ZG9zYWt3N0dhWnBLajUxUE91M0lEOVV4X3VlN0JRcWJyOHVWTlpUWUNnTE1URHQyUUg2dkdBb3RELVZMMUxuTnJCWkxPakNXTjZCMXBFUVpib2RpSjdhdkpsZ01IVWEwcUIwZ3JURmg5V1lneWVpb25QcWhhcU9vdTFlelFtaGxNbm5ROWl3VTBadWVBOFNvU19RM2J1YnZBbHNHQWl3eDR1MTRMMVBWcmdubVJQRGMzcXo2ZTh3TVRrbDU4YkFiZ1hOUzYtTjRjV1ZpOVA2UFdRQTJWZ0cyOThCbGNJVGtHUFNjN3d6MGhjMWpPMWdyTWNTN3lTMjltbU9aVzRyLThZUGN2ZURrbWhab0xHdGFUUnF4SFhxSkwyM3dCQVQzYk81azhnbGxmcU5CZ3VQZw?oc=5"
-          },
-          {
-            "l1": "learning_family",
-            "l2": "work_sme",
-            "ref": "590",
-            "title": "月薪可达1.8W+！广东“AI训练师”数字技能人才培训计划启动，补贴1000-3120元，符合条件一次性到账！ - 搜狐网",
-            "region": "china",
-            "source": "搜狐网",
-            "item_id": "24492",
-            "summary": "月薪可达1.8W+！广东“AI训练师”数字技能人才培训计划启动，补贴1000-3120元，符合条件一次性到账！",
-            "fact_used": "廣東啟動「AI訓練師」培訓計劃，月薪可達1.8W+，補貼1000-3120元，符合條件一次性到账。",
-            "item_date": "2026-12-20",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSlgwWHB4T2lDdnpra282a19HY1hWamRxdDNZNTFwbkw5a2tMNHR0WHNuNGxfek52X3gtUmR4X2JIaFVfTW1IMnZnYzVnUzZLTEdDdUl1aWRFanladU9uNTNUQjFHS2Mwdm9yalZlRXd5cGZsOG41WjYzX0dkZTJyMWNNbFVkLWNxaGRsOA?oc=5"
-          },
-          {
-            "l1": "work_sme",
-            "l2": "tech_background",
-            "ref": "232",
-            "title": "未來5年恐有1.28億個工作不見了！WEF最新就業報告：哪些職業更搶手？哪些連轉職都難？ - 數位時代",
-            "region": "tw",
-            "source": "數位時代",
-            "item_id": "21099",
-            "summary": "未來5年恐有1.28億個工作不見了！WEF最新就業報告：哪些職業更搶手？哪些連轉職都難？",
-            "fact_used": "未來5年恐有1.28億個工作不見了！WEF最新就業報告：哪些職業更搶手？哪些連轉職都難？",
-            "item_date": "2026-12-15",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2NtVXZhemNsQXY4bWtvWVdPQnNmREdNaXhiOEdGdGt3ekdNUUJ0c2VUbE5CcUxGczBpQmRkelVMNi1kbVVMNUdpcHNHYUROMWVvNTJmTjI4T2dYazhHZWwzV0VyM29UZE9nN25Td04xTkprcXRWV3NkNy0wRjAxaU1uaERaYW45YmFnVk9n?oc=5"
-          },
-          {
-            "l1": "work_sme",
-            "l2": "general",
-            "ref": "860",
-            "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters",
-            "region": "global",
-            "source": "Reuters",
-            "item_id": "24250",
-            "summary": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
-            "fact_used": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
-            "item_date": "2026-12-19",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5"
-          }
-        ],
-        "audiences": [
-          "僱員及求職者",
-          "企業培訓主管",
-          "學生及家長"
-        ],
-        "difference": "香港以政府及企業合作的免費技能提升計劃，協助現職僱員轉型；中國把 AI 素養及 AI 訓練師等技能連接到產業和地方就業；台灣更着重職業被取代、科系選擇及跨領域韌性；全球則已出現年輕人職位受壓及企業因自動化裁員的明顯訊號。",
-        "audience_focus": "人才政策與就業衝擊呈現不同路徑：香港偏再培訓，中國偏產業技能，台灣及全球更強調替代風險",
-        "hongkong_reader_meaning": "香港讀者應把再培訓視為持續職涯配置，而不是一次性課程；選課時要以實際工作流程及可展示成果為準。"
-      },
-      {
-        "l1": "real_use",
-        "topic": "AI 落地場景",
-        "evidence": [
-          {
-            "l1": "real_use",
-            "l2": "broad_context",
-            "ref": "220",
-            "title": "大批市民坐高鐵赴內地度假 有訪港旅客AI編行程體驗香港聖誕 - 香港電台新聞網",
-            "region": "hongkong",
-            "source": "香港電台新聞網",
-            "item_id": "26499",
-            "summary": "大批市民坐高鐵赴內地度假 有訪港旅客AI編行程體驗香港聖誕",
-            "fact_used": "大批市民坐高鐵赴內地度假 有訪港旅客AI編行程體驗香港聖誕",
-            "item_date": "2026-12-24",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QSjlmZUZoemQzQlM0el9XeDJycGR5VlFwSG9oRTV5TVotTFpfSmo1OWx1VFktcGhpSUJoYWM5OFplcHdCd2htb1dsWTl0LVNDRnM1NG1kQkpEaUlIdkpPemZHaHdrMFRUQWFHeEhscw?oc=5"
-          },
-          {
-            "l1": "real_use",
-            "l2": "superapp",
-            "ref": "631",
-            "title": "AI重做同城组局履约，拼搭宇宙启动天使轮融资-36氪 - www.36kr.com",
-            "region": "china",
-            "source": "www.36kr.com",
-            "item_id": "23332",
-            "summary": "AI重做同城组局履约，拼搭宇宙启动天使轮融资-36氪",
-            "fact_used": "AI重做同城组局履约，拼搭宇宙启动天使轮融资",
-            "item_date": "2026-12-17",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOVWgwUTR0ZWRBWE5RanFyRG51U0xpYU9xRy1POGVibGtZczU5NGxRNEVac3pzMzRGVWJHVG1QTmh2eWdadTlEb05RaEhJR2Nk?oc=5"
-          },
-          {
-            "l1": "real_use",
-            "l2": "general",
-            "ref": "423",
-            "title": "採16張B300 GPU打造二號雲，臺北榮總要以雙雲架構分工AI研發與臨床應用",
-            "region": "tw",
-            "source": "未知",
-            "item_id": "22648",
-            "summary": "3年前，臺北榮總以32張Nvidia A100 GPU打造自家超級電腦「北榮一號雲」，隨著院內AI研發及臨床應用需求增加，算力已趨近飽和。臺北榮總今（12月17日）正式啟用採16張Nvidia B300 GPU打造的「北榮二號雲」，不只擴充地端AI算力，更重新分配兩朵雲的任務，由一號雲支援日常臨床AI應用，二號雲專責大型AI模型訓練，兩朵雲共用4.2 PB的儲存池。",
-            "fact_used": "臺北榮總今（12月17日）正式啟用採16張Nvidia B300 GPU打造的「北榮二號雲」，不只擴充",
-            "item_date": "2026-12-17",
-            "raw_found": true,
-            "source_url": "https://www.ithome.com.tw/news/181456"
-          },
-          {
-            "l1": "real_use",
-            "l2": "price_free",
-            "ref": "122",
-            "title": "OpenAI Brings Dots AI Agents to $20 ChatGPT Plus Tier - Dosya Haber",
-            "region": "global",
-            "source": "Dosya Haber",
-            "item_id": "17681",
-            "summary": "OpenAI Brings Dots AI Agents to $20 ChatGPT Plus Tier",
-            "fact_used": "OpenAI Brings Dots AI Agents to $20 ChatGPT Plus Tier",
-            "item_date": "2026-12-02",
-            "raw_found": true,
-            "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1NhQksxcmxHZmhVM0JBNnVld0hTUzBBQWRVcElXcmlKN0ZXWmFWREV3NzhGdzRpb0Y2MC1tcC1YMFRKUWt4eERYVlh0bGN1dllWWmJSSWRHdEJQWWx1eTVSNndnTGJnc0dYVHBLVGJOcExvWmNqbjc4enRGbHVpa3FpWGJvN21xNXk1WjVuUlExTEQwOTVnZEl5MA?oc=5"
-          }
-        ],
-        "audiences": [
-          "企業創新負責人",
-          "開發者",
-          "服務業決策者"
-        ],
-        "difference": "香港較多訊號集中於跨境旅遊、金融交易、企業辦公及個人代理，重點是直連能力、私隱及合規；中國較多由本地開源框架、垂直融資及低成本代理推動；台灣在醫療算力、開源供應鏈安全及企業自動化出現較具體的專業場景；全球則由雲端平台、代理訂閱及軟件整合推動企業規模化。",
-        "audience_focus": "AI 實際應用的成熟度不同：香港偏跨境服務，中國偏產業及開源，台灣偏專業場景，全球偏平台化整合",
-        "hongkong_reader_meaning": "香港企業選擇 AI 場景時，應優先處理可量度、低風險及有清晰數據邊界的流程，再逐步擴展至跨系統代理。"
+        "difference": "香港案例突出個人 AI 代理的權限、位置及訊息洩露，重點是用戶手動收緊權限；中國較多以本地化運行時及離線代理回應企業數據隔離需求；台灣以地端設備及雙雲架構平衡資料安全、研發及臨床效能；全球雲端供應商則以本地部署的企業基礎設施，將數據駐留和模型能力整合為商業方案。",
+        "audience_focus": "企業數據私隱與部署架構",
+        "hongkong_reader_meaning": "香港企業應按數據敏感程度選擇架構，而不是把本地部署視為唯一答案；涉及個人資料、客戶紀錄或核心商業資料時，必須同步檢查權限、駐留地、供應商合約及人工審計。"
       }
     ]
   }
