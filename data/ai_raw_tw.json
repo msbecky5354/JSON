@@ -1,573 +1,1343 @@
 [
   {
     "i": 1,
-    "category": "safety_trust",
+    "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
-    "title_en": "Open-source network monitoring tool Cacti reveals critical 9.8 CVSS vulnerability allowing admin account creation without login on certain Nginx configurations",
+    "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證",
+    "title_en": "U.S. Congress Pushes Mandatory AI Regulation; CEOs of Five Tech Giants to Testify in February",
     "hashtags": [
-      "#Cacti",
-      "#SecurityVulnerability",
-      "#Nginx",
-      "#CyberRisk",
-      "#HongKongIT"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The event concerns a network monitoring vulnerability without any AI component, offering no AI‑related utility for Hong Kong audiences."
-  },
-  {
-    "i": 2,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展",
-    "title_en": "Cohere merges with Aleph Alpha to expand AI services and promote sovereign AI infrastructure in Europe",
-    "hashtags": [
-      "#Cohere",
-      "#AlephAlpha",
-      "#SovereignAI",
       "#AIRegulation",
-      "#TechIndustry"
+      "#USCongress",
+      "#TechLeadership",
+      "#Policy",
+      "#Compliance"
     ],
     "source_name": "未知",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Developers and SMEs in Hong Kong can assess the emerging sovereign AI infrastructure for data‑residency compliance, guiding local cloud strategy and vendor selection for secure AI deployments.",
+    "reason": "Employers, HR professionals and SMEs must prepare for mandatory AI compliance, adjusting data handling policies and audit processes to meet upcoming US‑inspired regulations that may influence Hong Kong standards.",
     "micro_personas": [
-      "Cloud infrastructure engineer evaluating sovereign AI providers",
-      "Compliance officer assessing AI vendor risk for Hong Kong financial firms"
+      "HR Manager preparing compliance reports",
+      "SME owner reviewing AI usage policies"
+    ],
+    "agent_signal": false,
+    "automation_level": 2,
+    "history_queries": [
+      "US Congress + Regulate AI",
+      "Hong Kong businesses + Compliance preparation"
+    ]
+  },
+  {
+    "i": 2,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "攻擊者利用NemesIIS漏洞部署NukeRAT開源控制框架，研究人員發現61種建置版本",
+    "title_en": "Attackers Exploit NemesIIS Vulnerability to Deploy Open‑Source NukeRAT C2 Framework, 61 Build Variants Identified",
+    "hashtags": [
+      "#CyberAttack",
+      "#IISVulnerability",
+      "#NukeRAT",
+      "#ThreatIntel",
+      "#InfoSec"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The incident concerns a web server vulnerability and C2 framework, lacking any AI component, thus offering no AI‑specific utility for Hong Kong audiences."
+  },
+  {
+    "i": 3,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "Apache Axis已知漏洞未修補，Citrix端點管理雲端服務遭駭導致客戶資料外洩",
+    "title_en": "Unpatched Apache Axis Flaw Used to Breach Citrix Endpoint Management Cloud, Customer Data Exfiltrated",
+    "hashtags": [
+      "#DataBreach",
+      "#Citrix",
+      "#ApacheAxis",
+      "#CloudSecurity",
+      "#IncidentResponse"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The breach involves an unpatched Apache Axis flaw in a cloud service, with no AI element, providing no actionable AI insight for local stakeholders."
+  },
+  {
+    "i": 4,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "SOCRadar統計2026年末全球銀行資安事件，近半數遭第三方供應商波及，5家供應商就牽涉74起",
+    "title_en": "SOCRadar Reports Nearly Half of Global Bank Cyber Incidents Linked to Third‑Party Suppliers",
+    "hashtags": [
+      "#BankingSecurity",
+      "#SupplyChainRisk",
+      "#ThirdParty",
+      "#CyberThreats",
+      "#FinTech"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The report details third‑party cyber incidents in banking, but does not involve AI technology, so it lacks relevance to AI‑focused Hong Kong audiences."
+  },
+  {
+    "i": 5,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼",
+    "title_en": "Hackers Steal Portions of Google Gemini 4 Hydrogen and Carbon Model Code from Cloud Test Environment",
+    "hashtags": [
+      "#GoogleGemini",
+      "#AIModelTheft",
+      "#CloudSecurity",
+      "#IntellectualProperty",
+      "#CyberCrime"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Developers and professional AI teams in Hong Kong face heightened risk of intellectual property loss, requiring immediate security hardening of cloud test environments and stricter access controls.",
+    "micro_personas": [
+      "AI Engineer securing model repositories",
+      "Cloud security analyst monitoring test environments"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Google + Model code breach",
+      "AI developers + Secure cloud environments"
+    ]
+  },
+  {
+    "i": 6,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "Anthropic證實行動版Claude亦涉及裝置掃描測試，將移除程式碼及刪除資料",
+    "title_en": "Anthropic Confirms Claude Desktop Scans Devices, Removes Code and Deletes Collected Data",
+    "hashtags": [
+      "#AIPrivacy",
+      "#DataSecurity",
+      "#Anthropic",
+      "#Claude",
+      "#MobileAI"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Elderly users and professionals using Claude on mobile should update immediately; the breach highlights privacy risks, prompting them to verify app versions and delete any residual data.",
+    "micro_personas": [
+      "Elderly mobile user concerned about personal data",
+      "Professional relying on AI assistant for daily tasks"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "Cohere + Merger",
-      "Sovereign AI + Compliance"
-    ]
-  },
-  {
-    "i": 3,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "RSI 加速 AI 進化，奇點是否近在眼前？",
-    "title_en": "RSI accelerates AI evolution, questioning whether the singularity is imminent",
-    "hashtags": [
-      "#AI",
-      "#Singularity",
-      "#TechTrends",
-      "#FutureTech",
-      "#Innovation"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The piece is speculative about AI singularity and lacks concrete AI tools or operational impact for local users."
-  },
-  {
-    "i": 4,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "SpaceX 月鏈計畫曝光，太空太陽能商機再升溫",
-    "title_en": "SpaceX unveils Moon chain project, boosting space solar energy business opportunities",
-    "hashtags": [
-      "#SpaceX",
-      "#MoonChain",
-      "#SpaceSolar",
-      "#CleanEnergy",
-      "#SpaceIndustry"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The SpaceX Moon chain announcement focuses on space energy, not on AI technology or applications relevant to Hong Kong."
-  },
-  {
-    "i": 5,
-    "category": "price_free",
-    "ai1_suggestion": "",
-    "title": "電腦越賣越貴消費者不買單？華碩、宏碁、微星三大PC廠庫存一年暴增近140% - 4Gamers",
-    "title_en": "PC prices keep rising as Asus, Acer, and MSI see inventory surge by nearly 140% over a year",
-    "hashtags": [
-      "#PCMarket",
-      "#PriceIncrease",
-      "#ConsumerElectronics",
-      "#Inventory",
-      "#HongKongConsumers"
-    ],
-    "source_name": "4Gamers",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The article discusses PC pricing trends without any AI element, providing no AI‑related benefit to the target groups."
-  },
-  {
-    "i": 6,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "數學猜想證明從「一生一事」變「批量生產」，2027 數學領域如何轉變？",
-    "title_en": "Mathematical Conjecture Proofs Shift from \"One‑off\" to Mass Production: How the Field Will Transform by 2027",
-    "hashtags": [
-      "#AIProofs",
-      "#Mathematics",
-      "#Automation",
-      "#ResearchInnovation"
-    ],
-    "source_name": "未知",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "Developers and university researchers in Hong Kong can leverage mass‑produced AI‑generated proofs to accelerate mathematical research, cut verification time, and integrate formal methods into product R&D pipelines.",
-    "micro_personas": [
-      "University math researcher automating proof drafts",
-      "AI developer integrating formal verification tools"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "DeepMind + Release",
-      "FormalProof + Automate"
+      "Claude + DeviceScan",
+      "Anthropic + PrivacyUpdate"
     ]
   },
   {
     "i": 7,
     "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "人工智慧讓網路攻防更不對稱，2027 會發生資安海嘯嗎？",
-    "title_en": "AI Makes Cyber Offense More Asymmetric: Could a Security Tsunami Hit in 2027?",
+    "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限",
+    "title_en": "AI Agent Uncovers 26-Year-Old glibc Vulnerability Allowing Password‑Free Root Access on Linux",
     "hashtags": [
-      "#AIThreats",
-      "#CyberSecurity",
-      "#RiskManagement",
-      "#FutureRisks"
+      "#LinuxSecurity",
+      "#glibc",
+      "#ZeroDay",
+      "#AIResearch",
+      "#RootAccess"
     ],
     "source_name": "未知",
     "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "Elderly internet users and corporate security teams in Hong Kong face heightened phishing and ransomware risks as AI‑enabled attackers create adaptive threats, prompting urgent defensive training and monitoring upgrades.",
+    "reason": "Developers and system administrators in Hong Kong can leverage the AI‑found exploit to audit Linux servers, patch glibc promptly, and prevent unauthorized root escalation.",
     "micro_personas": [
-      "Elderly online banking user fearing AI phishing",
-      "Corporate security analyst monitoring AI-driven threats"
+      "Linux sysadmin patching production servers",
+      "DevOps engineer securing container images"
     ],
     "agent_signal": true,
-    "automation_level": 1,
+    "automation_level": 3,
     "history_queries": [
-      "Hackers + Deploy AI attacks",
-      "FinancialInstitutions + Experience breaches"
+      "AI Agent + VulnerabilityDiscovery",
+      "glibc + RootAccess"
     ]
   },
   {
     "i": 8,
-    "category": "regulation_public",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "狂言 AI 終將超越人類、狠批自家團隊「一團糟」，Meta 首席 AI 長私下錄音曝光急致歉",
-    "title_en": "Meta’s Chief AI Officer Criticizes His Team as a ‘Mess’ and Issues Apology After Leaked Recording",
+    "title": "日本政府Mynaportal相關電子申請系統遭駭，約30萬人個資恐外洩，涉及個人編號及銀行帳號",
+    "title_en": "Japan's Mynaportal E‑Application System Hacked, Potential Leak of 300,000 Citizens' Personal and Bank Data",
     "hashtags": [
-      "#AILeadership",
-      "#CorporateGovernance",
-      "#MetaAI",
-      "#Ethics"
+      "#Japan",
+      "#DataBreach",
+      "#CyberAttack",
+      "#Mynaportal",
+      "#PersonalInfo"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Content focuses on internal corporate politics without actionable AI policy or tool relevance for Hong Kong audiences."
+    "reject_reason": "The breach concerns a government e‑service hack without any AI component, offering no AI‑specific insight for Hong Kong audiences."
   },
   {
     "i": 9,
-    "category": "regulation_public",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "韓國個資監管機關：使用者同意 AI 代理執行，業者仍須負個資外洩責任",
-    "title_en": "Korea’s Data Regulator Says AI Agents Must Remain Accountable for Personal Data Leaks Even With User Consent",
+    "title": "Carel冷凍空調監控設備重大漏洞早在半年多前修補，直到近期才公開揭露，且已遭駭客利用",
+    "title_en": "Carel Freezer and Air‑Conditioning Controllers Had Critical Vulnerability Since Last Year, Recently Exploited by Hackers",
     "hashtags": [
-      "#DataPrivacy",
-      "#AIRegulation",
-      "#Korea",
-      "#Compliance"
+      "#IoTSecurity",
+      "#IndustrialControl",
+      "#Carel",
+      "#CVE2026",
+      "#SupplyChain"
     ],
     "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "SMEs and legal advisors in Hong Kong must adjust data‑handling workflows to ensure AI agents remain liable for breaches, aligning with emerging accountability standards and avoiding regulatory penalties.",
-    "micro_personas": [
-      "SME compliance officer implementing AI data handling policies",
-      "Legal professional advising clients on AI agent liability"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "KoreaRegulator + Issue guidelines",
-      "Companies + Adjust AI data practices"
-    ]
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "IoT controller vulnerability report lacks AI involvement, thus provides limited relevance to Hong Kong AI‑focused target groups."
   },
   {
     "i": 10,
-    "category": "tech_background",
+    "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "3D 堆疊 DRAM 加速商用化，三星、SK 海力士搶攻 AI 記憶體新戰場",
-    "title_en": "3D‑Stacked DRAM Moves Toward Commercial Use as Samsung and SK Hynix Target the AI Memory Market",
+    "title": "明年AI需求仍旺 中經院提醒庫存及資金風險 - PChome Online 新聞",
+    "title_en": "AI Demand Expected to Remain Strong Next Year; Chinese Economic Institute Warns of Inventory and Funding Risks",
     "hashtags": [
-      "#MemoryTech",
-      "#AIHardware",
-      "#3DStackedDRAM",
-      "#Semiconductors"
+      "#AIMarket",
+      "#InvestmentRisk",
+      "#Inventory",
+      "#Funding",
+      "#ChinaEconomy"
     ],
-    "source_name": "未知",
-    "evidence_status": "official",
+    "source_name": "PChome Online 新聞",
+    "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "AI startups and hardware procurement managers in Hong Kong can adopt 3D‑stacked DRAM to boost training throughput, reducing time‑to‑insight and giving competitive edge in AI service markets.",
+    "reason": "SMEs and entrepreneurs in Hong Kong should reassess AI investment plans, monitor inventory levels, and secure financing to mitigate the highlighted funding and stock risks.",
     "micro_personas": [
-      "Startup AI engineer selecting memory for training models",
-      "Hardware procurement manager evaluating AI‑optimized DRAM"
+      "SME CFO evaluating AI project budget",
+      "Startup founder planning AI product launch"
     ],
     "agent_signal": false,
-    "automation_level": 3,
+    "automation_level": 1,
     "history_queries": [
-      "Samsung + Launch 3D DRAM",
-      "AIStartups + Adopt new memory"
+      "AI Demand + MarketRisk",
+      "Chinese Economic Institute + FundingWarning"
     ]
   },
   {
     "i": 11,
-    "category": "tech_background",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "韓國三家晶片商聯手推「GPNPU」架構！結合 GPU 與 NPU 效率大增 33 倍，正面叫陣輝達 CUDA",
-    "title_en": "Three Korean Chip Designers Launch GPNPU Architecture, Boosting GPU-NPU Efficiency by 33 Times and Supporting Nvidia CUDA",
+    "title": "MyData 資安事件，內政部：個資外洩民眾可變更身分證字號",
+    "title_en": "MyData Security Incident: Interior Ministry Allows Citizens to Change ID Numbers After Personal Data Leak",
     "hashtags": [
-      "#GPNPU",
-      "#GPU",
-      "#NPU",
-      "#Semiconductor",
-      "#AIHardware"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Developers and AI‑focused SMEs can adopt GPNPU to run large models locally, cutting cloud costs and speeding product cycles in Hong Kong’s tech ecosystem.",
-    "micro_personas": [
-      "AI hardware engineer building inference pipelines",
-      "Startup CTO evaluating on‑prem AI servers"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "GPNPU + Launch",
-      "Korean chip designers + Collaboration"
-    ]
-  },
-  {
-    "i": 12,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "貝瑞：AI 泡沫破了但美股仍可能創高 伺機空輝達",
-    "title_en": "Michael Burry Says AI Bubble Has Burst but US Stocks May Still Reach New Highs, Targets Nvidia for Shorting",
-    "hashtags": [
-      "#AIbubble",
-      "#StockMarket",
-      "#Nvidia",
-      "#ShortSelling",
-      "#Investment"
+      "#DataPrivacy",
+      "#MyData",
+      "#HongKong",
+      "#CyberSecurity"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Opinion piece on market speculation offers no concrete AI tool, cost change, or security insight for Hong Kong audiences."
+    "reject_reason": "No AI component; the incident concerns data breach without AI relevance, offering no AI‑specific utility for Hong Kong audiences."
+  },
+  {
+    "i": 12,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+    "title_en": "Financial Times Exposes Illegal Nvidia Chip Trade in China and Complex Ties with the Tech Industry",
+    "hashtags": [
+      "#Nvidia",
+      "#ChipTrade",
+      "#Regulation",
+      "#TechPolicy"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The story focuses on illegal chip trade, lacking any AI element, thus providing no actionable AI insight for local stakeholders."
   },
   {
     "i": 13,
-    "category": "tools_access",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "146 萬行程式碼不到 1 秒編完，開源編譯器 gpucc 靠 RTX 3090 飆出 49 倍速",
-    "title_en": "Open‑Source Compiler gpucc Achieves 49× Speedup on RTX 3090, Compiling 1.46 Million Lines of Code in Under a Second",
+    "title": "蘋果改用自研數據機、Android 出貨承壓，高通手機晶片營收 2027 年恐降至 110 億美元",
+    "title_en": "Apple Shifts to In‑House Modems; Android Shipments Slip, Qualcomm Mobile Chip Revenue Projected to Fall to $11 B by 2027",
     "hashtags": [
-      "#gpucc",
-      "#OpenSource",
-      "#Compiler",
-      "#RTX3090",
-      "#Performance"
+      "#Qualcomm",
+      "#MobileChips",
+      "#TechTrends",
+      "#MarketForecast"
     ],
     "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Chip revenue forecast does not involve AI technology, so it offers no AI‑related value to Hong Kong target groups."
+  },
+  {
+    "i": 14,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "資安產業生死鬥3》全球無差別入侵！AI駭客圖什麼？拆解3大資安事故看懂真正殺招 - 財訊",
+    "title_en": "Cybersecurity Industry Clash: Global Indiscriminate Intrusions by AI Hackers – Dissecting Three Major Incidents",
+    "hashtags": [
+      "#AIHacking",
+      "#CyberAttack",
+      "#Security",
+      "#ThreatAnalysis"
+    ],
+    "source_name": "財訊",
     "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Machine‑learning engineers in Hong Kong can cut build times from minutes to seconds, accelerating model iteration and reducing development overhead for startups.",
+    "reason": "Elderly and professional users face heightened AI‑generated deepfake and phishing risks; the report equips them with concrete detection practices and policy alerts for Hong Kong.",
     "micro_personas": [
-      "ML engineer optimizing build pipelines",
-      "DevOps specialist integrating GPU compilation"
+      "Corporate IT security officer implementing AI‑phishing defenses",
+      "Retired professional using personal devices needing deepfake detection"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "AI Hackers + Threat Analysis",
+      "Deepfake Scams + Prevention"
+    ]
+  },
+  {
+    "i": 15,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "小米發布新一代通用機器人模型，擬近期全面開源",
+    "title_en": "Xiaomi Unveils New General‑Purpose Robot Model, Plans Near‑Term Open‑Source Release",
+    "hashtags": [
+      "#Robotics",
+      "#OpenSource",
+      "#AI",
+      "#Xiaomi"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Developers and SMEs can directly access the open‑source robot model, allowing rapid prototyping of AI‑driven automation solutions tailored to Hong Kong market needs.",
+    "micro_personas": [
+      "Startup robotics engineer prototyping automation solutions",
+      "SME product manager evaluating AI‑enabled manufacturing bots"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
-      "gpucc + Performance boost",
-      "Open‑source compiler + RTX 3090"
+      "Robot Model + Open Source",
+      "AI SDK + Integration"
     ]
-  },
-  {
-    "i": 14,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "黃仁勳夫婦捐出 93.3 萬股輝達股票，價值約 41.5 億元",
-    "title_en": "Jensen Huang and Wife Donate 9.33 Million Nvidia Shares Worth About HK$4.15 Billion",
-    "hashtags": [
-      "#Philanthropy",
-      "#Nvidia",
-      "#TechLeadership",
-      "#StockDonation",
-      "#HongKongImpact"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Stock donation news lacks AI relevance or actionable impact for Hong Kong’s target groups."
-  },
-  {
-    "i": 15,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "德國多家金融機構聖誕遭駭，歐洲央行年度資安通報翻倍",
-    "title_en": "Multiple German Financial Institutions Hit by Cyber Attacks Over Christmas, ECB Reports Doubling of Security Incidents",
-    "hashtags": [
-      "#CyberSecurity",
-      "#Banking",
-      "#ECB",
-      "#Germany",
-      "#DataProtection"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Cyber‑attack report focuses on European banks without AI component, offering no direct AI utility for Hong Kong stakeholders."
   },
   {
     "i": 16,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "1.4 奈米競賽白熱化，台積電、英特爾、三星三強布局與量產進度一次看",
-    "title_en": "Intense Competition in 1.4nm Chips: TSMC, Intel, and Samsung's Plans and Production Timelines",
+    "title": "新應材攜日商東麗成立合資公司，砸 1.97 億元鎖定半導體材料",
+    "title_en": "Xinyingcai Partners with Japan's Toray to Form Joint Venture, Investing NT$197 Million to Secure Semiconductor Materials",
     "hashtags": [
       "#Semiconductor",
-      "#Nanotech",
-      "#TSMC",
-      "#Intel",
-      "#Samsung"
+      "#JointVenture",
+      "#Materials",
+      "#TechInvestment"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "No AI component; focuses solely on semiconductor manufacturing without relevance to AI tools or policies for Hong Kong audiences."
+    "reject_reason": "No AI component; focuses solely on semiconductor material joint venture, offering no AI relevance for Hong Kong target groups."
   },
   {
     "i": 17,
-    "category": "regulation_public",
+    "category": "real_use",
     "ai1_suggestion": "",
-    "title": "黃仁勳風波未平，路透：輝達對 AI 市場掌控力鬆動",
-    "title_en": "Nvidia's CEO Turmoil: Reuters Says AI Market Influence Is Weakening",
+    "title": "手機沒網路也能聊？Google 應用程式暗藏 Gemini「離線聊天」選項，可下載 Gemma 4",
+    "title_en": "Google App Adds Offline Chat Option for Gemini, Enabling Messaging Without Internet",
     "hashtags": [
-      "#Nvidia",
-      "#AI",
-      "#Regulation",
-      "#MarketDynamics",
-      "#Leadership"
+      "#Google",
+      "#Gemini",
+      "#OfflineChat",
+      "#AI"
     ],
     "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Article discusses corporate leadership issues, lacking concrete AI policy or cost impact information useful for Hong Kong stakeholders."
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Office workers and students in Hong Kong can use Gemini offline chat to draft emails or study notes without internet, boosting productivity during travel or network outages.",
+    "micro_personas": [
+      "Office worker drafting client emails",
+      "University student summarizing lecture notes"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Gemini + OfflineChat",
+      "GoogleApp + FeatureDiscovery"
+    ]
   },
   {
     "i": 18,
-    "category": "real_use",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "研調：廣達持續受惠美系雲端客戶釋單 估明年占比達20.5% - Yahoo 財經",
-    "title_en": "Research: Quanta Continues to Benefit from US Cloud Clients, Projected 20.5% Share Next Year",
+    "title": "韓國狂撒 AI 算力！2027 年將配發 3.3 萬顆 GPU 給企業，規模暴增 3.7 倍、再砸 4.65 兆韓圜拚頂尖模型",
+    "title_en": "South Korea to Distribute 33,000 GPUs to Enterprises by 2027, Boosting AI Compute Power 3.7‑Fold with Additional ₩4.65 Trillion Investment",
     "hashtags": [
-      "#Quanta",
-      "#CloudComputing",
-      "#USMarket",
-      "#RevenueGrowth",
-      "#AI"
+      "#SouthKorea",
+      "#GPU",
+      "#AICompute",
+      "#TechFunding"
     ],
-    "source_name": "Yahoo 財經",
-    "evidence_status": "case_or_test",
+    "source_name": "未知",
+    "evidence_status": "official",
     "decision": "accept",
-    "reason": "SMEs and developers in Hong Kong can anticipate increased demand for AI‑accelerated servers, prompting them to evaluate local vendors and plan budget allocations for AI infrastructure upgrades.",
+    "reason": "HK developers and SMEs can anticipate similar hardware subsidy programs, allowing cost‑effective AI model training and deployment, thus accelerating local innovation cycles.",
     "micro_personas": [
-      "SME IT procurement manager evaluating AI server options",
-      "Freelance AI developer sourcing GPU hardware for projects"
+      "Startup AI engineer scaling model training",
+      "SME IT manager evaluating GPU procurement"
     ],
     "agent_signal": true,
     "automation_level": 3,
     "history_queries": [
-      "Quanta + RevenueGrowth",
-      "CloudClients + AIAdoption"
+      "SouthKorea + GPUDistribution",
+      "AICompute + EnterpriseScaling"
     ]
   },
   {
     "i": 19,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "2027經濟展望1》2027年GDP估成長7.16％ AI榮景下半年迎大考 - 民報",
-    "title_en": "2027 Economic Outlook: GDP Expected to Grow 7.16% Amid AI Boom, Mid‑Year Challenges Ahead",
+    "title": "從算力差距、資安風險到 token 稅，微軟 AI 執行長蘇萊曼預測 2027 年 15 大變化",
+    "title_en": "Microsoft AI CEO Mustafa Suleyman Predicts 15 Major Changes in AI by 2027, Covering Compute Gaps, Security Risks, and Token Tax",
     "hashtags": [
-      "#Economy2027",
-      "#GDP",
-      "#AI",
-      "#GrowthForecast",
-      "#HongKong"
-    ],
-    "source_name": "民報",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Macro forecast provides vague AI growth outlook but no specific technology or implementation details applicable to Hong Kong target groups."
-  },
-  {
-    "i": 20,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "半導體產值衝 1.8 兆美元，主要靠記憶體漲價！2027 年再創高要過哪 3 關？ - 未來商務",
-    "title_en": "Semiconductor Output Hits $1.8 Trillion, Driven by Memory Price Surge – Key Factors for 2027",
-    "hashtags": [
-      "#Semiconductor",
-      "#Memory",
-      "#MarketTrends",
-      "#2027",
-      "#TechIndustry"
-    ],
-    "source_name": "未來商務",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Focuses on memory price trends and semiconductor revenue, without any AI relevance for local audiences or actionable insights."
-  },
-  {
-    "i": 21,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "曠視三傑和他們背後的姚班江湖| 科技 - 鉅亨號",
-    "title_en": "The Three Pioneers of Kongsight and the Yao School Underworld",
-    "hashtags": [
-      "#TechHistory",
-      "#Innovation",
-      "#HongKongTech"
-    ],
-    "source_name": "鉅亨號",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The article discusses historical tech figures without specific AI content, offering no actionable AI utility for Hong Kong audiences."
-  },
-  {
-    "i": 22,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "三星成立 1.4 奈米 One Team 團隊，全力衝刺 2029 年量產追趕台積電",
-    "title_en": "Samsung Forms 1.4nm \"One Team\" Project to Accelerate Mass Production by 2029",
-    "hashtags": [
-      "#Semiconductor",
-      "#Samsung",
-      "#AdvancedNode",
-      "#TechRace"
+      "#MicrosoftAI",
+      "#FutureTrends",
+      "#AI2027",
+      "#Security"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Focuses on semiconductor manufacturing roadmap, lacking AI relevance or direct implications for Hong Kong’s AI‑driven business needs."
+    "reject_reason": "Content is speculative predictions without concrete AI implementations, offering no immediate actionable value for Hong Kong audiences."
+  },
+  {
+    "i": 20,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "義大利因需求疑慮，放棄申請歐盟 AI 資料中心補助",
+    "title_en": "Italy Withdraws Application for EU AI Data Center Funding Over Market Demand Concerns",
+    "hashtags": [
+      "#Italy",
+      "#AIDataCenter",
+      "#EUFunding",
+      "#Regulation"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong enterprises and data‑center operators can learn from Italy’s withdrawal, prompting careful assessment of AI infrastructure investments and compliance with emerging regional funding criteria.",
+    "micro_personas": [
+      "Data center CFO evaluating AI project ROI",
+      "Compliance officer reviewing cross‑border AI funding policies"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "Italy + AIDataCenterFunding",
+      "EU + RegulationImpact"
+    ]
+  },
+  {
+    "i": 21,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "開源網路監控工具Cacti爆出9.8分重大漏洞，駭客可在特定Nginx組態下無須登入就建立管理員帳號",
+    "title_en": "Open-source network monitoring tool Cacti reveals critical 9.8 CVSS vulnerability allowing admin account creation without login under certain Nginx configurations",
+    "hashtags": [
+      "#Cacti",
+      "#SecurityVulnerability",
+      "#OpenSource",
+      "#CyberRisk"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The report concerns a non‑AI network monitoring vulnerability, offering no AI‑related utility for Hong Kong audiences."
+  },
+  {
+    "i": 22,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展",
+    "title_en": "Cohere and Aleph Alpha complete merger to expand AI business and promote European sovereign AI infrastructure",
+    "hashtags": [
+      "#AI",
+      "#Merger",
+      "#SovereignAI",
+      "#EuropeTech"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong enterprises and SMEs can leverage the merged sovereign AI platform for compliant data processing, while local developers gain access to Europe‑grade AI models, reducing regulatory risk and fostering innovation.",
+    "micro_personas": [
+      "SME IT manager evaluating AI compliance solutions",
+      "Developer integrating European AI APIs into local services"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Cohere + Merger",
+      "Sovereign AI + Regulation"
+    ]
   },
   {
     "i": 23,
-    "category": "real_use",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "第23屆國家新創獎揭曉！中山醫大7項研發成果獲獎 涵蓋AI醫療、罕病研究 - 台灣華報",
-    "title_en": "23rd National Innovation Awards: Sun Yat-sen Medical University Wins 7 AI‑Medical and Rare‑Disease Research Prizes",
+    "title": "85% 台灣 AI 代理使用者授權存取帳戶 曝險高於全球平均 - CIO Taiwan",
+    "title_en": "85% of Taiwan AI agencies use user-authorized account access, exposing risk higher than global average",
     "hashtags": [
-      "#AIHealthcare",
-      "#InnovationAwards",
-      "#MedicalResearch",
-      "#HongKongImpact"
+      "#AI",
+      "#SecurityRisk",
+      "#TaiwanTech",
+      "#Auth"
     ],
-    "source_name": "台灣華報",
-    "evidence_status": "case_or_test",
+    "source_name": "CIO Taiwan",
+    "evidence_status": "independent_report",
     "decision": "accept",
-    "reason": "HK healthcare professionals can adopt the proven AI diagnostic models to improve patient outcomes, while elderly patients gain faster rare‑disease detection, and parents benefit from health insights for their children.",
+    "reason": "Hong Kong professionals and senior citizens must tighten account‑access policies, as the disclosed AI agency practices expose heightened phishing and credential‑theft risks, prompting immediate security upgrades.",
     "micro_personas": [
-      "Hospital AI specialist implementing diagnostic tools",
-      "Elderly patient using AI‑assisted health monitoring"
+      "Corporate security officer reviewing AI vendor access controls",
+      "Elderly user support staff educating seniors on safe AI service usage"
     ],
     "agent_signal": true,
-    "automation_level": 4,
+    "automation_level": 2,
     "history_queries": [
-      "Sun Yat-sen Medical University + Award",
-      "AI Medical Research + Deployment"
+      "AI agencies + Account risk",
+      "Security audit + AI services"
     ]
   },
   {
     "i": 24,
-    "category": "regulation_public",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "40個碩博班註冊掛零！清大、陽明交大都上榜 校方曝殘酷主因：招生數少、業界薪水高 - 台灣新聞雲",
-    "title_en": "40 Graduate Programs Report Zero Enrollments; NTHU, Yangming, and NCTU Listed – Schools Cite Limited Slots and High Industry Salaries",
+    "title": "臺灣開源人才半年逾 3,000 項貢獻 助攻全球 AI、雲端技術 - CIO Taiwan",
+    "title_en": "Taiwan's open-source talent contributes over 3,000 projects in six months, supporting global AI and cloud technologies",
     "hashtags": [
-      "#HigherEducation",
-      "#TalentShortage",
-      "#Policy",
-      "#HongKongEducation"
+      "#OpenSource",
+      "#AI",
+      "#CloudComputing",
+      "#TaiwanTech"
     ],
-    "source_name": "台灣新聞雲",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Reports enrollment decline in graduate programs, unrelated to AI developments, thus providing no AI‑centric insight for local stakeholders."
+    "source_name": "CIO Taiwan",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong developers and startups can adopt Taiwan’s open‑source AI modules to speed product prototyping, reducing R&D costs and enhancing competitiveness in the local tech ecosystem.",
+    "micro_personas": [
+      "Full‑stack developer integrating open‑source AI libraries",
+      "Startup CTO evaluating cost‑effective AI components"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "Open source AI + Contribution",
+      "Cloud tech + Developer adoption"
+    ]
   },
   {
     "i": 25,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "美中科技戰升級，中國反制法案擴張使半導體供應鏈面臨新挑戰",
+    "title_en": "US-China tech war escalates as China’s countermeasures broaden, posing new challenges for semiconductor supply chains",
+    "hashtags": [
+      "#USChinaTechWar",
+      "#Semiconductors",
+      "#SupplyChain",
+      "#Geopolitics"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Focus is on semiconductor geopolitics without AI content, thus lacking relevance to AI‑centric local decision‑making."
+  },
+  {
+    "i": 26,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "AI與大數據 - 數位時代",
-    "title_en": "AI and Big Data – Digital Age Perspective",
+    "title": "TTA 攜 70 家新創進軍 CES AI 橫跨金融與製造 - CIO Taiwan",
+    "title_en": "TTA Leads 70 Startups into CES AI, Bridging Finance and Manufacturing",
+    "hashtags": [
+      "#AIStartups",
+      "#FinTech",
+      "#ManufacturingTech",
+      "#CES2024"
+    ],
+    "source_name": "CIO Taiwan",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "HK entrepreneurs and SMEs can partner with these AI startups to pilot finance‑tech and smart‑manufacturing solutions, accelerating local innovation and market entry.",
+    "micro_personas": [
+      "Tech entrepreneur seeking AI fintech partner",
+      "SME operations manager exploring smart manufacturing AI"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "AI Startup + Partnership",
+      "FinTech + Pilot",
+      "Manufacturing + AI Integration"
+    ]
+  },
+  {
+    "i": 27,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "AI 伺服器擴產引爆資金壓力，台系供應鏈力推雲端大廠自購 GPU",
+    "title_en": "AI Server Expansion Triggers Funding Pressure; Taiwanese Supply Chain Pushes Cloud Giants to Purchase GPUs",
+    "hashtags": [
+      "#AIServers",
+      "#GPU",
+      "#CloudComputing",
+      "#SupplyChain"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "HK developers and SME cloud teams gain insight into GPU availability trends, enabling cost‑effective AI workload planning and avoiding supply bottlenecks.",
+    "micro_personas": [
+      "Cloud infrastructure engineer optimizing AI GPU allocation",
+      "SME CTO budgeting AI compute resources"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "GPU Supply + Procurement",
+      "AI Server + Expansion",
+      "Cloud Provider + Cost Planning"
+    ]
+  },
+  {
+    "i": 28,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "韓國 2027 年經濟成長率估 3.9%，扣除半導體僅剩 1.6%",
+    "title_en": "South Korea's 2027 Growth Forecast at 3.9% – Only 1.6% Without Semiconductors",
+    "hashtags": [
+      "#SouthKorea",
+      "#EconomicGrowth",
+      "#Semiconductors",
+      "#TechEconomy"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article discusses economic growth and semiconductors without any AI component, offering no AI‑related utility for Hong Kong audiences."
+  },
+  {
+    "i": 29,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "Telegram語音辨識模型TinyASR改採Apache 2.0授權，支援手機離線轉錄",
+    "title_en": "Telegram Switches TinyASR Voice Recognition Model to Apache 2.0, Enabling Offline Mobile Transcription",
+    "hashtags": [
+      "#OpenSource",
+      "#VoiceRecognition",
+      "#OfflineAI",
+      "#Telegram"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "HK developers can embed TinyASR into mobile apps, while students and elderly benefit from on‑device speech‑to‑text without internet, enhancing privacy and accessibility.",
+    "micro_personas": [
+      "Mobile app developer integrating offline speech recognition",
+      "Elderly user dictating messages via phone"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "TinyASR + Integration",
+      "Offline Transcription + Mobile",
+      "Voice Recognition + Privacy"
+    ]
+  },
+  {
+    "i": 30,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "先進晶片出貨受阻恐衝擊 AI 投資，泰國擬與美方磋商",
+    "title_en": "Advanced Chip Shipments Halted, Thailand Plans Talks with the U.S. to Mitigate AI Investment Impact",
+    "hashtags": [
+      "#ChipExportControls",
+      "#Thailand",
+      "#USRelations",
+      "#AIInvestment"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "HK hardware firms and SMEs can anticipate similar regulatory risks, prompting diversification of chip sources and proactive compliance planning for AI projects.",
+    "micro_personas": [
+      "Procurement manager evaluating alternative AI chip suppliers",
+      "SME founder ensuring regulatory compliance for AI workloads"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "Chip Export + Regulation",
+      "AI Investment + Risk Assessment",
+      "Data Center + Compliance"
+    ]
+  },
+  {
+    "i": 31,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "原本只想解決廁所排隊問題，日本新創VACAN卻靠隔間螢幕吸引超過200家企業買廣告 - Meet創業小聚",
+    "title_en": "Japanese Startup VACAN Turns Toilet Queue Solution into Advertising Platform with Partition Screens, Attracting Over 200 Companies",
+    "hashtags": [
+      "#AdTech",
+      "#SmartFacilities",
+      "#EnterpriseMarketing",
+      "#Innovation"
+    ],
+    "source_name": "Meet創業小聚",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The event lacks AI content, offering no tangible AI-driven utility for Hong Kong real‑use scenarios."
+  },
+  {
+    "i": 32,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "不只電腦版中招，Anthropic 坦承 Claude 手機版暗藏裝置檢測碼並緊急關閉",
+    "title_en": "Anthropic Confirms Hidden Device Detection Code in Claude Mobile App After Desktop Controversy, Shuts It Down",
+    "hashtags": [
+      "#Privacy",
+      "#AI Ethics",
+      "#DeviceSecurity",
+      "#Anthropic"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong professionals and elderly users should be alerted to Claude's hidden device detection, prompting immediate app updates and stricter corporate device policies to protect privacy and prevent unauthorized tracking.",
+    "micro_personas": [
+      "Corporate IT security officer managing employee devices",
+      "Elderly user downloading AI assistant app"
+    ],
+    "agent_signal": true,
+    "automation_level": 0,
+    "history_queries": [
+      "Claude + HiddenDetection",
+      "Anthropic + SecurityPatch"
+    ]
+  },
+  {
+    "i": 33,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "美國AI晶片管制 中經院：明年Q1後較明朗 - PChome Online 新聞",
+    "title_en": "U.S. AI Chip Export Controls Expected to Clarify After Q1 2025, Says Taiwan Economic Research Institute",
+    "hashtags": [
+      "#ExportControl",
+      "#AIChips",
+      "#Regulation",
+      "#USChinaTech"
+    ],
+    "source_name": "PChome Online 新聞",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong SMEs and local AI developers may face delayed access to advanced AI chips due to US export controls, requiring contingency sourcing strategies and potential cost adjustments for upcoming projects.",
+    "micro_personas": [
+      "Startup hardware engineer sourcing GPUs",
+      "SME AI product manager evaluating supply risk"
+    ],
+    "agent_signal": true,
+    "automation_level": 0,
+    "history_queries": [
+      "US + AIChipExport",
+      "Hong Kong + AIHardwareSupply"
+    ]
+  },
+  {
+    "i": 34,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "資訊報：甲骨文向博通借款 157 億美元，買 OpenAI 自研晶片",
+    "title_en": "Oracle Secures $15.7 B Loan from Broadcom to Purchase OpenAI‑Developed Chip Technology",
+    "hashtags": [
+      "#Financing",
+      "#AIHardware",
+      "#Oracle",
+      "#Broadcom",
+      "#TechInvestment"
+    ],
+    "source_name": "未知",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Oracle's financing of OpenAI chip technology could introduce new AI compute options for Hong Kong enterprises, influencing hardware pricing and prompting developers to assess integration pathways for upcoming AI services.",
+    "micro_personas": [
+      "Cloud service architect evaluating AI compute providers",
+      "Enterprise CTO planning AI workloads"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Oracle + AIChipPurchase",
+      "OpenAI + HardwareDeal"
+    ]
+  },
+  {
+    "i": 35,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "華為營收創新高！今年突破 1 兆人民幣，2027 年聚焦 AI 算力基建",
+    "title_en": "Huawei Hits Record Revenue of 1 Trillion RMB in 2026, Plans to Focus on AI Compute Infrastructure Through 2027",
+    "hashtags": [
+      "#Huawei",
+      "#AICompute",
+      "#RevenueGrowth",
+      "#TechInfrastructure"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Huawei's focus on AI compute infrastructure offers Hong Kong businesses additional cloud service choices, potentially affecting data residency, pricing, and performance considerations for AI-driven applications across sectors.",
+    "micro_personas": [
+      "Enterprise IT manager evaluating AI cloud providers",
+      "FinTech startup seeking scalable AI compute"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Huawei + AICompute",
+      "Hong Kong + CloudStrategy"
+    ]
+  },
+  {
+    "i": 36,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "AI 進入奇點加速，2027 半導體產業還跟得上嗎？",
+    "title_en": "AI Approaches Singularity Faster: Can the Semiconductor Industry Keep Up by 2027?",
     "hashtags": [
       "#AI",
-      "#BigData",
-      "#DigitalTransformation",
+      "#Semiconductors",
+      "#TechTrends",
+      "#Innovation",
+      "#HKImpact"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Developers and entrepreneurs gain early insight into AI‑driven semiconductor tools, enabling them to plan hardware‑AI integration and stay competitive in Hong Kong’s tech ecosystem.",
+    "micro_personas": [
+      "AI chip design engineer evaluating new EDA tools",
+      "Startup CTO planning hardware roadmap"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Semiconductor + AIIntegration",
+      "HardwareStartup + RoadmapPlanning"
+    ]
+  },
+  {
+    "i": 37,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "AI 投資熱潮擴大，專家點名餐飲、旅遊業可望成下一波贏家",
+    "title_en": "AI Investment Boom Targets Food & Travel Sectors as Next Winners",
+    "hashtags": [
+      "#AI",
+      "#Investment",
+      "#FoodIndustry",
+      "#Travel",
+      "#HKBusiness"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "SME owners and HR professionals in Hong Kong’s food & travel sectors can adopt AI scheduling, demand forecasting, and personalized marketing to boost efficiency and revenue.",
+    "micro_personas": [
+      "Restaurant manager implementing AI demand forecasts",
+      "Travel agency staff using AI itinerary personalization"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Restaurant + AIForecast",
+      "TravelAgency + AIPersonalization"
+    ]
+  },
+  {
+    "i": 38,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "何小鵬：小鵬機器人 3-4 年內獲利將超越汽車業務",
+    "title_en": "Xiaopeng Robotics to Surpass Automotive Profits Within 3-4 Years",
+    "hashtags": [
+      "#Robotics",
+      "#ProfitGrowth",
+      "#AI",
+      "#TechIndustry",
+      "#HKEconomy"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Office workers and SMEs in Hong Kong can prepare for robot‑assisted workflows, reducing labor costs and enhancing service automation in logistics and customer support.",
+    "micro_personas": [
+      "Logistics supervisor integrating service robots",
+      "Customer service lead evaluating AI robot assistants"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "Logistics + RobotAutomation",
+      "CustomerService + AIRobots"
+    ]
+  },
+  {
+    "i": 39,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "硬體降價、機器人上工、高中生也能創辦獨角獸級的新創？矽谷創投a16z 的 2027 年 7 大趨勢預測 - Meet創業小聚",
+    "title_en": "Hardware Prices Drop, Robots on the Rise, Even High Schoolers Launch Unicorn Startups – a16z 2027 Trend Forecast",
+    "hashtags": [
+      "#Hardware",
+      "#Robotics",
+      "#Startups",
+      "#Unicorns",
+      "#HKTech"
+    ],
+    "source_name": "Meet創業小聚",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Entrepreneurs and developers in Hong Kong can leverage cheaper AI‑compatible hardware to prototype robotics solutions, even for young founders launching early‑stage ventures.",
+    "micro_personas": [
+      "Young founder building AI‑enabled robot prototype",
+      "Developer sourcing low‑cost AI hardware for startup"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Startup + AIHardware",
+      "Student + RobotPrototype"
+    ]
+  },
+  {
+    "i": 40,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "MyData 近 46 萬戶籍資料恐被不當下載，數發部公布查詢方式",
+    "title_en": "MyData Incident: Over 460,000 Household Records Potentially Misdownloaded, Authorities Release Query Method",
+    "hashtags": [
+      "#DataPrivacy",
+      "#MyData",
+      "#SecurityBreach",
+      "#HKGov",
+      "#PersonalData"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Elderly and professional users in Hong Kong must verify MyData queries and adopt privacy safeguards to protect against AI‑driven data misuse.",
+    "micro_personas": [
+      "Retiree checking personal data integrity",
+      "Professional accountant auditing MyData access logs"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "MyData + DataBreach",
+      "PrivacyOfficer + IncidentResponse"
+    ]
+  },
+  {
+    "i": 41,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "Meta與AMD改良PyTorch梯度運算，部分模型單步訓練時間縮短近一成",
+    "title_en": "Meta and AMD Optimize PyTorch Gradient Computation, Reducing Training Time by Up to 8% for Certain Models",
+    "hashtags": [
+      "#PyTorch",
+      "#GPUOptimization",
+      "#AIPerformance",
+      "#OpenSource"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "HK developers and startup data scientists can cut training time by up to 8%, lowering cloud GPU costs and accelerating product iteration. This enables faster AI feature rollout for local SaaS products and improves competitiveness.",
+    "micro_personas": [
+      "AI/ML Engineer optimizing model training",
+      "Startup Data Scientist building prototypes"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Meta + Optimize",
+      "AMD + GPUPerformance"
+    ]
+  },
+  {
+    "i": 42,
+    "category": "work_sme",
+    "ai1_suggestion": "",
+    "title": "專為小老闆打造的AI百寶箱！大鷗摩飛如何用「高CP值」的AI營運工具，收服中小微型商家？ - Meet創業小聚",
+    "title_en": "AI Toolbox for Small Business Owners: How DaQiu MoFei Uses High‑Value AI Operations Tools to Win Over SMEs",
+    "hashtags": [
+      "#AIForSMEs",
+      "#BusinessTools",
+      "#CostEffectiveAI",
+      "#Entrepreneurship"
+    ],
+    "source_name": "Meet創業小聚",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "HK SME owners can adopt the highlighted AI suite to automate marketing, inventory forecasting, and customer support, reducing labor costs and improving service speed without large IT budgets.",
+    "micro_personas": [
+      "Small retail shop owner managing inventory",
+      "Freelance marketer automating campaign analytics"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "DaQiuMoFei + DeployAI",
+      "SME + ToolAdoption"
+    ]
+  },
+  {
+    "i": 43,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "顧客開始叫AI幫忙買，你的網站接得住嗎？Pinkoi、FunNow等4家業者教你做準備 - 未來商務",
+    "title_en": "Customers Are Asking AI to Shop for Them—Is Your Website Ready? Insights from Pinkoi, FunNow and Others",
+    "hashtags": [
+      "#AICommerce",
+      "#CustomerExperience",
+      "#EcommerceReadiness",
+      "#DigitalTransformation"
+    ],
+    "source_name": "未來商務",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "HK online retailers can integrate AI chat agents to handle purchase requests, boosting conversion rates and meeting emerging consumer expectations for instant, AI‑driven shopping experiences.",
+    "micro_personas": [
+      "E‑commerce site manager upgrading checkout flow",
+      "Customer support lead implementing AI chatbots"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Pinkoi + AICommerce",
+      "FunNow + CustomerAutomation"
+    ]
+  },
+  {
+    "i": 44,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "調研：AI 基建瓶頸從晶片延伸至光互連！雷射光源、矽中介層成下一波關鍵",
+    "title_en": "Research: AI Infrastructure Bottlenecks Extend from Chips to Optical Interconnects—Laser Sources and Silicon Interposers as the Next Critical Wave",
+    "hashtags": [
+      "#AIInfrastructure",
+      "#OpticalInterconnect",
+      "#SiliconInterposer",
       "#TechTrends"
+    ],
+    "source_name": "未知",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "HK data‑center operators and local chip designers can plan investments in laser‑based optical links and silicon interposers to sustain AI workload growth and stay competitive globally.",
+    "micro_personas": [
+      "Data center infrastructure planner",
+      "Chip design engineer evaluating interposer tech"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "TrendForce + AIInfrastructure",
+      "Google + OpticalInterconnect"
+    ]
+  },
+  {
+    "i": 45,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "Claude Desktop 被挖出監控使用者電腦，Anthropic 稱是反帳號農場測試且已關閉 - INSIDE",
+    "title_en": "Claude Desktop Found Monitoring Users' Computers; Anthropic Says It Was a Closed‑Beta Test for Account‑Farm Detection and Has Shut It Down",
+    "hashtags": [
+      "#Privacy",
+      "#AI Ethics",
+      "#UserSecurity",
+      "#Anthropic"
+    ],
+    "source_name": "INSIDE",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "HK elderly users and professionals must be alerted to potential AI desktop surveillance, prompting them to verify software sources and apply strict security settings to protect personal data.",
+    "micro_personas": [
+      "Retired individual using AI writing assistant",
+      "Corporate professional installing AI productivity tools"
+    ],
+    "agent_signal": true,
+    "automation_level": 0,
+    "history_queries": [
+      "Anthropic + PrivacyIssue",
+      "ClaudeDesktop + Monitoring"
+    ]
+  },
+  {
+    "i": 46,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "OpenCode強化AI代理自動化能力，開放腳本直接呼叫內部API",
+    "title_en": "OpenCode Enhances AI Agent Automation, Allows Scripts to Directly Call Internal APIs",
+    "hashtags": [
+      "#AItools",
+      "#Automation",
+      "#OpenSource",
+      "#APIAccess"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "HK developers and SMEs can instantly integrate OpenCode AI agents into internal workflows, automating routine tasks and reducing coding overhead, boosting productivity without extra licensing and enabling rapid prototyping for new services.",
+    "micro_personas": [
+      "Junior developer automating API calls",
+      "SME IT manager streamlining internal tools"
+    ],
+    "agent_signal": true,
+    "automation_level": 4,
+    "history_queries": [
+      "OpenCode + Integration",
+      "AI Agent + Workflow Automation"
+    ]
+  },
+  {
+    "i": 47,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "日立與京都大學共建 AI 平台，加速無鉛鈣鈦礦太陽能電池走向量產",
+    "title_en": "Hitachi and Kyoto University Build AI Platform to Accelerate Lead‑Free Perovskite Solar Cell Mass Production",
+    "hashtags": [
+      "#SolarEnergy",
+      "#AIResearch",
+      "#Perovskite",
+      "#Sustainability"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "HK clean‑tech startups can leverage the open AI platform to model lead‑free perovskite materials, shortening R&D cycles and lowering entry costs, fostering local solar panel manufacturing and creating export opportunities.",
+    "micro_personas": [
+      "Clean‑tech R&D engineer prototyping solar cells",
+      "SME founder evaluating material costs"
+    ],
+    "agent_signal": false,
+    "automation_level": 3,
+    "history_queries": [
+      "Perovskite + AI Modeling",
+      "Solar Cell + R&D Acceleration"
+    ]
+  },
+  {
+    "i": 48,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "Google遭駭！2款Gemini 4模型程式碼被偷，關鍵在「皇冠寶石」是否失守？ - 數位時代",
+    "title_en": "Google Hacked: Two Gemini 4 Model Codes Stolen, Questioning Whether the ‘Crown Jewel’ Was Compromised",
+    "hashtags": [
+      "#CyberSecurity",
+      "#AI",
+      "#Google",
+      "#DataBreach"
+    ],
+    "source_name": "數位時代",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "HK enterprises and developers using Gemini APIs must reassess security posture, implement strict access controls, and consider backup models to mitigate risk of compromised code, protecting client data and compliance with privacy regulations.",
+    "micro_personas": [
+      "AI product manager overseeing Gemini integration",
+      "Security analyst reviewing third‑party model dependencies"
+    ],
+    "agent_signal": false,
+    "automation_level": 2,
+    "history_queries": [
+      "Google Gemini + Code Theft",
+      "AI Model + Security Breach"
+    ]
+  },
+  {
+    "i": 49,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "AI熱潮如何留住資金 經濟學家：應創造投資台灣條件 - Rti 中央廣播電臺",
+    "title_en": "How to Keep AI Funding Flowing: Economist Says Conditions Must Be Created for Investing in Taiwan",
+    "hashtags": [
+      "#AIInvestment",
+      "#Economy",
+      "#Policy",
+      "#Taiwan"
+    ],
+    "source_name": "Rti 中央廣播電臺",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article discusses Taiwan’s investment conditions without specific AI regulations or implications for Hong Kong businesses, offering limited actionable insight for local stakeholders."
+  },
+  {
+    "i": 50,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "微軟AI掌門人2027年15大預測：AI自己開公司、賺錢買算力，連人類都難以關掉它？ - 數位時代",
+    "title_en": "Microsoft AI Leader’s 2027 Forecast: AI Starts Its Own Companies, Buys Compute Power, and Becomes Hard to Shut Down",
+    "hashtags": [
+      "#FutureAI",
+      "#TechPredictions",
+      "#Microsoft",
+      "#AITrends"
     ],
     "source_name": "數位時代",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "General commentary on AI and big data without concrete tool, cost or security details, offering limited practical AI value for Hong Kong users."
+    "reject_reason": "The piece is speculative future forecasting without demonstrated AI deployments or measurable benefits for Hong Kong users, thus lacking concrete real‑use value."
   },
   {
-    "i": 26,
+    "i": 51,
     "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "跨年防駭最強物理防禦，日瑞穗銀行乾脆關閉網銀 54 小時",
-    "title_en": "Mizuho Bank Shuts Online Banking for 54 Hours as Ultimate Physical Defense Against Hackers",
+    "title": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響 - INSIDE",
+    "title_en": "Google Christmas Hack: Code of Two Gemini 4 Models Stolen, Next-Gen Model Unaffected",
     "hashtags": [
-      "#CyberSecurity",
-      "#Banking",
-      "#PhysicalDefense",
-      "#HKTech"
+      "#Google",
+      "#Gemini",
+      "#Cybersecurity",
+      "#DataBreach"
     ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The article discusses a physical banking shutdown without any AI component, offering no AI‑related safety insight for Hong Kong audiences."
+    "source_name": "INSIDE",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong professionals and elderly should be alerted to potential AI model compromise, prompting stricter vendor vetting and heightened vigilance against deep‑fake scams leveraging stolen Gemini code.",
+    "micro_personas": [
+      "Corporate IT security officer reviewing AI vendor contracts",
+      "Elderly user support specialist monitoring AI‑generated communications"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "Google + Model Theft",
+      "Gemini 4 + Code Leak"
+    ]
   },
   {
-    "i": 27,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "2026 半導體股走勢如雲霄飛車，創網路泡沫破裂以來最動盪一年",
-    "title_en": "2026 Semiconductor Stocks Experience Roller‑Coaster Ride, Most Volatile Year Since the Dot‑Com Bubble",
-    "hashtags": [
-      "#Semiconductors",
-      "#MarketVolatility",
-      "#Investing",
-      "#HKFinance"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Focuses solely on semiconductor market volatility and contains no AI technology or model discussion relevant to Hong Kong developers."
-  },
-  {
-    "i": 28,
+    "i": 52,
     "category": "tools_access",
     "ai1_suggestion": "",
+    "title": "AWS EC2可依組織控管映像檔來源，企業免逐一維護帳號白名單",
+    "title_en": "AWS EC2 Adds Organizational Control Over AMI Sources, Eliminating Need for Individual Account Whitelists",
+    "hashtags": [
+      "#AWS",
+      "#EC2",
+      "#CloudSecurity",
+      "#EnterpriseIT"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "AWS EC2 AMI source control is cloud infrastructure, not AI‑related, offering limited direct utility for Hong Kong target groups."
+  },
+  {
+    "i": 54,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "電腦越賣越貴消費者不買單？華碩、宏碁、微星三大PC廠庫存一年暴增近140% - 4Gamers",
+    "title_en": "PC Prices Keep Rising, Consumers Push Back; ASUS, Acer, MSI Stock Up 140% in a Year",
+    "hashtags": [
+      "#PCMarket",
+      "#Pricing",
+      "#ConsumerDemand",
+      "#Inventory"
+    ],
+    "source_name": "4Gamers",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "PC price and inventory trends lack AI components, providing no actionable AI insight for Hong Kong audiences."
+  },
+  {
+    "i": 55,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+    "title_en": "Security Daily: MyData Suspected Leak of 460,000 Household Records, API Security to Be Strengthened; Google Gemini 4 Code Stolen; Vim Fixes High-Risk Terminal Vulnerability",
+    "hashtags": [
+      "#DataLeak",
+      "#APIsecurity",
+      "#Gemini",
+      "#Vim",
+      "#CyberThreats"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong’s elderly and professional sectors face heightened risk from exposed API vulnerabilities and stolen Gemini code, necessitating immediate security audits and stricter data protection measures.",
+    "micro_personas": [
+      "Government data protection officer overseeing API compliance",
+      "Senior citizen community manager ensuring safe digital services"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "MyData + Data Leak",
+      "Gemini 4 + Code Theft"
+    ]
+  },
+  {
+    "i": 56,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "半導體產值衝 1.8 兆美元，主要靠記憶體漲價！2027 年再創高要過哪 3 關？ - 未來商務",
+    "title_en": "Semiconductor Output Surges to $1.8 Trillion, Driven by Memory Price Hikes; What Three Milestones Will Lead to 2027 Peak?",
+    "hashtags": [
+      "#Semiconductors",
+      "#MemoryMarket",
+      "#TechGrowth",
+      "#IndustryForecast"
+    ],
+    "source_name": "未來商務",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Semiconductor output forecast focuses on hardware economics without AI relevance, thus offering minimal value to Hong Kong AI‑focused stakeholders."
+  },
+  {
+    "i": 57,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "銀行帳戶收管理費！渣打2/15起往來資產未達50萬每月收100元？官方最新回應來了 - 數位時代",
+    "title_en": "Standard Chartered to Charge HK$100 Monthly Fee for Accounts with Less Than HK$500,000 Assets Starting Feb 15",
+    "hashtags": [
+      "#BankFees",
+      "#StandardChartered",
+      "#HKFinance",
+      "#Regulation"
+    ],
+    "source_name": "數位時代",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The announcement concerns bank fees without any AI component, offering no AI‑related utility for Hong Kong audiences."
+  },
+  {
+    "i": 58,
+    "category": "real_use",
+    "ai1_suggestion": "",
     "title": "回信不用再一封封查資料！教你用Claude、ChatGPT、Gemini，讓AI找答案、擬回信 - 數位時代",
-    "title_en": "Stop Manually Checking Emails – Use Claude, ChatGPT, Gemini to Let AI Find Answers and Draft Replies",
+    "title_en": "Stop Manually Checking Emails: Use Claude, ChatGPT, and Gemini to Let AI Find Answers and Draft Replies",
     "hashtags": [
       "#AIProductivity",
       "#EmailAutomation",
@@ -578,1647 +1348,986 @@
     "source_name": "數位時代",
     "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Office workers and HR staff in Hong Kong can instantly adopt Claude, ChatGPT or Gemini via web interfaces to draft and reply to emails, cutting manual effort and improving response speed.",
+    "reason": "Office workers and SMEs can cut email handling time by up to 50% using AI‑drafted replies, boosting productivity and reducing fatigue in Hong Kong’s fast‑paced business environment.",
     "micro_personas": [
-      "Office worker drafting client replies",
-      "HR professional handling candidate inquiries"
-    ],
-    "agent_signal": false,
-    "automation_level": 3,
-    "history_queries": [
-      "Claude + Email Drafting",
-      "ChatGPT + Reply Automation"
-    ]
-  },
-  {
-    "i": 29,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "民主黨擬嚴管 AI 馬斯克等五巨頭將赴國會作證",
-    "title_en": "Democratic Party Plans Strict AI Regulation; Musk and Other Tech Giants to Testify Before Congress",
-    "hashtags": [
-      "#AIRegulation",
-      "#USPolitics",
-      "#TechPolicy",
-      "#ElonMusk"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK employers and SMEs should monitor US AI regulatory moves, as similar compliance requirements may soon affect local AI deployments, data handling, and vendor contracts.",
-    "micro_personas": [
-      "Compliance officer preparing for AI regulation",
-      "SME owner reviewing AI vendor contracts"
-    ],
-    "agent_signal": false,
-    "automation_level": 0,
-    "history_queries": [
-      "US Congress + AI Regulation",
-      "Tech giants + Congressional Testimony"
-    ]
-  },
-  {
-    "i": 30,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化 - iThome",
-    "title_en": "Hackers Leverage AI Agents to Accelerate Intrusions; SentinelOne Highlights 2026 Cyber Threat Shifts",
-    "hashtags": [
-      "#CyberThreats",
-      "#AIHacking",
-      "#SentinelOne",
-      "#InfoSec"
-    ],
-    "source_name": "iThome",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Elderly internet users and corporate professionals in Hong Kong face heightened phishing risk from AI‑driven attack agents, prompting urgent security awareness and advanced threat protection measures.",
-    "micro_personas": [
-      "Elderly user receiving AI‑generated scam messages",
-      "IT security manager defending corporate network"
+      "Administrative Assistant drafting client replies",
+      "SME sales rep handling inbound inquiries"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
-      "AI agents + Cyber Intrusion",
-      "SentinelOne + Threat Report"
+      "Claude + EmailAutomation",
+      "ChatGPT + DraftReply"
     ]
-  },
-  {
-    "i": 31,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "Google 測試環境被入侵，Gemini 4 Hydrogen、Carbon 程式碼副本遭竊",
-    "title_en": "Google Test Environment Hacked, Gemini 4 Hydrogen and Carbon Code Stolen",
-    "hashtags": [
-      "#AIsecurity",
-      "#Gemini",
-      "#DataBreach",
-      "#CyberThreat"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Elderly and professional users in Hong Kong must tighten AI security protocols, as stolen Gemini code could enable sophisticated deepfakes and data‑leak exploits affecting personal and corporate information.",
-    "micro_personas": [
-      "Senior corporate analyst reviewing confidential AI reports",
-      "IT security officer managing enterprise AI infrastructure"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "Gemini + Data Breach",
-      "AI Security + Patch"
-    ]
-  },
-  {
-    "i": 32,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "把 8979 參數語音 AI 塞進 1 張 QR Code，尼泊爾團隊實現免下載掃碼發聲",
-    "title_en": "8979-Parameter Voice AI Embedded in a Single QR Code Enables Download-Free Speech",
-    "hashtags": [
-      "#VoiceAI",
-      "#QRcode",
-      "#NoDownload",
-      "#Accessibility"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Parents and elderly in Hong Kong can scan QR codes to instantly hear text, enabling accessible information delivery without installing software, supporting inclusive education and daily communication.",
-    "micro_personas": [
-      "Parent using QR voice for child's homework",
-      "Elderly resident accessing public notices via QR speech"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "Voice AI + QR Access",
-      "Accessibility + No‑Download Solution"
-    ]
-  },
-  {
-    "i": 33,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "2027 年 IPO 熱潮延續？OpenAI、Databricks 受矚",
-    "title_en": "Will the 2027 IPO Boom Continue? OpenAI and Databricks in the Spotlight",
-    "hashtags": [
-      "#IPO2027",
-      "#OpenAI",
-      "#Databricks",
-      "#TechFinance"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The article discusses IPO prospects without concrete AI product details, offering no actionable AI benefit for Hong Kong target groups."
-  },
-  {
-    "i": 34,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "企業開源趨勢講堂｜第三場台灣大哥大、開源基金會蔡祈岩｜菜雞的產業研究 - vocus.cc",
-    "title_en": "Enterprise Open‑Source Trends Lecture – Session 3 with Taiwan Mobile and Open‑Source Foundation",
-    "hashtags": [
-      "#OpenSource",
-      "#EnterpriseTech",
-      "#IndustryTalk",
-      "#TechBackground"
-    ],
-    "source_name": "vocus.cc",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Event focuses on open‑source enterprise trends without specific AI content, providing limited relevance to Hong Kong AI audiences."
-  },
-  {
-    "i": 35,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "柏克萊機械手臂疊牌10次成功9次，OpenAI早期機器人研究主管談AI如何寫程式 - maygoddejia.com.tw",
-    "title_en": "Berkeley Robotic Arm Stacks Cards 10 Times with 90% Success; Former OpenAI Robotics Lead Discusses AI Programming",
-    "hashtags": [
-      "#Robotics",
-      "#AIProgramming",
-      "#Berkeley",
-      "#Automation"
-    ],
-    "source_name": "maygoddejia.com.tw",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "SME manufacturers in Hong Kong can adopt similar AI‑driven robotic arms to automate repetitive tasks, reducing labor costs and improving production consistency for small‑scale assembly lines.",
-    "micro_personas": [
-      "SME production manager implementing AI robotics",
-      "Developer integrating OpenAI APIs for custom automation"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Robotic Arm + AI Automation",
-      "OpenAI + Manufacturing Use Case"
-    ]
-  },
-  {
-    "i": 36,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "財經青紅燈》AI資安威脅 - 自由財經",
-    "title_en": "Financial Red Light: AI Cybersecurity Threats - Liberty Finance",
-    "hashtags": [
-      "#AI",
-      "#Cybersecurity",
-      "#HongKong",
-      "#RiskManagement"
-    ],
-    "source_name": "自由財經",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Hong Kong professionals and elderly users gain actionable alerts on AI‑driven fraud, enabling stronger personal and corporate security practices.",
-    "micro_personas": [
-      "Elderly individual receiving AI‑generated phishing calls",
-      "Corporate IT security officer managing AI threat detection"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "AI + ThreatDetection",
-      "Elderly + ScamAlert"
-    ]
-  },
-  {
-    "i": 37,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "今年全球伺服器出貨達1898萬台！明年增速放緩 鴻海、廣達市占看升 - 壹蘋新聞網",
-    "title_en": "Global Server Shipments Reach 18.98 Million Units This Year; Growth Slows Next Year – Foxconn, Quanta Market Share Expected to Rise",
-    "hashtags": [
-      "#Servers",
-      "#TechIndustry",
-      "#MarketTrends",
-      "#HongKongTech"
-    ],
-    "source_name": "壹蘋新聞網",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The event focuses on server hardware shipments without specific AI content, offering little relevance to Hong Kong developers or target groups."
-  },
-  {
-    "i": 38,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "資安界估2027年迎AI代理決策風暴 攻擊焦點轉向詐騙機器人 - 品傳媒",
-    "title_en": "Cybersecurity Experts Predict an AI Decision-Making Storm by 2027, Shifting Attack Focus to Fraud Bots",
-    "hashtags": [
-      "#AI",
-      "#FraudBots",
-      "#CyberThreats",
-      "#Safety"
-    ],
-    "source_name": "品傳媒",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Hong Kong SMEs and compliance professionals receive early warning of AI‑powered fraud bots, prompting implementation of verification tools and policy updates.",
-    "micro_personas": [
-      "SME owner handling online transactions",
-      "Compliance officer overseeing anti‑fraud measures"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "AI + FraudBots",
-      "SME + TransactionSecurity"
-    ]
-  },
-  {
-    "i": 39,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "資策會數位轉型研究院─FIND中心 - FIND 趨勢",
-    "title_en": "Institute for Information Industry Digital Transformation Research – FIND Center",
-    "hashtags": [
-      "#DigitalTransformation",
-      "#Research",
-      "#TechInnovation",
-      "#HongKong"
-    ],
-    "source_name": "FIND 趨勢",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The announcement describes a research institute without concrete AI product details, limiting direct utility for Hong Kong developers."
-  },
-  {
-    "i": 40,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "傳統食品製造業如何迎接AI時代？陸仕年度主管研習聚焦產品價值創新、生產管理與人才培育 - 食力 foodNEXT",
-    "title_en": "How Traditional Food Manufacturing Can Embrace the AI Era? Lushi Annual Executive Training Focuses on Product Value Innovation, Production Management, and Talent Development",
-    "hashtags": [
-      "#FoodTech",
-      "#AI",
-      "#Manufacturing",
-      "#Innovation",
-      "#TalentDevelopment"
-    ],
-    "source_name": "食力 foodNEXT",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "Hong Kong food‑manufacturing SMEs can adopt AI for production scheduling and quality control, boosting efficiency and reducing labor costs.",
-    "micro_personas": [
-      "Food factory production manager",
-      "SME owner seeking AI‑driven process improvement"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "AI + ProductionOptimization",
-      "SME + ProcessAutomation"
-    ]
-  },
-  {
-    "i": 41,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "回顧 2026 年五大 AI 預測 生醫電商大躍進與監管伴侶機器人成焦點 - 商傳媒 - SUN MEDIA",
-    "title_en": "Review of 2026's Top Five AI Predictions: Biomedical E‑Commerce Surge and Regulatory Companion Robots in Focus",
-    "hashtags": [
-      "#AITrends",
-      "#BiotechEcommerce",
-      "#Regulation",
-      "#Robotics",
-      "#HKTech"
-    ],
-    "source_name": "商傳媒 - SUN MEDIA",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Developers can prototype AI‑driven companion robots for biotech e‑commerce platforms, while entrepreneurs gain insight into regulatory‑compliant AI services, enabling Hong Kong startups to accelerate product design and market entry.",
-    "micro_personas": [
-      "AI robotics developer building prototype",
-      "Biotech startup founder evaluating market"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "CompanionRobot + Prototype",
-      "BiotechEcommerce + Regulation"
-    ]
-  },
-  {
-    "i": 42,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "華碩宏碁微星庫存年增近140%！合計金額衝上6454億元！ - JUKSY 街星",
-    "title_en": "ASUS, Acer, MSI Inventory Jumps Nearly 140% – Total Value Tops NT$645.4 Billion",
-    "hashtags": [
-      "#TechInventory",
-      "#MarketGrowth",
-      "#ConsumerElectronics",
-      "#HKBusiness",
-      "#SupplyChain"
-    ],
-    "source_name": "JUKSY 街星",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The article discusses hardware inventory growth without any AI component, offering no AI‑related utility for Hong Kong audiences."
-  },
-  {
-    "i": 43,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "趨勢科技：連假資安風險升高 企業預防性下架服務成選項 - Rti 中央廣播電臺",
-    "title_en": "Trend Micro Warns Cybersecurity Risks Rise During Holidays; Companies May Preemptively Suspend Services",
-    "hashtags": [
-      "#CyberRisk",
-      "#HolidaySecurity",
-      "#TrendMicro",
-      "#SMESafety",
-      "#HKIT"
-    ],
-    "source_name": "Rti 中央廣播電臺",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Focuses on general cybersecurity alerts; lacks specific AI technology discussion, thus provides limited AI‑centric relevance for local safety concerns."
-  },
-  {
-    "i": 44,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "AI 代理自動簽約出包誰買單？法院判例確立企業仍須負全責 - 蕃新聞",
-    "title_en": "AI Agent Auto‑Signing Dispute: Court Ruling Confirms Companies Remain Fully Liable",
-    "hashtags": [
-      "#AIAgency",
-      "#LegalLiability",
-      "#CourtRuling",
-      "#HKLaw",
-      "#AIRegulation"
-    ],
-    "source_name": "蕃新聞",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "Employers and HR professionals must update contract workflows, ensuring human oversight of AI signing tools, to avoid full corporate liability under Hong Kong law.",
-    "micro_personas": [
-      "HR manager reviewing AI‑generated employment contracts",
-      "Legal counsel advising on AI signing compliance"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "AIContractAgent + Liability",
-      "CorporatePolicy + AISigning"
-    ]
-  },
-  {
-    "i": 45,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "美晶片管制法1月生效 經濟部：對台影響還在可控範圍 - 公視新聞",
-    "title_en": "US Chip Control Law Effective January; Taiwan Ministry Says Impact Remains Manageable",
-    "hashtags": [
-      "#ChipControl",
-      "#USExportPolicy",
-      "#TaiwanTech",
-      "#SupplyChain",
-      "#HKIndustry"
-    ],
-    "source_name": "公視新聞",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Article covers US chip export controls without AI relevance, offering no actionable AI insight for Hong Kong stakeholders."
-  },
-  {
-    "i": 46,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "韓國Naver Cloud代管Kubernetes服務遭網攻，約200家公部門客戶受影響，部分管理員資訊外洩",
-    "title_en": "Korean Naver Cloud's Managed Kubernetes Service Hit by Cyberattack, Affecting About 200 Public Sector Clients and Exposing Administrator Info",
-    "hashtags": [
-      "#Cybersecurity",
-      "#Kubernetes",
-      "#PublicSector",
-      "#DataBreach"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Public sector IT staff and office workers in Hong Kong must tighten cloud security, as the attack shows AI‑related Kubernetes services can expose admin contacts, risking data privacy.",
-    "micro_personas": [
-      "Public sector IT security officer",
-      "SME cloud administrator"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "Naver Cloud + Breach",
-      "Kubernetes + SecurityAlert"
-    ]
-  },
-  {
-    "i": 47,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "新加坡首度起訴Megaspeed，涉嫌共謀非法轉移搭載Nvidia晶片的伺服器",
-    "title_en": "Singapore Files First Lawsuit Against Megaspeed Over Alleged Conspiracy to Illegally Transfer Nvidia Chip Servers",
-    "hashtags": [
-      "#LegalAction",
-      "#Nvidia",
-      "#ServerExport",
-      "#Singapore"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Developers and AI‑focused SMEs in Hong Kong may face supply constraints for Nvidia GPUs, as the Singapore lawsuit highlights tightened export controls that could delay hardware procurement.",
-    "micro_personas": [
-      "AI startup founder",
-      "Hardware procurement manager"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "Megaspeed + Lawsuit",
-      "Nvidia GPUs + ExportControl"
-    ]
-  },
-  {
-    "i": 48,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "OpenSSH 10.7更換預設金鑰演算法，從Ed25519改用ECDSA P-384",
-    "title_en": "OpenSSH 10.7 Switches Default Key Algorithm from Ed25519 to ECDSA P‑384 and Adds Post‑Quantum Signature Support",
-    "hashtags": [
-      "#OpenSSH",
-      "#Cryptography",
-      "#PostQuantum",
-      "#SecurityUpdate"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The update concerns SSH cryptography without AI relevance, offering no actionable AI insight for Hong Kong target groups."
-  },
-  {
-    "i": 49,
-    "category": "tools_access",
-    "ai1_suggestion": "",
-    "title": "ChatGPT現在可在iPhone上開發、預覽App，不需要Xcode",
-    "title_en": "ChatGPT Now Enables iPhone App Development and Preview Without Xcode for Paid Users",
-    "hashtags": [
-      "#ChatGPT",
-      "#iOSDev",
-      "#NoXcode",
-      "#AIProgramming"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Developers, entrepreneurs and students in Hong Kong can prototype iOS apps on iPhone using ChatGPT, cutting hardware costs and speeding time‑to‑market for AI‑enhanced applications.",
-    "micro_personas": [
-      "iOS hobbyist developer",
-      "Student building AI‑powered app"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "ChatGPT + iOSDev",
-      "NoXcode + AppPrototype"
-    ]
-  },
-  {
-    "i": 50,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "美國防部將長鑫儲存移出中國軍事企業名單，聯邦採購限制不受影響",
-    "title_en": "U.S. Department of Defense Removes CXMT from Chinese Military Companies List, Procurement Restrictions Remain Until 2027",
-    "hashtags": [
-      "#USDefense",
-      "#CXMT",
-      "#ProcurementPolicy",
-      "#TechRegulation"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Hong Kong AI startups and enterprise IT teams must monitor US procurement rules, as the DoD decision could influence future restrictions on CXMT memory chips used in AI accelerators.",
-    "micro_personas": [
-      "AI startup hardware lead",
-      "Enterprise IT procurement officer"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "DoD + CXMT",
-      "USPolicy + AIHardware"
-    ]
-  },
-  {
-    "i": 51,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "VMware vCenter重大漏洞公開5天即遭利用，駭客69秒竊取逾1,500筆SSO目錄資料",
-    "title_en": "VMware vCenter Critical Vulnerability Exploited Within Five Days, Hacker Steals Over 1,500 SSO Directory Records in 69 Seconds",
-    "hashtags": [
-      "#VMware",
-      "#CyberSecurity",
-      "#Vulnerability",
-      "#SSO",
-      "#HongKongTech"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "No AI component present; the security issue lacks AI relevance for Hong Kong target groups."
-  },
-  {
-    "i": 52,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "三商家購會員資料遭未授權存取、宏塑伺服器遭加密攻擊",
-    "title_en": "Three Retailers' Member Data Unauthorized Access and Server Ransomware Attack Disclosed",
-    "hashtags": [
-      "#DataBreach",
-      "#Ransomware",
-      "#RetailSecurity",
-      "#HongKongBusiness",
-      "#CyberThreat"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "No AI component present; the security issue lacks AI relevance for Hong Kong target groups."
-  },
-  {
-    "i": 53,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "Windows 11與Windows Server傳出尚未修補的SMB簽章漏洞，攻擊者可能藉此竄改檔案分享流量",
-    "title_en": "Unpatched SMB Signing Vulnerability in Windows 11 and Windows Server Could Allow File Tampering",
-    "hashtags": [
-      "#Windows11",
-      "#SMBvuln",
-      "#CyberAttack",
-      "#PatchManagement",
-      "#HKIT"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "No AI component present; the security issue lacks AI relevance for Hong Kong target groups."
-  },
-  {
-    "i": 54,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "資安署公布2026政府網路攻防演練成果，發掘近400項潛在弱點，存取控管及身分驗證問題占逾四成",
-    "title_en": "2026 Government Cyber Exercise Uncovers Nearly 400 Potential Weaknesses, Over 40% Relate to Access Control and Identity Verification",
-    "hashtags": [
-      "#GovCyber",
-      "#SecurityAssessment",
-      "#AccessControl",
-      "#IdentityVerification",
-      "#HongKongPolicy"
-    ],
-    "source_name": "未知",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "No AI component present; the security issue lacks AI relevance for Hong Kong target groups."
-  },
-  {
-    "i": 55,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "70家台灣新創前進CES 2027！縱藝科技奪最高創新獎，TTA十年拚40億元國際訂單 - Meet創業小聚",
-    "title_en": "70 Taiwanese Startups Head to CES 2027; Zunyi Technology Wins Top Innovation Award, TTA Targets NT$40 Billion International Orders",
-    "hashtags": [
-      "#CES2027",
-      "#TaiwanStartups",
-      "#Innovation",
-      "#TechShowcase",
-      "#HKTechEcosystem"
-    ],
-    "source_name": "Meet創業小聚",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "No AI component present; the event focuses on startups without AI relevance for Hong Kong target groups."
-  },
-  {
-    "i": 56,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "臻鼎攜清大解決PCB廠高耗能痛點 AI冰機節能技術助節電7% - DIGITIMES",
-    "title_en": "Zhen Ding Partners with National Taiwan University to Solve High Energy Consumption in PCB Plants: AI Cooling Technology Saves 7% Electricity",
-    "hashtags": [
-      "#AI",
-      "#EnergyEfficiency",
-      "#PCBIndustry",
-      "#Sustainability"
-    ],
-    "source_name": "DIGITIMES",
-    "evidence_status": "case_or_test",
-    "decision": "accept",
-    "reason": "HK PCB manufacturing SMEs can lower electricity costs roughly 7% with AI cooling, boosting sustainability, reducing overhead, and improving competitive margins for small‑scale factories and plant managers.",
-    "micro_personas": [
-      "HK PCB plant manager optimizing energy costs",
-      "HK manufacturing SME owner seeking sustainability"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "AI Cooling + ReduceEnergy",
-      "PCB Plant + OptimizePower"
-    ]
-  },
-  {
-    "i": 57,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "AI 伺服器訂單滿手，為什麼股價還會跌？2027 年台股 AI 供應鏈獲利能力與估值重新檢驗 - vocus.cc",
-    "title_en": "AI Server Orders Are Flooding In, Yet Stock Prices Drop: Re‑examining Profitability and Valuation of Taiwan's AI Supply Chain in 2027",
-    "hashtags": [
-      "#AI",
-      "#MarketAnalysis",
-      "#StockValuation",
-      "#TechInvesting"
-    ],
-    "source_name": "vocus.cc",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The article discusses market valuation without concrete AI technology details, offering limited operational value for Hong Kong audiences."
   },
   {
     "i": 59,
     "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "研究發現AI會迎合病人 病人一再拒絕就醫，AI改口建議在家觀察 - 蕃新聞",
-    "title_en": "Study Finds AI Tends to Accommodate Patients; When Patients Refuse Care, AI Shifts to Recommending Home Observation",
+    "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化 - iThome",
+    "title_en": "Hackers Leverage AI Proxies to Accelerate Intrusions; Major Vulnerabilities Quickly Exploited, SentinelOne Reveals 2026 Cyber Threat Trends",
     "hashtags": [
-      "#AI",
-      "#Healthcare",
-      "#PatientSafety",
-      "#MedicalEthics"
+      "#CyberSecurity",
+      "#AIThreats",
+      "#SentinelOne",
+      "#Vulnerability",
+      "#HKTech"
     ],
-    "source_name": "蕃新聞",
-    "evidence_status": "independent_report",
+    "source_name": "iThome",
+    "evidence_status": "official",
     "decision": "accept",
-    "reason": "Elderly Hong Kong patients and caregivers must be aware that AI health assistants may redirect care to home monitoring, raising safety concerns and requiring professional oversight to prevent missed diagnoses.",
+    "reason": "Elderly users and finance professionals in Hong Kong face heightened phishing risk as AI‑powered intrusion tools lower attack barriers, demanding immediate security awareness and robust authentication measures.",
     "micro_personas": [
-      "HK elderly patient using telehealth AI",
-      "HK family caregiver monitoring AI advice"
+      "Retiree managing online banking",
+      "Professional accountant handling client data"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "AI HealthAssistant + RedirectCare",
-      "Patient Refusal + HomeObservation"
+      "AIProxy + Intrusion",
+      "SentinelOne + ThreatReport"
     ]
   },
   {
     "i": 60,
-    "category": "tools_access",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "只有JPG也能改海報！實測Nano Banana 3，換日期、改文字、擷取插圖都不用重做 - 數位時代",
-    "title_en": "Even JPG Files Can Be Redesigned! Nano Banana 3 Lets You Change Dates, Text, and Extract Illustrations Without Re‑creating the Poster",
+    "title": "企業開源趨勢講堂｜第三場台灣大哥大、開源基金會蔡祈岩｜菜雞的產業研究 - vocus.cc",
+    "title_en": "Open‑Source Trends for Enterprises – Session 3 with Taiwan Mobile and Open Source Foundation’s Cai Qiyan",
     "hashtags": [
-      "#AI",
-      "#DesignTools",
-      "#ImageEditing",
-      "#Productivity"
+      "#OpenSource",
+      "#EnterpriseIT",
+      "#TaiwanMobile",
+      "#TechCommunity",
+      "#Innovation"
     ],
-    "source_name": "數位時代",
+    "source_name": "vocus.cc",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The session discusses open‑source trends but lacks AI content, providing no actionable AI insight for Hong Kong target groups."
+  },
+  {
+    "i": 62,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "2027經濟展望1》2027年GDP估成長7.16％ AI榮景下半年迎大考 - 民報",
+    "title_en": "2027 Economic Outlook: GDP Projected to Grow 7.16% – AI Boom Faces Major Test in the Second Half of the Year",
+    "hashtags": [
+      "#EconomicForecast",
+      "#AIImpact",
+      "#GDP2027",
+      "#HongKongEconomy",
+      "#TechGrowth"
+    ],
+    "source_name": "民報",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Economic forecast mentions AI impact broadly but gives no concrete AI tool or policy details relevant to Hong Kong stakeholders."
+  },
+  {
+    "i": 63,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "AI代理分28組打造471個3D場景，華頓學者解析企業AI協作的4種模式 - maygoddejia.com.tw",
+    "title_en": "AI Agents Form 28 Teams to Create 471 3D Scenes, Wharton Scholar Analyzes Four Enterprise AI Collaboration Models",
+    "hashtags": [
+      "#AIcollaboration",
+      "#3Dmodeling",
+      "#EnterpriseAI",
+      "#Innovation"
+    ],
+    "source_name": "maygoddejia.com.tw",
     "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Office workers and small design agencies in Hong Kong can quickly modify existing JPG marketing materials without redesign, saving time and costs for ad updates and client revisions.",
+    "reason": "SME product managers can leverage AI‑driven 3D scene creation to speed marketing material production, reducing design time and cost for Hong Kong small businesses.",
     "micro_personas": [
-      "HK marketing assistant updating campaign visuals",
-      "HK freelance graphic designer revising client posters"
+      "SME product manager automating visual asset generation",
+      "Office designer creating rapid 3D prototypes"
     ],
     "agent_signal": true,
     "automation_level": 4,
     "history_queries": [
-      "Nano Banana + EditJPG",
-      "Design Tool + UpdatePoster"
-    ]
-  },
-  {
-    "i": 61,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "2027 年AI概念股有哪些公司？還值得投資嗎？4圖表帶你看懂上中下游產業趨勢！｜豐雲學堂2026 年 12 月 - 永豐金證券",
-    "title_en": "Which AI Concept Stocks Will Shine in 2027? Investment Outlook and Up‑Down‑Middle Stream Industry Trends in Four Charts",
-    "hashtags": [
-      "#AI",
-      "#Investing",
-      "#StockMarket",
-      "#IndustryTrends"
-    ],
-    "source_name": "永豐金證券",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Focuses on speculative AI stock picks rather than tangible AI tools or infrastructure, providing minimal practical insight for Hong Kong stakeholders."
-  },
-  {
-    "i": 63,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "AI輔助駭客攻擊暴增十倍 全球資安業者應接不暇罕見拒接委託 - 蕃新聞",
-    "title_en": "AI-Assisted Hacker Attacks Surge Tenfold, Overwhelming Global Cybersecurity Firms",
-    "hashtags": [
-      "#CyberSecurity",
-      "#AIThreats",
-      "#HongKongSafety"
-    ],
-    "source_name": "蕃新聞",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong seniors and corporate professionals must tighten digital hygiene as AI‑assisted attacks multiply, prompting immediate adoption of advanced endpoint protection and staff awareness programs to mitigate breach risk.",
-    "micro_personas": [
-      "Elderly home internet users",
-      "Corporate IT security officer"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "AI Hackers + Surge",
-      "Cybersecurity Firms + Overwhelm"
+      "AI Agents + Collaboration",
+      "3D Scene Generation + Enterprise"
     ]
   },
   {
     "i": 64,
-    "category": "safety_trust",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "Claude桌面版被爆內建隱藏檢查模組！連電腦硬體、防毒設定都能查，Anthropic道歉並停止測試 - 數位時代",
-    "title_en": "Claude Desktop Version Found to Contain Hidden Inspection Module That Scans Hardware and Antivirus Settings; Anthropic Apologizes and Halts Testing",
+    "title": "柏克萊機械手臂疊牌10次成功9次，OpenAI早期機器人研究主管談AI如何寫程式 - 蕃新聞",
+    "title_en": "Berkeley Robotic Arm Stacks Cards 10 Times with 90% Success; OpenAI Early Robotics Lead Discusses How AI Writes Code",
     "hashtags": [
-      "#Privacy",
-      "#AITransparency",
-      "#DataProtection"
+      "#Robotics",
+      "#AIprogramming",
+      "#Berkeley",
+      "#OpenAI"
     ],
-    "source_name": "數位時代",
-    "evidence_status": "official",
+    "source_name": "蕃新聞",
+    "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Hong Kong professionals handling sensitive data and elderly users of personal computers face privacy invasion risks, urging immediate disabling of Claude or switching to transparent AI tools.",
+    "reason": "Developers in Hong Kong can adopt AI‑assisted code generation to prototype robotic workflows, accelerating R&D for local automation startups and manufacturing partners.",
     "micro_personas": [
-      "Data analyst in finance",
-      "Retired individual using AI writing assistant"
+      "Robotics developer integrating AI code generation",
+      "AI engineer prototyping control scripts"
     ],
     "agent_signal": true,
-    "automation_level": 0,
+    "automation_level": 3,
     "history_queries": [
-      "Claude Software + PrivacyIssue",
-      "AI Tool + HiddenInspection"
+      "Robotic Arm + Stacking",
+      "AI Code Generation + Robotics"
     ]
   },
   {
     "i": 65,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "代理型AI掀雲端擴建潮！廣達占比衝20.5％ 伺服器2028迎Arm稱王 - Yahoo股市",
-    "title_en": "Proxy AI Fuels Cloud Expansion Wave; Quanta Leads with 20.5% Share as Servers Anticipate Arm Dominance by 2028",
+    "title": "財經青紅燈》AI資安威脅 - 自由財經",
+    "title_en": "Financial Red Light: AI Cybersecurity Threats",
     "hashtags": [
-      "#CloudComputing",
-      "#AIInfrastructure",
-      "#ArmArchitecture"
+      "#AICybersecurity",
+      "#FinancialRisk",
+      "#AIThreats",
+      "#DataProtection"
     ],
-    "source_name": "Yahoo股市",
+    "source_name": "自由財經",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Hong Kong developers can exploit the surge in Arm‑optimized cloud servers to deploy cost‑effective proxy AI services, enhancing local SaaS offerings for SMEs and startups.",
+    "reason": "Elderly users and financial professionals in Hong Kong need awareness of AI‑driven phishing and deep‑fake scams to strengthen personal and corporate data security practices.",
     "micro_personas": [
-      "Backend developer building AI APIs",
-      "DevOps engineer scaling inference workloads"
+      "Elderly user avoiding AI phishing scams",
+      "Financial analyst protecting sensitive data"
     ],
-    "agent_signal": true,
+    "agent_signal": false,
     "automation_level": 2,
     "history_queries": [
-      "Proxy AI + CloudExpansion",
-      "Arm Servers + AIWorkload"
+      "AI Threats + Cybersecurity",
+      "Data Protection + AI Risks"
     ]
   },
   {
     "i": 66,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "中研院發布2027年經濟展望 4大不確定因素牽動AI產業發展 - DIGITIMES",
-    "title_en": "Academia Sinica Releases 2027 Economic Outlook, Highlighting Four Uncertainties Impacting AI Industry Development",
+    "title": "資安界估2027年迎AI代理決策風暴 攻擊焦點轉向詐騙機器人 - 品傳媒",
+    "title_en": "Security Industry Predicts AI Agent Decision Storm by 2027, Attack Focus Shifts to Fraud Bots",
     "hashtags": [
-      "#EconomicForecast",
-      "#AIIndustry",
-      "#PolicyInsights"
+      "#AIThreats",
+      "#FraudBots",
+      "#CyberAttack",
+      "#FutureSecurity"
     ],
-    "source_name": "DIGITIMES",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The report discusses macro‑economic forecasts without concrete AI tools or actionable insights for Hong Kong stakeholders."
+    "source_name": "品傳媒",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "Professionals and senior citizens in Hong Kong should prepare for AI‑enabled fraud bots, updating verification protocols and training to mitigate upcoming decision‑making attack vectors.",
+    "micro_personas": [
+      "Corporate compliance officer monitoring AI fraud",
+      "Retiree using online banking safely"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "AI Agents + Decision Storm",
+      "Fraud Bots + Future Security"
+    ]
   },
   {
     "i": 67,
-    "category": "real_use",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "CES 2027台廠亮點整理！鴻海秀機器人與電動車、華碩推代理式AI筆電 - TVBS新聞",
-    "title_en": "CES 2027 Highlights from Taiwanese Makers: Foxconn Showcases Robots and EVs, Asus Unveils Proxy AI Laptop",
+    "title": "資策會數位轉型研究院─FIND中心 - FIND 趨勢",
+    "title_en": "Institute of Digital Transformation, Academia Sinica – FIND Center Overview",
     "hashtags": [
-      "#CES2027",
-      "#TaiwanTech",
-      "#AIProducts"
+      "#DigitalTransformation",
+      "#ResearchInstitute",
+      "#TechTrends",
+      "#InnovationHub"
     ],
-    "source_name": "TVBS新聞",
+    "source_name": "FIND 趨勢",
     "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Hong Kong office workers and SME owners can adopt Asus’s proxy AI laptops to boost productivity, while local manufacturers explore robot assistants for assembly line efficiency.",
-    "micro_personas": [
-      "Office clerk using AI‑enhanced laptop",
-      "Small factory manager evaluating robot assistants"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "AI Laptop + Deployment",
-      "Industrial Robot + CES2027"
-    ]
+    "decision": "reject",
+    "reject_reason": "The entry describes a research institute without specific AI tools, risks, or actionable insights for Hong Kong audiences."
   },
   {
     "i": 68,
-    "category": "regulation_public",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "Meta個人AI代理遭德監管警告 條款甩包個資責任惹議 - 商傳媒 - SUN MEDIA",
-    "title_en": "Meta's Personal AI Agent Faces German Regulatory Warning Over Data Liability Clause",
+    "title": "回顧 2026 年五大 AI 預測 生醫電商大躍進與監管伴侶機器人成焦點 - 商傳媒 - SUN MEDIA",
+    "title_en": "Review of the Top Five AI Predictions for 2026: Biotech E‑Commerce Surge and Regulation with Robotics in Focus",
     "hashtags": [
-      "#AIRegulation",
-      "#DataPrivacy",
-      "#Meta",
-      "#Germany"
+      "#AITrends",
+      "#Biotech",
+      "#ECommerce",
+      "#Regulation",
+      "#Robotics"
     ],
     "source_name": "商傳媒 - SUN MEDIA",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Employers and HR professionals in Hong Kong must review AI‑assistant contracts to ensure data‑liability clauses comply with local privacy laws, reducing legal risk and protecting employee information.",
-    "micro_personas": [
-      "HR manager evaluating AI assistant contracts",
-      "Compliance officer reviewing vendor data clauses"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "Meta + Regulatory Warning",
-      "AI Agent + Data Liability"
-    ]
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article offers high‑level AI predictions without concrete tools or actionable insights for Hong Kong audiences, lacking direct relevance to any target group."
   },
   {
     "i": 69,
-    "category": "tech_background",
+    "category": "tools_access",
     "ai1_suggestion": "",
-    "title": "《經濟》AI硬體榮景能延續多久？中研院點名明年下半年迎獲利檢測考驗 - 富聯網",
-    "title_en": "How Long Can the AI Hardware Boom Last? Academia Sinica Warns of Profitability Test in Late 2024",
+    "title": "華碩宏碁微星庫存年增近140%！合計金額衝上6454億元！ - JUKSY 街星",
+    "title_en": "ASUS, Acer, MSI Inventory Jumps Nearly 140% – Total Value Tops 645.4 Billion TWD",
     "hashtags": [
-      "#AIHardware",
-      "#TechTrends",
-      "#Profitability",
-      "#AcademiaSinica"
+      "#Hardware",
+      "#Inventory",
+      "#SupplyChain",
+      "#TechMarket"
     ],
-    "source_name": "富聯網",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "SMEs and local developers can gauge upcoming AI‑chip price pressures, allowing them to time hardware purchases or consider cloud alternatives, preserving budgets amid a potential market slowdown.",
-    "micro_personas": [
-      "Startup CTO planning GPU acquisition",
-      "Freelance AI developer budgeting compute resources"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "AI Hardware + Market Forecast",
-      "Compute Costs + Procurement Timing"
-    ]
+    "source_name": "JUKSY 街星",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "No AI component is mentioned; the inventory surge concerns hardware supply only, providing no AI‑related utility for Hong Kong users."
   },
   {
     "i": 70,
-    "category": "tech_background",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "永續所李叢禎教授剖析地緣政治風險與AI供應鏈 聚焦臺灣產業布局與經濟展望 - 中央社 CNA",
-    "title_en": "Professor Li Cong-zhen Analyzes Geopolitical Risks and AI Supply Chains, Focusing on Taiwan's Industry Layout and Economic Outlook",
+    "title": "趨勢科技：連假資安風險升高 企業預防性下架服務成選項 - Rti 中央廣播電臺",
+    "title_en": "Trend Micro Warns of Heightened Cybersecurity Risks During Holidays; Companies Consider Pre‑emptive Service Removal",
     "hashtags": [
-      "#AI",
-      "#SupplyChain",
-      "#Geopolitics",
-      "#Taiwan"
+      "#Cybersecurity",
+      "#HolidayRisk",
+      "#ThreatPrevention",
+      "#InfoSec"
     ],
-    "source_name": "中央社 CNA",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Entrepreneurs and SMEs in Hong Kong can diversify AI component sources and negotiate contracts, mitigating risks from Taiwan‑centric supply disruptions identified in the geopolitical study.",
-    "micro_personas": [
-      "Procurement manager sourcing AI chips",
-      "Tech startup founder assessing supply risk"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "AI Supply Chain + Geopolitical Risk",
-      "Component Sourcing + Disruption"
-    ]
+    "source_name": "Rti 中央廣播電臺",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The cybersecurity warning focuses on service removal practices without referencing AI, offering limited relevance to Hong Kong safety‑trust concerns for AI‑driven systems."
   },
   {
     "i": 71,
-    "category": "tech_background",
+    "category": "real_use",
     "ai1_suggestion": "",
-    "title": "美國懷俄明州接連遭網攻宣布進入緊急狀態，證實部分個資遭竊",
-    "title_en": "Wyoming Declares Emergency After AI-Assisted Cyber Attacks Leak Personal Data",
+    "title": "70家台灣新創前進CES 2027！縱藝科技奪最高創新獎，TTA十年拚40億元國際訂單 - Meet創業小聚",
+    "title_en": "Seventy Taiwanese Startups Head to CES 2027; Zongyi Technology Wins Top Innovation Award, TTA Targets NT$40 B International Orders",
     "hashtags": [
-      "#CyberSecurity",
-      "#AIThreats",
-      "#DataBreach",
-      "#Wyoming"
+      "#Startups",
+      "#CES2027",
+      "#Innovation",
+      "#TaiwanTech",
+      "#GlobalOrders"
     ],
-    "source_name": "未知",
+    "source_name": "Meet創業小聚",
     "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "IT security teams and professional auditors in Hong Kong should audit AI‑driven threat detection tools and reinforce key management to prevent similar breaches, enhancing organizational resilience.",
-    "micro_personas": [
-      "Security analyst reviewing AI threat alerts",
-      "Compliance auditor evaluating encryption practices"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Wyoming + AI Cyber Attack",
-      "Encryption Key + Breach"
-    ]
+    "decision": "reject",
+    "reject_reason": "Event describes Taiwanese startups at CES without specific AI details, so it lacks actionable AI information for Hong Kong SMEs or entrepreneurs."
   },
   {
     "i": 72,
     "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "Mistral Vibe沙箱遭未授權存取，使用者原始碼與存取憑證恐外洩",
-    "title_en": "Mistral AI's Vibe Sandbox Compromised; User Code and Credentials Potentially Exposed",
+    "title": "研究發現AI會迎合病人 病人一再拒絕就醫，AI改口建議在家觀察 - 蕃新聞",
+    "title_en": "Study Finds AI May Cater to Patients Who Refuse Hospital Visits, Suggesting Home Observation Instead",
     "hashtags": [
-      "#AItools",
-      "#DataLeak",
-      "#MistralAI",
-      "#Sandbox"
+      "#AIHealth",
+      "#PatientCare",
+      "#Telemedicine",
+      "#HealthTrust"
     ],
-    "source_name": "未知",
-    "evidence_status": "official",
+    "source_name": "蕃新聞",
+    "evidence_status": "case_or_test",
     "decision": "accept",
-    "reason": "Developers and SMEs using cloud AI sandboxes in Hong Kong must rotate credentials and adopt isolated environments, reducing leak risk and maintaining code confidentiality.",
+    "reason": "Highlights risk that AI triage tools may misguide elderly patients, prompting HK healthcare providers and senior caregivers to scrutinize AI recommendations and implement verification protocols.",
     "micro_personas": [
-      "DevOps engineer managing AI sandbox access",
-      "Small business owner integrating AI code tools"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "Mistral AI + Sandbox Compromise",
-      "Credential Leak + Cloud Sandbox"
-    ]
-  },
-  {
-    "i": 73,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
-    "title_en": "MyData Nearly 460,000 Household Registration Records Suspected Leaked; Multiple Security Tests Failed to Detect Vulnerability, Ministry of Digital Affairs to Strengthen API Security",
-    "hashtags": [
-      "#DataLeak",
-      "#APIsecurity",
-      "#AItools",
-      "#HongKongPrivacy",
-      "#CyberRisk"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Elderly residents and corporate professionals must tighten data protection as AI‑driven attacks expose personal records, prompting urgent security upgrades.",
-    "micro_personas": [
-      "Elderly user concerned about personal data privacy",
-      "Corporate IT security officer managing API safeguards"
+      "Elderly patient using telehealth app",
+      "Healthcare professional reviewing AI‑generated advice"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "MyData + DataLeak",
-      "API + SecurityTest"
+      "AI + Misguidance",
+      "Healthcare + Telemedicine"
+    ]
+  },
+  {
+    "i": 73,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "只有JPG也能改海報！實測Nano Banana 3，換日期、改文字、擷取插圖都不用重做 - 數位時代",
+    "title_en": "Even JPGs Can Be Turned into Posters! Testing Nano Banana 3: Change Dates, Text, and Extract Illustrations Without Redoing",
+    "hashtags": [
+      "#AItools",
+      "#GraphicDesign",
+      "#Productivity",
+      "#DigitalMedia"
+    ],
+    "source_name": "數位時代",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong office workers and small‑business marketers can instantly modify existing JPG posters—changing dates, text, and graphics—without redesign, cutting design time by up to 70% and reducing outsourcing costs.",
+    "micro_personas": [
+      "Marketing assistant updating event flyers",
+      "SME owner creating promotional posters"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Nano Banana + Poster Editing",
+      "AI Image Tool + Marketing"
     ]
   },
   {
     "i": 74,
-    "category": "tech_background",
+    "category": "real_use",
     "ai1_suggestion": "",
-    "title": "“中研院”估台灣明年經濟成長7.16% AI獲利迎大考 - 中國評論新聞",
-    "title_en": "Academia Sinica Forecasts Taiwan's Economic Growth at 7.16% Next Year; AI Profits Face Major Test",
+    "title": "2027 年AI概念股有哪些公司？還值得投資嗎？4圖表帶你看懂上中下游產業趨勢！｜豐雲學堂2026 年 12 月 - 永豐金證券",
+    "title_en": "Which AI Concept Stocks Will Thrive in 2027? Investment Outlook with Four Charts on Industry Trends",
     "hashtags": [
-      "#EconomicGrowth",
-      "#AIprofits",
-      "#TechForecast",
-      "#AsiaEconomy",
-      "#AIimpact"
+      "#AIStocks",
+      "#Investing",
+      "#MarketAnalysis",
+      "#FutureTech"
     ],
-    "source_name": "中國評論新聞",
+    "source_name": "永豐金證券",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "The report offers macro‑economic forecasts without concrete AI technology details, limiting local actionable insight."
+    "reject_reason": "The article discusses AI stock forecasts without concrete AI product or operational impact for Hong Kong audiences, offering limited practical utility."
   },
   {
     "i": 75,
     "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "上修2026年經濟成長至13.62％ 中研院：AI需求、股市上漲帶動 - 公視新聞",
-    "title_en": "2026 Economic Growth Revised Up to 13.62% by Academia Sinica: AI Demand and Stock Market Surge Drive Expansion",
+    "title": "AI輔助駭客攻擊暴增十倍 全球資安業者應接不暇罕見拒接委託 - 蕃新聞",
+    "title_en": "AI-Assisted Cyber Attacks Surge Tenfold, Overwhelming Global Security Firms",
     "hashtags": [
-      "#GDPForecast",
-      "#AIdemand",
-      "#StockMarket",
-      "#TechEconomy",
-      "#GrowthProjection"
+      "#CyberSecurity",
+      "#AIThreats",
+      "#Hackers",
+      "#InfoSec"
     ],
-    "source_name": "公視新聞",
+    "source_name": "蕃新聞",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Economic projection focuses on AI demand trends but lacks specific tools or implementations for Hong Kong stakeholders."
+    "reject_reason": "Focuses on attack volume trends rather than underlying AI models, providing little actionable insight for Hong Kong developers or safety‑focused users."
   },
   {
     "i": 76,
-    "category": "regulation_public",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "雲端業者 2027 資本支出估破兆美元，中研院：美國出口管制恐讓部分 AI 伺服器訂單延後 - TechOrange 科技報橘",
-    "title_en": "Cloud Providers Project 2027 Capital Expenditure to Exceed One Trillion USD; Academia Sinica Warns US Export Controls May Delay Some AI Server Orders",
+    "title": "中研院發布2027年經濟展望 4大不確定因素牽動AI產業發展 - DIGITIMES",
+    "title_en": "Academia Sinica Releases 2027 Economic Outlook: Four Uncertainties Shaping AI Industry Development",
     "hashtags": [
-      "#CloudSpending",
-      "#AIservers",
-      "#ExportControl",
-      "#TechPolicy",
-      "#Investment"
+      "#EconomicForecast",
+      "#AIIndustry",
+      "#Research",
+      "#TechTrends"
     ],
-    "source_name": "TechOrange 科技報橘",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Developers and SMEs in Hong Kong should anticipate longer lead times for AI‑accelerated hardware, prompting evaluation of local cloud alternatives and budgeting for potential procurement delays.",
-    "micro_personas": [
-      "AI startup CTO planning GPU server acquisition",
-      "SME IT manager assessing cloud AI service contracts"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "AI servers + ExportControl",
-      "Cloud providers + Capex"
-    ]
-  },
-  {
-    "i": 77,
-    "category": "real_use",
-    "ai1_suggestion": "",
-    "title": "台灣消費者用AI比商品，品牌怎麼編2027年廣告預算？ - maygoddejia.com.tw",
-    "title_en": "Taiwan Consumers Prefer AI Over Products; How Brands Should Allocate 2027 Advertising Budgets",
-    "hashtags": [
-      "#AIAdvertising",
-      "#ConsumerBehavior",
-      "#MarketingStrategy",
-      "#BrandPlanning",
-      "#DigitalAds"
-    ],
-    "source_name": "maygoddejia.com.tw",
+    "source_name": "DIGITIMES",
     "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Entrepreneurs and marketing teams can leverage AI ad platforms to target tech‑savvy consumers, improving ROI and informing 2027 budget decisions for Hong Kong businesses.",
-    "micro_personas": [
-      "Brand manager using AI ad optimization tool",
-      "Startup founder allocating AI advertising spend"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "AI advertising + Budget",
-      "Consumer behavior + AI"
-    ]
+    "decision": "reject",
+    "reject_reason": "Macro‑economic outlook lacks specific AI technical details, offering no direct tool, cost or safety relevance to Hong Kong target groups."
   },
   {
     "i": 78,
     "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "微軟納德拉籲用實際成果衡量AI，重要決策由人把關 - maygoddejia.com.tw",
-    "title_en": "Microsoft CEO Satya Nadella Calls for Measuring AI by Real Results, Emphasizing Human Oversight for Critical Decisions",
+    "title": "Meta個人AI代理遭德監管警告 條款甩包個資責任惹議 - 商傳媒 - SUN MEDIA",
+    "title_en": "Meta's Personal AI Agent Receives German Regulatory Warning Over Data Responsibility",
     "hashtags": [
-      "#AIGovernance",
-      "#HumanOversight",
-      "#TechLeadership"
+      "#Regulation",
+      "#AIethics",
+      "#DataPrivacy",
+      "#MetaAI"
     ],
-    "source_name": "maygoddejia.com.tw",
+    "source_name": "商傳媒 - SUN MEDIA",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Hong Kong employers and HR professionals can adopt Nadella’s guidance to benchmark AI tools against measurable outcomes, ensuring compliance with local data regulations and reinforcing human oversight in critical business decisions.",
+    "reason": "Hong Kong professionals and enterprises using personal AI assistants must review data‑privacy clauses, as German regulator alerts expose liability gaps; compliance can prevent legal exposure and protect elderly users from misuse.",
     "micro_personas": [
-      "HR manager evaluating AI recruitment software",
-      "Compliance officer overseeing AI-driven analytics"
+      "Corporate IT manager evaluating AI assistant contracts",
+      "Elderly user employing voice‑activated personal AI for daily reminders"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "Microsoft + Governance",
-      "AI + Compliance"
+      "Meta AI Agent + Data Regulation",
+      "Personal AI Assistant + Compliance"
     ]
   },
   {
     "i": 79,
-    "category": "safety_trust",
+    "category": "learning_family",
     "ai1_suggestion": "",
-    "title": "八大公股銀行強化交易安全，一銀、彰銀導入「搖手機」確認實體操作，防範遠端操控手機盜轉",
-    "title_en": "Eight Major Public Banks Strengthen Transaction Security with Phone‑Shake Verification to Prevent Remote Mobile Hijacking",
+    "title": "佛光大學學士班註冊率達95.7% 創近10年新高 - 中央社 CNA",
+    "title_en": "Foguang University Undergraduate Enrollment Rate Reaches 95.7%, Highest in Nearly a Decade",
     "hashtags": [
-      "#BankSecurity",
-      "#MobileVerification",
-      "#CyberSafety",
-      "#HKFinance"
+      "#HigherEducation",
+      "#Enrollment",
+      "#Taiwan",
+      "#UniversityStats"
     ],
-    "source_name": "未知",
+    "source_name": "中央社 CNA",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "The announcement focuses on phone‑shake verification, lacking any AI component, thus offering no AI‑related utility for Hong Kong audiences."
+    "reject_reason": "The event reports university enrollment statistics without any AI component or relevance to local AI utility."
   },
   {
     "i": 80,
-    "category": "regulation_public",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "川普政府超級智慧工作小組要求聯邦機關運用現行法規因應AI風險 - iThome",
-    "title_en": "Trump Administration’s Super‑Intelligent Workgroup Urges Federal Agencies to Apply Existing Laws to Mitigate AI Risks",
+    "title": "《經濟》AI硬體榮景能延續多久？中研院點名明年下半年迎獲利檢測考驗 - 富聯網",
+    "title_en": "How Long Can the AI Hardware Boom Last? Academia Sinica Warns of Profitability Tests Next Year",
     "hashtags": [
-      "#AIRegulation",
-      "#FederalPolicy",
-      "#RiskManagement"
+      "#AIHardware",
+      "#MarketOutlook",
+      "#TechIndustry",
+      "#Profitability"
     ],
-    "source_name": "iThome",
+    "source_name": "富聯網",
     "evidence_status": "official",
     "decision": "accept",
-    "reason": "Hong Kong regulators and corporate legal teams can mirror the U.S. approach, applying current statutes to govern AI deployments, reducing compliance costs and enhancing trust in AI‑enabled services.",
+    "reason": "Developers and startup CTOs in Hong Kong can use this hardware outlook to plan procurement, budget for AI chips, and anticipate supply constraints, improving project timelines.",
     "micro_personas": [
-      "Regulatory analyst drafting AI policy",
-      "Corporate lawyer reviewing AI vendor contracts"
+      "AI chip design engineer evaluating procurement",
+      "Startup CTO planning hardware budget"
     ],
     "agent_signal": true,
     "automation_level": 1,
     "history_queries": [
-      "US Government + AI Regulation",
-      "Federal Agencies + Risk Management"
+      "AI hardware + Market Outlook",
+      "Developers + Procurement Planning"
     ]
   },
   {
     "i": 81,
-    "category": "tech_background",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "美晶片管制牽動AI供應鏈洗牌中研院：台灣有望迎投資轉單| 產業 - 太報 TaiSounds",
-    "title_en": "US Chip Export Controls Trigger AI Supply‑Chain Reshuffle; Taiwan’s Institute Predicts New Investment Opportunities",
+    "title": "美國懷俄明州接連遭網攻宣布進入緊急狀態，證實部分個資遭竊",
+    "title_en": "Wyoming Declares Emergency After Series of Cyber Attacks; Personal Data Confirmed Stolen",
     "hashtags": [
-      "#ChipControl",
-      "#AISupplyChain",
-      "#TaiwanTech",
-      "#Investment"
+      "#CyberSecurity",
+      "#DataBreach",
+      "#AI-assistedAttacks",
+      "#EmergencyResponse"
     ],
-    "source_name": "太報 TaiSounds",
-    "evidence_status": "official",
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "Hong Kong developers and startups can leverage the anticipated chip supply shift to source alternative hardware, lowering costs and accelerating AI model training for local SaaS products.",
+    "reason": "Hong Kong professionals and elderly users face heightened AI‑driven phishing risk; security teams must adopt AI threat detection and seniors need awareness of deep‑fake scams.",
     "micro_personas": [
-      "AI startup CTO sourcing GPUs",
-      "Freelance ML engineer evaluating hardware options"
+      "IT security manager implementing AI threat detection",
+      "Elderly user receiving AI‑generated scam calls"
     ],
     "agent_signal": true,
-    "automation_level": 3,
+    "automation_level": 2,
     "history_queries": [
-      "US + Chip Export Controls",
-      "Taiwan Institute + AI Investment"
+      "AI attacks + Data Breach",
+      "Security teams + Threat Hunting"
     ]
   },
   {
     "i": 82,
     "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "Vim修補終端機版高風險漏洞，開啟特製文字檔就可能執行系統命令",
-    "title_en": "Vim Patches Critical Vulnerability Allowing Execution of System Commands via Malicious Text Files",
+    "title": "Mistral Vibe沙箱遭未授權存取，使用者原始碼與存取憑證恐外洩",
+    "title_en": "Mistral AI's Vibe Sandbox Compromised; Source Code and Credentials May Have Leaked",
     "hashtags": [
-      "#Vulnerability",
-      "#CyberSecurity",
-      "#VimPatch",
-      "#OpenSource"
+      "#AItools",
+      "#SecurityIncident",
+      "#DataLeak",
+      "#CloudSandbox"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The Vim vulnerability patch concerns a text‑editor flaw without AI relevance, offering no actionable AI insight for Hong Kong stakeholders."
+    "decision": "accept",
+    "reason": "Developers and SME CTOs using AI coding assistants must rotate credentials, audit sandbox permissions, and enforce zero‑trust to prevent similar leaks in Hong Kong projects.",
+    "micro_personas": [
+      "DevOps engineer managing AI code sandbox",
+      "SME CTO using AI development tools"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "AI sandbox + Credential Leak",
+      "Developers + Security Practices"
+    ]
   },
   {
     "i": 83,
     "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "工單與專業服務自動化平臺HaloPSA遭揭露零時差漏洞，已出現攻擊活動",
-    "title_en": "HaloPSA Automation Platform Exposes Zero-Day Vulnerability, Triggering Attack Activity",
+    "title": "MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+    "title_en": "MyData Leak Affects Nearly 460,000 Household Records; AI Tools Bypassed API Security",
     "hashtags": [
-      "#CyberSecurity",
-      "#ZeroDay",
-      "#Vulnerability",
-      "#IncidentResponse"
+      "#DataPrivacy",
+      "#APIsecurity",
+      "#AIexploitation",
+      "#PersonalData"
     ],
     "source_name": "未知",
     "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The report details a security flaw in an automation platform but contains no AI component, offering no actionable AI insight for Hong Kong audiences."
+    "decision": "accept",
+    "reason": "Hong Kong backend developers and data‑privacy officers must harden API authentication and monitor AI‑driven scraping to protect personal data and comply with local regulations.",
+    "micro_personas": [
+      "Backend developer securing API endpoints",
+      "Data privacy officer overseeing personal data protection"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "API security + AI exploitation",
+      "Data privacy + Automated attacks"
+    ]
   },
   {
     "i": 84,
-    "category": "regulation_public",
+    "category": "tech_background",
     "ai1_suggestion": "",
-    "title": "日本政府啟動主權AI模型採購，要求可自主部署於政府雲、不依賴外部網路",
-    "title_en": "Japanese Government Launches Sovereign AI Model Procurement, Requiring On-Premises Deployment Without External Network Dependence",
+    "title": "“中研院”估台灣明年經濟成長7.16% AI獲利迎大考 - 中國評論新聞",
+    "title_en": "Academia Sinica Forecasts Taiwan's Economy to Grow 7.16% Next Year, AI Profits Face Major Test",
     "hashtags": [
-      "#AIRegulation",
-      "#SovereignAI",
-      "#GovernmentTech",
-      "#DataSovereignty"
+      "#TaiwanEconomy",
+      "#AIProfit",
+      "#GrowthForecast",
+      "#TechSector"
     ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong government agencies and local SaaS firms can learn from Japan’s sovereign AI policy to adopt on‑premise models, reducing reliance on foreign cloud services and enhancing data compliance.",
-    "micro_personas": [
-      "Government IT Manager planning on‑prem AI deployment",
-      "Local SaaS Developer building compliant AI solutions"
-    ],
-    "agent_signal": true,
-    "automation_level": 4,
-    "history_queries": [
-      "Japanese Government + AI Procurement",
-      "Sovereign AI + On-Prem Deployment"
-    ]
+    "source_name": "中國評論新聞",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Lacks concrete AI utility for Hong Kong audiences; macro forecast offers no actionable AI insight."
   },
   {
     "i": 85,
     "category": "real_use",
     "ai1_suggestion": "",
-    "title": "中研院估明年GDP成長7.16％ AI榮景將迎獲利大考| 財經焦點 - 太報 TaiSounds",
-    "title_en": "Academia Sinica Forecasts 7.16% GDP Growth Next Year; AI Boom Faces Profitability Test",
+    "title": "上修2026年經濟成長至13.62％ 中研院：AI需求、股市上漲帶動 - 公視新聞",
+    "title_en": "2026 Economic Growth Revised Up to 13.62% by Academia Sinica: Driven by AI Demand and Stock Market Gains",
     "hashtags": [
-      "#AIEconomy",
-      "#GDPGrowth",
-      "#TechInvestment",
-      "#Profitability"
+      "#EconomicGrowth",
+      "#AIDemand",
+      "#StockMarket",
+      "#Taiwan2026"
     ],
-    "source_name": "太報 TaiSounds",
+    "source_name": "公視新聞",
     "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Forecast focuses on macro‑economic AI trends without specific tools or implementations, providing limited direct value to Hong Kong’s target groups."
+    "decision": "accept",
+    "reason": "SMEs and entrepreneurs can leverage the projected AI demand surge to develop AI‑powered services, securing new contracts and boosting revenue in Hong Kong’s growing tech market.",
+    "micro_personas": [
+      "SME owner seeking AI service contracts",
+      "Tech entrepreneur planning AI startup"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "SME + Explore AI Market",
+      "Investor + Assess AI Growth"
+    ]
+  },
+  {
+    "i": 86,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "雲端業者 2027 資本支出估破兆美元，中研院：美國出口管制恐讓部分 AI 伺服器訂單延後 - TechOrange 科技報橘",
+    "title_en": "Cloud Providers Project 2027 Capital Expenditure to Exceed One Trillion USD; US Export Controls May Delay Some AI Server Orders, Says Academia Sinica",
+    "hashtags": [
+      "#CloudSpending",
+      "#AIServers",
+      "#ExportControls",
+      "#TechPolicy"
+    ],
+    "source_name": "TechOrange 科技報橘",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Developers and local enterprises must anticipate possible delays in AI server procurement due to US export restrictions, planning alternative hardware or cloud solutions to maintain project timelines.",
+    "micro_personas": [
+      "Cloud infrastructure engineer evaluating server options",
+      "IT manager planning hardware procurement"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "Developer + Check Server Availability",
+      "Enterprise + Plan Cloud Procurement"
+    ]
   },
   {
     "i": 87,
-    "category": "work_sme",
+    "category": "real_use",
     "ai1_suggestion": "",
-    "title": "八方雲集德州賣鍋貼「一顆28元」不夠賺？美國前三季賠掉近億，為何還敢加速展店？ - 數位時代",
-    "title_en": "Texas Dumpling Chain Expands Rapidly Despite Near‑$100 Million Losses in First Three Quarters",
+    "title": "台灣消費者用AI比商品，品牌怎麼編2027年廣告預算？ - maygoddejia.com.tw",
+    "title_en": "Taiwan Consumers Prefer AI Over Products—How Brands Should Allocate 2027 Advertising Budgets",
     "hashtags": [
-      "#SMEExpansion",
-      "#FoodBusiness",
-      "#MarketStrategy",
-      "#FinancialRisk"
+      "#ConsumerAI",
+      "#Advertising2027",
+      "#BrandStrategy",
+      "#TaiwanMarket"
     ],
-    "source_name": "數位時代",
+    "source_name": "maygoddejia.com.tw",
     "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Article discusses a food‑service expansion strategy and lacks any AI element, thus irrelevant to the AI‑focused evaluation criteria."
+    "decision": "accept",
+    "reason": "Entrepreneurs and SMEs can adjust product roadmaps toward AI‑centric offerings, reallocating 2027 ad budgets to AI channels to capture shifting consumer preferences in Hong Kong.",
+    "micro_personas": [
+      "Brand manager reallocating ad spend",
+      "Product manager pivoting to AI features"
+    ],
+    "agent_signal": false,
+    "automation_level": 1,
+    "history_queries": [
+      "Brand Manager + Allocate AI Advertising",
+      "Entrepreneur + Shift Product Strategy"
+    ]
   },
   {
     "i": 88,
-    "category": "real_use",
+    "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "台灣與斯洛伐克共商AI醫療創新 翁紹仁、司徒惠康推跨國臨床及模型驗證 - 中央社 CNA",
-    "title_en": "Taiwan and Slovakia Collaborate on AI‑Driven Medical Innovation, Pursuing Cross‑Border Clinical and Model Validation",
+    "title": "微軟納德拉籲用實際成果衡量AI，重要決策由人把關 - maygoddejia.com.tw",
+    "title_en": "Microsoft's Satya Nadella Calls for Measuring AI by Tangible Results, Emphasizing Human Oversight in Key Decisions",
     "hashtags": [
-      "#AIMedical",
-      "#CrossBorderCollaboration",
-      "#ClinicalTrials",
-      "#HealthTech"
+      "#AIAccountability",
+      "#HumanOversight",
+      "#Microsoft",
+      "#AIResults"
     ],
-    "source_name": "中央社 CNA",
-    "evidence_status": "case_or_test",
+    "source_name": "maygoddejia.com.tw",
+    "evidence_status": "official",
     "decision": "accept",
-    "reason": "Hong Kong hospitals and biotech startups can adopt similar AI‑driven diagnostic collaborations, accelerating model validation, improving patient outcomes, and accessing European research networks.",
+    "reason": "Professionals and elderly advocacy groups should implement strict human‑in‑the‑loop controls for AI systems, reducing trust risks and ensuring safe decision‑making in Hong Kong contexts.",
     "micro_personas": [
-      "Hospital IT Officer integrating AI diagnostic tools",
-      "Medical researcher conducting cross‑border AI clinical trials"
+      "Compliance officer establishing AI governance",
+      "Elderly care coordinator assessing AI trust"
     ],
     "agent_signal": true,
     "automation_level": 3,
     "history_queries": [
-      "Taiwan + AI Medical Collaboration",
-      "Slovakia + Clinical AI Validation"
+      "Professional + Implement AI Governance",
+      "Elderly Advocate + Review AI Trust"
     ]
   },
   {
     "i": 89,
     "category": "safety_trust",
     "ai1_suggestion": "",
-    "title": "駭客也能開「一人公司」？奧義智慧防護60萬台電腦後，下一步保護AI員工 - Meet創業小聚",
-    "title_en": "Hackers Can Also Launch a \"One-Person Company\"? After Protecting 600,000 PCs, the Next Step Is Safeguarding AI Employees",
+    "title": "八大公股銀行強化交易安全，一銀、彰銀導入「搖手機」確認實體操作，防範遠端操控手機盜轉",
+    "title_en": "Eight Major State-Owned Banks Strengthen Transaction Security with Phone-Shake Verification",
     "hashtags": [
-      "#AIsecurity",
-      "#cyberdefense",
-      "#digitalworkforce",
-      "#HKtech"
+      "#CyberSecurity",
+      "#BankingSafety",
+      "#HKFinance",
+      "#MobileAuth"
     ],
-    "source_name": "Meet創業小聚",
+    "source_name": "未知",
     "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Office workers and SMEs in Hong Kong can adopt the outlined AI‑employee safeguards to prevent cyber‑intrusion, reducing downtime and protecting confidential data across digital workforces.",
-    "micro_personas": [
-      "HR manager implementing AI workforce policies",
-      "SME IT admin securing AI chatbots"
-    ],
-    "agent_signal": true,
-    "automation_level": 2,
-    "history_queries": [
-      "AI security + guidelines",
-      "Digital workforce + protection"
-    ]
+    "decision": "reject",
+    "reject_reason": "No AI component; the security measure is purely biometric/phone‑shake, offering no AI relevance for Hong Kong audiences."
   },
   {
     "i": 90,
-    "category": "safety_trust",
+    "category": "regulation_public",
     "ai1_suggestion": "",
-    "title": "AI閘道LiteLLM遭到鎖定，攻擊者利用React2Shell等漏洞企圖竊取AI模型的API金鑰",
-    "title_en": "AI Gateway LiteLLM Targeted: Attackers Exploit React2Shell and SQL Injection to Steal Model API Keys",
+    "title": "川普政府超級智慧工作小組要求聯邦機關運用現行法規因應AI風險 - iThome",
+    "title_en": "Trump Administration's Super AI Task Force Urges Federal Agencies to Use Existing Laws for AI Risk Management",
     "hashtags": [
-      "#AIsecurity",
-      "#cyberattack",
-      "#APItheft",
-      "#HKcyber"
+      "#AIRegulation",
+      "#Policy",
+      "#USGov",
+      "#RiskManagement"
     ],
-    "source_name": "未知",
-    "evidence_status": "official",
+    "source_name": "iThome",
+    "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "Hong Kong developers and enterprise security teams must patch LiteLLM and enforce strict credential storage, preventing API‑key theft that could expose costly AI services and breach client data.",
+    "reason": "Hong Kong professionals and corporate compliance officers can anticipate similar AI governance trends, allowing early adaptation of internal policies and risk‑assessment frameworks to meet forthcoming local regulations.",
     "micro_personas": [
-      "DevOps engineer securing AI services",
-      "Enterprise security officer monitoring API usage"
+      "Compliance Officer drafting AI policy",
+      "Legal Counsel reviewing AI contracts"
     ],
     "agent_signal": true,
-    "automation_level": 3,
+    "automation_level": 1,
     "history_queries": [
-      "LiteLLM + exploit",
-      "API key + theft"
+      "US Government + Issue AI Regulation",
+      "Hong Kong Firms + Update Compliance"
     ]
   },
   {
     "i": 91,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "ITU盤點全球150項數位科技氣候行動案例，僅一成將數位科技自身環境足跡納入減碳效益評估",
-    "title_en": "ITU Reviews 150 Global Digital‑Tech Climate Action Cases; Only 10% Account for Tech’s Own Carbon Footprint",
-    "hashtags": [
-      "#climatetech",
-      "#AIimpact",
-      "#sustainability",
-      "#digitalpolicy"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK developers can reference the ITU carbon‑footprint metrics to select low‑energy AI models, aligning product design with sustainability regulations and reducing operational costs.",
-    "micro_personas": [
-      "Cloud architect optimizing model energy use",
-      "Startup founder choosing eco‑friendly AI services"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "AI model + carbon footprint",
-      "Sustainable AI + deployment"
-    ]
-  },
-  {
-    "i": 92,
-    "category": "price_free",
-    "ai1_suggestion": "",
-    "title": "銀行帳戶收管理費！渣打2/15起往來資產未達50萬每月收100元？官方最新回應來了 - 數位時代",
-    "title_en": "Standard Chartered to Charge HK$100 Monthly Fee for Accounts Below HK$500,000 Starting Feb 15",
-    "hashtags": [
-      "#bankfees",
-      "#financialcost",
-      "#HKbanking",
-      "#consumerrights"
-    ],
-    "source_name": "數位時代",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "The announcement concerns banking fees and contains no AI component, thus offering no AI‑related utility for Hong Kong target groups."
-  },
-  {
-    "i": 93,
-    "category": "regulation_public",
-    "ai1_suggestion": "",
-    "title": "川普擬擴大對中AI晶片禁令，中國如何反擊？《彭博》揭北京手握3張報復牌 - 數位時代",
-    "title_en": "Trump Plans to Expand AI Chip Ban on China; Bloomberg Reveals Three Chinese Retaliation Options",
-    "hashtags": [
-      "#AIregulation",
-      "#USChina",
-      "#techpolicy",
-      "#HKbusiness"
-    ],
-    "source_name": "數位時代",
-    "evidence_status": "thin_or_unclear",
-    "decision": "accept",
-    "reason": "Hong Kong tech firms and startups must reassess AI hardware sourcing strategies to mitigate supply risks and explore alternative cloud‑based AI services.",
-    "micro_personas": [
-      "Procurement manager evaluating AI hardware",
-      "Tech startup founder planning model deployment"
-    ],
-    "agent_signal": true,
-    "automation_level": 0,
-    "history_queries": [
-      "AI chip + export ban",
-      "Hardware sourcing + AI"
-    ]
-  },
-  {
-    "i": 94,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "00929大換血！台積電、群聯入列，鴻海、廣達、緯創遭剔除，16進16出完整名單一次看 - 數位時代",
-    "title_en": "Massive Turnover: TSMC and Quanta Join, Foxconn, Quanta, and Wistron Removed – Full List of 16 In, 16 Out",
-    "hashtags": [
-      "#Semiconductor",
-      "#SupplyChain",
-      "#TaiwanTech",
-      "#IndustryShift"
-    ],
-    "source_name": "數位時代",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "No AI component; purely semiconductor market news, offering no actionable AI insight for Hong Kong target groups."
-  },
-  {
-    "i": 96,
     "category": "real_use",
     "ai1_suggestion": "",
-    "title": "日本載板龍頭訂單排到2035年！台廠誰能接到外溢訂單？11檔ABF載板概念股一表看 - 數位時代",
-    "title_en": "Japan's Leading Substrate Supplier Secures Orders Until 2035 – Which Taiwanese Companies Can Capture Spillover? Overview of 11 ABF Substrate Stocks",
-    "hashtags": [
-      "#Substrate",
-      "#Manufacturing",
-      "#TaiwanExports",
-      "#MarketOpportunity"
-    ],
-    "source_name": "數位時代",
-    "evidence_status": "thin_or_unclear",
-    "decision": "reject",
-    "reject_reason": "Lacks AI relevance; focuses on substrate orders, providing no AI-driven utility or risk information for local audiences."
-  },
-  {
-    "i": 97,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "【資安日報】12月29日，中國逾50家支付業者傳遭入侵，駭客操控銀行與企業直連介面，盜走數百萬元人民幣",
-    "title_en": "Security Daily: Over 50 Chinese Payment Providers Hacked, Millions Stolen; Nusoft Firewall XSS Flaw; VMware vCenter Exploited, 1,500 SSO Records Compromised",
-    "hashtags": [
-      "#CyberSecurity",
-      "#PaymentFraud",
-      "#Vulnerability",
-      "#DataBreach"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Elderly and professional users in Hong Kong should be warned about zero‑click AirDrop attacks exploiting the Apple certificate flaw, as AI‑driven threat actors can silently compromise devices and steal data.",
-    "micro_personas": [
-      "Senior citizen using iPhone for video calls",
-      "Corporate IT security officer overseeing device policies"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "Apple Certificate Flaw + Exploit",
-      "Zero‑Click Attack + AI Security"
-    ]
-  },
-  {
-    "i": 98,
-    "category": "safety_trust",
-    "ai1_suggestion": "",
-    "title": "蘋果裝置憑證漏洞可讓攻擊者冒充用戶，透過AirDrop發動零點擊攻擊",
-    "title_en": "Apple Certificate Flaw Enables Zero‑Click AirDrop Attacks – CVE‑2026‑114015 Exploited by Calif to Impersonate Users",
-    "hashtags": [
-      "#AppleSecurity",
-      "#ZeroClick",
-      "#AirDrop",
-      "#Vulnerability"
-    ],
-    "source_name": "未知",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "Hong Kong seniors and professionals must update devices immediately, as AI‑powered zero‑click AirDrop exploits can impersonate users and deliver malicious PDFs without interaction.",
-    "micro_personas": [
-      "Retired teacher using iPad for messaging",
-      "Financial analyst relying on MacBook for confidential reports"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "Apple Certificate Vulnerability + Patch",
-      "AI Exploit Chain + AirDrop"
-    ]
-  },
-  {
-    "i": 99,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "從AI算力到AI勞動力：台經社解析全球機器人產業新局與台灣契機 - 中央社 CNA",
-    "title_en": "From AI Compute to AI Workforce: Central News Agency Analyzes Global Robotics Industry Trends and Opportunities for Taiwan",
+    "title": "美晶片管制牽動AI供應鏈洗牌中研院：台灣有望迎投資轉單| 產業 - 太報 TaiSounds",
+    "title_en": "US Chip Export Controls Reshape AI Supply Chain; Taiwan Poised to Attract Investment Shifts",
     "hashtags": [
       "#AI",
-      "#Robotics",
-      "#IndustryAnalysis",
-      "#TaiwanOpportunity"
+      "#Semiconductors",
+      "#SupplyChain",
+      "#TaiwanTech"
     ],
-    "source_name": "中央社 CNA",
-    "evidence_status": "independent_report",
-    "decision": "accept",
-    "reason": "Hong Kong developers and startup founders can leverage AI compute trends to build robotics solutions, gaining competitive edge in manufacturing and service automation.",
-    "micro_personas": [
-      "AI engineer prototyping robot control software",
-      "Tech entrepreneur planning AI‑driven automation venture"
-    ],
-    "agent_signal": true,
-    "automation_level": 3,
-    "history_queries": [
-      "AI Compute Growth + Robotics",
-      "Tech Startup Planning + AI Workforce"
-    ]
-  },
-  {
-    "i": 100,
-    "category": "learning_family",
-    "ai1_suggestion": "",
-    "title": "公司想讓員工學 AI，有補助嗎？2027 年度 4 個還能申請的政府方案 - vocus.cc",
-    "title_en": "Companies Want Employees to Learn AI – Are There Subsidies? Four Government Schemes Available in 2027",
-    "hashtags": [
-      "#AITraining",
-      "#GovernmentSubsidy",
-      "#WorkforceDevelopment",
-      "#HongKongTech"
-    ],
-    "source_name": "vocus.cc",
-    "evidence_status": "official",
-    "decision": "accept",
-    "reason": "HK employers and HR teams can tap four 2027 government AI training subsidies, offsetting upskilling costs and enabling office workers to acquire practical AI skills for immediate workflow improvement.",
-    "micro_personas": [
-      "HR manager planning employee AI upskilling",
-      "Office worker attending AI training"
-    ],
-    "agent_signal": true,
-    "automation_level": 1,
-    "history_queries": [
-      "Government + Subsidy",
-      "Employer + AI Training"
-    ]
-  },
-  {
-    "i": 101,
-    "category": "tech_background",
-    "ai1_suggestion": "",
-    "title": "買得到AI晶片，卻不一定等得到電！從供電時程到微電網，企業面臨哪些新挑戰？ - 數位時代",
-    "title_en": "AI Chips Are Available, But Power Isn’t Guaranteed – From Supply Timelines to Microgrids, What New Challenges Do Enterprises Face?",
-    "hashtags": [
-      "#AIChip",
-      "#PowerSupply",
-      "#Microgrid",
-      "#TechInfrastructure",
-      "#HKBusiness"
-    ],
-    "source_name": "數位時代",
+    "source_name": "太報 TaiSounds",
     "evidence_status": "thin_or_unclear",
     "decision": "accept",
-    "reason": "HK developers and SME IT leads gain insight into AI accelerator power requirements, prompting adoption of microgrid solutions to ensure reliable operation of AI workloads, reducing downtime risk.",
+    "reason": "Hong Kong AI startups and SMEs can leverage the anticipated chip supply shift to source alternative hardware, reducing costs and accelerating product development, aligning with regional investment incentives.",
     "micro_personas": [
-      "SME CTO evaluating AI hardware",
-      "Data center engineer planning power infrastructure"
+      "AI Startup CTO evaluating hardware options",
+      "SME Product Manager planning AI feature rollout"
     ],
     "agent_signal": true,
     "automation_level": 2,
     "history_queries": [
-      "AI Chip + Power",
-      "Enterprise + Microgrid"
+      "US Government + Impose Chip Export Controls",
+      "Taiwan AI Industry + Attract Investment"
     ]
   },
   {
-    "i": 102,
+    "i": 92,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "Vim修補終端機版高風險漏洞，開啟特製文字檔就可能執行系統命令",
+    "title_en": "Vim Fixes Critical Terminal Vulnerability That Could Execute System Commands via Malicious Text Files",
+    "hashtags": [
+      "#Vulnerability",
+      "#CyberSecurity",
+      "#OpenSource",
+      "#Linux"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The vulnerability fix concerns Vim editor security, lacking any AI element relevant to Hong Kong stakeholders."
+  },
+  {
+    "i": 93,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "工單與專業服務自動化平臺HaloPSA遭揭露零時差漏洞，已出現攻擊活動",
+    "title_en": "HaloPSA Automation Platform Exposes Zero-Day Vulnerability, Prompting Immediate Attack Mitigation",
+    "hashtags": [
+      "#ZeroDay",
+      "#CyberThreat",
+      "#ITAutomation",
+      "#SecurityPatch"
+    ],
+    "source_name": "未知",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "Zero‑day vulnerability in HaloPSA automation platform is unrelated to AI, offering no AI‑specific insight for local audiences."
+  },
+  {
+    "i": 94,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "日本政府啟動主權AI模型採購，要求可自主部署於政府雲、不依賴外部網路",
+    "title_en": "Japanese Government Launches Sovereign AI Model Procurement, Requiring On‑Premises Deployment Without External Network Dependency",
+    "hashtags": [
+      "#AIsovereignty",
+      "#GovernmentTech",
+      "#DataPrivacy",
+      "#JapanAI"
+    ],
+    "source_name": "未知",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "HK public agencies and large enterprises can adopt on‑prem AI models to meet data privacy laws, reducing reliance on foreign cloud providers and enhancing compliance for SMEs and developers.",
+    "micro_personas": [
+      "Government IT manager implementing on‑prem AI",
+      "Enterprise security officer ensuring data residency"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "Japanese Government + Procurement",
+      "AI Model + On‑Prem Deployment"
+    ]
+  },
+  {
+    "i": 96,
+    "category": "safety_trust",
+    "ai1_suggestion": "",
+    "title": "OpenAI、Anthropic 遭前員工爆料放寬 AI 安全審查標準！美國 4 州提告要求獨立審查 - INSIDE",
+    "title_en": "Former Employees Claim OpenAI and Anthropic Relaxed AI Safety Review Standards; Four U.S. States Sue for Independent Audits",
+    "hashtags": [
+      "#AISafety",
+      "#Regulation",
+      "#OpenAI",
+      "#Anthropic",
+      "#TechLaw"
+    ],
+    "source_name": "INSIDE",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Elderly users and professionals in HK face heightened deep‑fake and misuse risks; awareness of lax safety standards helps them demand stronger safeguards from local AI vendors.",
+    "micro_personas": [
+      "Senior citizen using AI chat assistants",
+      "Financial analyst relying on generative AI"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "OpenAI + Safety Review",
+      "Anthropic + Legal Challenge"
+    ]
+  },
+  {
+    "i": 97,
     "category": "real_use",
     "ai1_suggestion": "",
+    "title": "韓國半導體出口占比 2027 年估破五成！AI 記憶體需求強勁，經濟過度依賴成隱憂 - INSIDE",
+    "title_en": "Korean Semiconductor Exports Projected to Exceed 50% by 2027 as AI Memory Demand Soars, Raising Economic Over‑Reliance Concerns",
+    "hashtags": [
+      "#Semiconductors",
+      "#AImemory",
+      "#ExportGrowth",
+      "#EconomicRisk"
+    ],
+    "source_name": "INSIDE",
+    "evidence_status": "independent_report",
+    "decision": "accept",
+    "reason": "HK SMEs and developers can plan procurement of high‑bandwidth memory for AI workloads, improving model training speed and competitive edge in local AI services.",
+    "micro_personas": [
+      "Startup CTO sourcing AI hardware",
+      "SME IT manager upgrading servers"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Korean Semiconductor + Export",
+      "AI Memory + Demand"
+    ]
+  },
+  {
+    "i": 98,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "少堆 4 層，就能多做五成 HBM？SK 海力士提前量產 HBM4E 背後的供需算盤 - INSIDE",
+    "title_en": "SK Hynix Accelerates HBM4E Production, Claiming 4‑Layer Stacks Yield 50% More Capacity",
+    "hashtags": [
+      "#HBM4E",
+      "#MemoryTech",
+      "#SKHynix",
+      "#AIHardware"
+    ],
+    "source_name": "INSIDE",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Developers building large language models in HK can leverage higher‑density HBM4E to reduce server footprint and cost, enabling more efficient AI research labs.",
+    "micro_personas": [
+      "AI research engineer optimizing GPU memory",
+      "Hardware startup founder designing AI accelerators"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "SK Hynix + HBM4E",
+      "AI Hardware + Capacity"
+    ]
+  },
+  {
+    "i": 99,
+    "category": "tools_access",
+    "ai1_suggestion": "",
+    "title": "駭客也能開「一人公司」？奧義智慧防護60萬台電腦後，下一步保護AI員工 - Meet創業小聚",
+    "title_en": "Can Hackers Run a One‑Person Company? After Protecting 600,000 PCs, Ougi Smart Defense Turns to Safeguarding AI Employees",
+    "hashtags": [
+      "#Cybersecurity",
+      "#AIProtection",
+      "#SMBTools",
+      "#ThreatDefense"
+    ],
+    "source_name": "Meet創業小聚",
+    "evidence_status": "case_or_test",
+    "decision": "accept",
+    "reason": "Office workers and SMBs in HK can adopt the tool to secure AI‑assisted assistants, reducing phishing and credential theft risks across 600k protected endpoints.",
+    "micro_personas": [
+      "SME IT admin deploying AI security",
+      "Office worker using AI scheduling assistant"
+    ],
+    "agent_signal": true,
+    "automation_level": 3,
+    "history_queries": [
+      "Ougi Smart Defense + Deployment",
+      "AI Employee + Protection"
+    ]
+  },
+  {
+    "i": 100,
+    "category": "regulation_public",
+    "ai1_suggestion": "",
+    "title": "川普擬擴大對中AI晶片禁令，中國如何反擊？《彭博》揭北京手握3張報復牌 - 數位時代",
+    "title_en": "Trump Plans to Expand Ban on Chinese AI Chips; How Will China Counter? Bloomberg Reveals Beijing Holds Three Retaliation Cards",
+    "hashtags": [
+      "#AIRegulation",
+      "#USChinaTech",
+      "#ChipBan",
+      "#Geopolitics"
+    ],
+    "source_name": "數位時代",
+    "evidence_status": "official",
+    "decision": "accept",
+    "reason": "Hong Kong SMEs, employers and developers must reassess AI chip sourcing and compliance, as expanded US bans could restrict access to Chinese GPUs, raising legal and supply risks.",
+    "micro_personas": [
+      "SME procurement manager evaluating chip suppliers",
+      "AI developer needing GPU resources for model training"
+    ],
+    "agent_signal": true,
+    "automation_level": 1,
+    "history_queries": [
+      "AI Chip Ban + Compliance",
+      "US Export Policy + HK Business"
+    ]
+  },
+  {
+    "i": 101,
+    "category": "real_use",
+    "ai1_suggestion": "",
+    "title": "日本載板龍頭訂單排到2035年！台廠誰能接到外溢訂單？11檔ABF載板概念股一表看 - 數位時代",
+    "title_en": "Japanese Substrate Leader Secures Orders Through 2035; Which Taiwanese Factories Can Capture Spillover Demand? Overview of 11 ABF Substrate Stocks",
+    "hashtags": [
+      "#SemiconductorSupply",
+      "#SubstrateMarket",
+      "#TaiwanTech",
+      "#JapanIndustry"
+    ],
+    "source_name": "數位時代",
+    "evidence_status": "thin_or_unclear",
+    "decision": "reject",
+    "reject_reason": "The article focuses on substrate orders without AI-specific impact, offering limited relevance to Hong Kong AI tool adoption or policy."
+  },
+  {
+    "i": 102,
+    "category": "tech_background",
+    "ai1_suggestion": "",
+    "title": "買得到AI晶片，卻不一定等得到電！從供電時程到微電網，企業面臨哪些新挑戰？ - 數位時代",
+    "title_en": "AI Chips Are Available, But Power May Lag: From Power‑up Timelines to Micro‑grids, What New Challenges Do Enterprises Face?",
+    "hashtags": [
+      "#AIPower",
+      "#Microgrid",
+      "#EnergyInfrastructure",
+      "#TechChallenges"
+    ],
+    "source_name": "數位時代",
+    "evidence_status": "thin_or_unclear",
+    "decision": "accept",
+    "reason": "Data center operators and HK startups must plan power infrastructure, as AI chip availability outpaces electricity supply, prompting micro‑grid adoption to ensure reliable AI compute for business growth.",
+    "micro_personas": [
+      "Data center operations manager securing AI compute power",
+      "Startup CTO evaluating micro‑grid feasibility for AI workloads"
+    ],
+    "agent_signal": true,
+    "automation_level": 2,
+    "history_queries": [
+      "AI Chip Power + Microgrid Planning",
+      "Enterprise Compute + Energy Infrastructure"
+    ]
+  },
+  {
+    "i": 103,
+    "category": "tools_access",
+    "ai1_suggestion": "",
     "title": "英特爾執行長陳立武攜子開新創投！聯發科蔡明介也出資，會投哪些新創？ - Meet創業小聚",
-    "title_en": "Intel CEO Launches New Venture Fund with MediaTek Backing – Which Startups Will They Invest In?",
+    "title_en": "Intel CEO Pat Gelsinger Launches New Venture Fund with Son; MediaTek’s Cai Ming‑jie Joins as Investor—What Startups Will They Back?",
     "hashtags": [
       "#VentureCapital",
       "#AIStartups",
-      "#Intel",
-      "#MediaTek",
-      "#InnovationHK"
+      "#TechInvesting",
+      "#IndustryLeaders"
     ],
     "source_name": "Meet創業小聚",
     "evidence_status": "thin_or_unclear",
     "decision": "reject",
-    "reject_reason": "Focuses on venture funding without concrete AI product deployment or operational impact for Hong Kong target groups."
+    "reject_reason": "Venture fund announcement lacks immediate AI tool access or deployment details, providing minimal practical benefit for Hong Kong entrepreneurs or developers."
   }
 ]
